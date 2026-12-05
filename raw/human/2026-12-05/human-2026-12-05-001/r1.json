@@ -1,0 +1,24 @@
+{
+  "source_type": "human_confirmation",
+  "source_id": "human-2026-12-05-001",
+  "confirmed_at": "2026-12-05",
+  "confirmed_by": "key.tsai@uguard.com.tw",
+  "channel": "Claude Code session with the knowledge-base maintainer",
+  "context": "After ingest-004 the agent asked: (1) whether the DefenseTrust datasheet wording (每天更新／業界最快／誤報率近乎零) will be revised or left as-is like old website articles; (2) whether AL-300B (EN datasheet) and AL-300B_OT (zh-TW datasheet) are two models or one version is wrong; (3) DefenseCloud pricing; (4) approval of datasheet spec figures.",
+  "statements_verbatim": [
+    "型錄會改版，AL-300B和AL-300B_OT是兩款機型"
+  ],
+  "interpretation": {
+    "datasheet_revision": "The datasheet will be revised; read as the answer to question (1), i.e. the DefenseTrust datasheet wording that conflicts with approved wording will not be kept as-is.",
+    "al300b": "AL-300B and AL-300B_OT are two separate AgileLink models, so the zh-TW and EN datasheets each list a different entry model rather than one being a mistake."
+  },
+  "not_confirmed": [
+    "Revision schedule and which sentences will change",
+    "Whether datasheets other than DefenseTrust will also be revised",
+    "Whether each language datasheet will list both AL-300B and AL-300B_OT",
+    "That the listed specs of either model are verified",
+    "TS-100A zh-TW/EN differences",
+    "DefenseCloud pricing validity",
+    "Approval of datasheet spec figures"
+  ]
+}

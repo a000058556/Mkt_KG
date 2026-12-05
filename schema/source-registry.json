@@ -3185,6 +3185,31 @@
         "zh-TW": "aceca4fe6b000075943337d32ac74db248040179bc22a3dc6375e381a35f068c",
         "jp": "d9226068261a4a0c4c48f08e888d8d3e4fecbf8e75d0e6c4fbc8c92254ca4059"
       }
+    },
+    {
+      "id": "human-2026-12-05-001",
+      "kind": "human",
+      "title": "使用者確認：型錄會改版、AL-300B 與 AL-300B_OT 是兩款機型",
+      "url": null,
+      "published_at": "2026-12-05",
+      "source_updated_at": null,
+      "completeness": "full_verbatim_statement",
+      "provenance": "user_confirmation_in_session",
+      "variants": {
+        "zh-TW": {
+          "path": "raw/human/2026-12-05/human-2026-12-05-001/r1.json",
+          "pointer": "",
+          "file_sha256": "8e615b4f6a6a26ff27278533a52bb3b7140339a8061f691777f1321655aaf7ee",
+          "record_sha256": "8c49a81cf2ba8ab71123dd7ad2f39a96c45e3946ed7a358fd62df3992fb096a1"
+        }
+      },
+      "ingest_status": "ingested",
+      "source_page": "wiki/sources/human-2026-12-05-001.md",
+      "ingested_at": "2026-12-05",
+      "ingest_run": "approval-010",
+      "ingested_record_sha256": {
+        "zh-TW": "8c49a81cf2ba8ab71123dd7ad2f39a96c45e3946ed7a358fd62df3992fb096a1"
+      }
     }
   ]
 }

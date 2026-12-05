@@ -134,3 +134,11 @@
 - 新增 7 頁：5 個來源頁、issue-datasheet-discrepancies、synthesis-datasheet-spec-summary。更新 AgileLink、DefenseTrust、TrafficShaper、雲端平台、X-View、WarpTunnel、GTC、情資數字、來源缺口、訊息時間軸，以及 README、Schema（補記 PDF 來源的 manifest 登錄方式，版本不變）。
 - claims 新增 8 筆（規格 4、GSLB Coming Soon 1、needs_review 3）；沒有新增核准。別名新增 22 個。
 - 未解：DefenseTrust 型錄的「每天更新／誤報率近乎零／業界最快」與核准口徑不符，是否改版待決定；AL-300B 與 AL-300B_OT、TS-100A 的繁中英文規格不同；DefenseCloud NT$ 價格時效未確認；型錄規格數字未核准。報告：reports/2026-12-05-ingest-004.md。
+
+## [2026-12-05] correction | approval-010：型錄會改版、AL-300B 與 AL-300B_OT 為兩款機型
+
+- 來源：human-2026-12-05-001，使用者原話「型錄會改版，AL-300B和AL-300B_OT是兩款機型」，存為新 raw 並加入雜湊基準。
+- 核准：新增 claim-datasheet-revision-planned、claim-agilelink-al300b-models（approved_current，複審 2027-06-05）。claim-defensetrust-datasheet-wording 改 historical_only；claim-datasheet-language-differences 補記 AgileLink 一項已解決。
+- 解讀：「型錄會改版」視為回覆 DefenseTrust 型錄禁用說法的提問；改版時程、內容與其他型錄是否改版未確認。兩款機型的規格數值仍為型錄說法。
+- 更新：Data Sheet 差異、AgileLink、DefenseTrust、兩個型錄來源頁、規格總覽、情資數字、README。
+- 未解：TS-100A 繁中英文規格差異、DefenseCloud NT$ 價格時效、型錄規格數字是否核准。

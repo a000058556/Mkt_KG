@@ -8,8 +8,8 @@ language: "zh-TW"
 status: "inferred"
 created: "2026-12-05"
 updated: "2026-12-05"
-sources: ["datasheet-agilelink", "datasheet-defensetrust", "datasheet-trafficshaper", "datasheet-agilecloud", "datasheet-defensecloud"]
-related: ["entity-agilelink", "entity-defensetrust", "entity-trafficshaper", "entity-cloud-platforms", "entity-x-view", "issue-datasheet-discrepancies", "synthesis-messaging-timeline"]
+sources: ["datasheet-agilelink", "datasheet-defensetrust", "datasheet-trafficshaper", "datasheet-agilecloud", "datasheet-defensecloud", "human-2026-12-05-001"]
+related: ["entity-agilelink", "entity-defensetrust", "entity-trafficshaper", "entity-cloud-platforms", "entity-x-view", "issue-datasheet-discrepancies", "synthesis-messaging-timeline", "human-2026-12-05-001"]
 ---
 
 # 產品規格總覽：2026 年 Data Sheet
@@ -36,7 +36,7 @@ related: ["entity-agilelink", "entity-defensetrust", "entity-trafficshaper", "en
 
 三個產品的指標名稱不同（WAN Throughput、Threat Protection Throughput、Link Speed with Shaping），不能跨產品直接比大小。三者都另列「Routing Policy Throughput」，數值明顯較小且依授權分級（例如 AL-1000B 為 1 或 2 Gbps、DT-1050 為 1 或 5 Gbps、TS-1000A 為 1 或 2 Gbps）；型錄沒有解釋兩種 Throughput 的量測條件。這是整理時的觀察，寫稿引用任一數字前請向產品確認條件。
 
-除 AL-300B_OT（DIN-rail）與 AL-6000B（2U）外，其餘機型皆為 1U Rackmount。AL-300B_OT 是唯一標示寬溫（-40°C to +70°C）與 DC 供電的機型；英文版同位置是不同規格的 AL-300B，見 [Data Sheet 差異](../issues/datasheet-discrepancies.md)。
+除 AL-300B_OT（DIN-rail）與 AL-6000B（2U）外，其餘機型皆為 1U Rackmount。AL-300B_OT 是唯一標示寬溫（-40°C to +70°C）與 DC 供電的機型；英文版同位置是另一款機型 AL-300B（Desktop，[使用者確認](../sources/human-2026-12-05-001.md) 兩者為不同機型），見 [Data Sheet 差異](../issues/datasheet-discrepancies.md)。
 
 ## 各產品型錄才有的重點
 
@@ -60,6 +60,6 @@ related: ["entity-agilelink", "entity-defensetrust", "entity-trafficshaper", "en
 ## 使用提醒
 
 - 效能數字引用時加上型錄日期與「依授權而定」，連線數若出自 AgileLink 要保留「理論值」。
-- 不要引用 DefenseTrust 型錄的「每天更新」「誤報率近乎零」「業界最快」，改用 [核准口徑](../issues/threat-intel-figures.md)。
+- 不要引用 DefenseTrust 型錄的「每天更新」「誤報率近乎零」「業界最快」（型錄已確認會改版），改用 [核准口徑](../issues/threat-intel-figures.md)。
 - 價格、Coming Soon 功能與語言版本差異在確認前不要對外使用，清單見 [Data Sheet 差異](../issues/datasheet-discrepancies.md)。
 - 型錄日期落在 [訊息時間軸](messaging-timeline.md) 的 2026 年第二至第四季，可對照同期官網文章的說法。

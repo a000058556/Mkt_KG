@@ -69,5 +69,6 @@
   "TS-3000A": "entity-trafficshaper",
   "TS-5000A": "entity-trafficshaper",
   "IPAM": "entity-trafficshaper",
-  "802.1X": "entity-trafficshaper"
+  "802.1X": "entity-trafficshaper",
+  "AL-300B_OT": "entity-agilelink"
 }

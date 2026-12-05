@@ -88,6 +88,22 @@
       "review_due": "2027-05-01",
       "scope": "新稿提到 Jason Yen 時不需特別描述職稱；不涵蓋其他人員職稱。",
       "evidence_path": "raw/human/2026-11-01/human-2026-11-01-009/r1.json"
+    },
+    {
+      "claim_id": "claim-agilelink-al300b-models",
+      "approved_by": "key.tsai@uguard.com.tw",
+      "approved_at": "2026-12-05",
+      "review_due": "2027-06-05",
+      "scope": "AL-300B 與 AL-300B_OT 為兩款機型；不涵蓋兩款的規格數值、銷售地區或是否仍在銷售。",
+      "evidence_path": "raw/human/2026-12-05/human-2026-12-05-001/r1.json"
+    },
+    {
+      "claim_id": "claim-datasheet-revision-planned",
+      "approved_by": "key.tsai@uguard.com.tw",
+      "approved_at": "2026-12-05",
+      "review_due": "2027-06-05",
+      "scope": "型錄將改版；不涵蓋改版時程、修改內容或 DefenseTrust 以外的型錄。",
+      "evidence_path": "raw/human/2026-12-05/human-2026-12-05-001/r1.json"
     }
   ]
 }

@@ -9,7 +9,7 @@ status: "source_reported"
 created: "2026-12-05"
 updated: "2026-12-05"
 sources: ["datasheet-agilelink"]
-related: ["entity-agilelink", "entity-warptunnel", "concept-global-traffic-collaboration", "entity-x-view", "issue-datasheet-discrepancies", "synthesis-datasheet-spec-summary"]
+related: ["entity-agilelink", "entity-warptunnel", "concept-global-traffic-collaboration", "entity-x-view", "issue-datasheet-discrepancies", "synthesis-datasheet-spec-summary", "human-2026-12-05-001"]
 ---
 
 # AgileLink Data Sheet（2026-09-16）
@@ -74,7 +74,7 @@ related: ["entity-agilelink", "entity-warptunnel", "concept-global-traffic-colla
 
 ## 英文版差異
 
-英文版第一欄機型寫 **AL-300B**（沒有 _OT），規格與繁中 AL-300B_OT 不同：GbE RJ45 6 埠、無 SFP 與 2.5GbE、Desktop、40W single power supply、工作溫度與其他機型同為 0°C to +45°C、Concurrent SSL VPN 帳號數 20、SSL VPN 支援作業系統列涵蓋全機型。效能四列與 WarpTunnel 隧道數相同。英文版應用類別範例多列 PPStream，流量管控規則未列「多階段加倍懲罰」。是兩款不同機型還是其中一版有誤，來源無法判斷，見 [Data Sheet 差異](../issues/datasheet-discrepancies.md)。
+英文版第一欄機型寫 **AL-300B**（沒有 _OT），規格與繁中 AL-300B_OT 不同：GbE RJ45 6 埠、無 SFP 與 2.5GbE、Desktop、40W single power supply、工作溫度與其他機型同為 0°C to +45°C、Concurrent SSL VPN 帳號數 20、SSL VPN 支援作業系統列涵蓋全機型。效能四列與 WarpTunnel 隧道數相同。英文版應用類別範例多列 PPStream，流量管控規則未列「多階段加倍懲罰」。型錄本身沒有說明兩者關係；經 [使用者確認](human-2026-12-05-001.md)（2026-12-05），AL-300B 與 AL-300B_OT 是兩款不同機型，不是翻譯錯誤。見 [Data Sheet 差異](../issues/datasheet-discrepancies.md)。
 
 ## 時效與限制
 

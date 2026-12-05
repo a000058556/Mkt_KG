@@ -9,7 +9,7 @@ status: "source_reported"
 created: "2026-12-05"
 updated: "2026-12-05"
 sources: ["datasheet-defensetrust"]
-related: ["entity-defensetrust", "entity-cloud-platforms", "issue-threat-intel-figures", "issue-datasheet-discrepancies", "concept-ngfw-complement", "synthesis-datasheet-spec-summary"]
+related: ["entity-defensetrust", "entity-cloud-platforms", "issue-threat-intel-figures", "issue-datasheet-discrepancies", "concept-ngfw-complement", "synthesis-datasheet-spec-summary", "human-2026-12-05-001"]
 ---
 
 # DefenseTrust Data Sheet（2026-10-05）
@@ -77,7 +77,7 @@ related: ["entity-defensetrust", "entity-cloud-platforms", "issue-threat-intel-f
 
 ## 時效與限制
 
-- 「每天更新」「業界最快」「誤報率近乎零」「近乎零誤判」與 [核准口徑](../issues/threat-intel-figures.md) 不一致：經使用者確認的說法是「情資最晚每小時更新、DefenseTrust 每 3 分鐘請求」，且「零誤判／誤報率近乎零」不可使用。本文件這些句子只保留為來源紀錄，新稿不要引用；型錄本身是否改版見 [Data Sheet 差異](../issues/datasheet-discrepancies.md)。
+- 「每天更新」「業界最快」「誤報率近乎零」「近乎零誤判」與 [核准口徑](../issues/threat-intel-figures.md) 不一致：經使用者確認的說法是「情資最晚每小時更新、DefenseTrust 每 3 分鐘請求」，且「零誤判／誤報率近乎零」不可使用。本文件這些句子只保留為來源紀錄，新稿不要引用；經 [使用者確認](human-2026-12-05-001.md)（2026-12-05）型錄會改版，時程未定；見 [Data Sheet 差異](../issues/datasheet-discrepancies.md)。
 - 「攔截超過 80% 已知惡意網站」與核准口徑一致；「1,000,000~1,200,000」與核准的「百萬筆等級」一致。
 - 側欄寫「19 種類威脅情資」，規格表寫「情資類別 (15+)」，兩個數字同頁不一。
 - 「最全面」「防禦零時差攻擊」是絕對化措辭，沒有測試條件。

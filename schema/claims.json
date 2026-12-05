@@ -717,12 +717,13 @@
     },
     {
       "id": "claim-defensetrust-datasheet-wording",
-      "statement": "DefenseTrust 2026-10-05 Data Sheet 仍寫「情資資料庫每天更新」「業界最快」「誤報率近乎零」「近乎零誤判」「防禦零時差攻擊」，與 2026-11-01 核准口徑（最晚每小時更新；零誤判不可使用）不一致；Data Sheet 是否改版待使用者決定。",
-      "status": "needs_review",
+      "statement": "DefenseTrust 2026-10-05 Data Sheet 仍寫「情資資料庫每天更新」「業界最快」「誤報率近乎零」「近乎零誤判」「防禦零時差攻擊」，與 2026-11-01 核准口徑（最晚每小時更新；零誤判不可使用）不一致；2026-12-05 使用者確認型錄會改版（見 claim-datasheet-revision-planned）；改版前這些句子只作歷史來源用語，不得引用。",
+      "status": "historical_only",
       "sources": [
         "datasheet-defensetrust",
         "human-2026-11-01-002",
-        "human-2026-11-01-005"
+        "human-2026-11-01-005",
+        "human-2026-12-05-001"
       ],
       "locator": "繁中 PDF 第 1 頁產品簡介段與「精準阻擋&全球情報快速更新」三欄",
       "page_id": "issue-datasheet-discrepancies",
@@ -767,15 +768,42 @@
     },
     {
       "id": "claim-datasheet-language-differences",
-      "statement": "Data Sheet 繁中與英文版規格不一致：AgileLink 入門機型（AL-300B_OT 與 AL-300B 的介面、外型、電源、溫度及 SSL VPN 帳號數）、TrafficShaper TS-100A（Bypass 組數、SFP 埠數）、報表匯出格式與 2FA 列；另有同系列應用程式數量 9,100± 與 10,000±、情資種類 19 與 15+ 的口徑差異。以繁中為準只決定採用版本，正確數值待產品確認。",
+      "statement": "Data Sheet 繁中與英文版規格不一致：AgileLink 入門機型（AL-300B_OT 與 AL-300B 的介面、外型、電源、溫度及 SSL VPN 帳號數）、TrafficShaper TS-100A（Bypass 組數、SFP 埠數）、報表匯出格式與 2FA 列；另有同系列應用程式數量 9,100± 與 10,000±、情資種類 19 與 15+ 的口徑差異。以繁中為準只決定採用版本，正確數值待產品確認。 2026-12-05 使用者確認 AL-300B 與 AL-300B_OT 是兩款機型（見 claim-agilelink-al300b-models），AgileLink 入門機型一項已解決；其餘仍待確認。",
       "status": "needs_review",
       "sources": [
         "datasheet-agilelink",
         "datasheet-trafficshaper",
         "datasheet-defensetrust",
-        "datasheet-defensecloud"
+        "datasheet-defensecloud",
+        "human-2026-12-05-001"
       ],
       "locator": "各 PDF 第 2 頁規格表；逐項見 issue-datasheet-discrepancies",
+      "page_id": "issue-datasheet-discrepancies",
+      "as_of": "2026-12-05",
+      "valid_until": null
+    },
+    {
+      "id": "claim-agilelink-al300b-models",
+      "statement": "AL-300B 與 AL-300B_OT 是兩款不同的 AgileLink 機型（使用者 2026-12-05 確認）；繁中型錄列 AL-300B_OT、英文型錄列 AL-300B，兩者規格不同不是翻譯錯誤。各自規格數值仍為型錄說法，未另核准。",
+      "status": "approved_current",
+      "sources": [
+        "human-2026-12-05-001",
+        "datasheet-agilelink"
+      ],
+      "locator": "raw/human human-2026-12-05-001 r1.json statements_verbatim[0]",
+      "page_id": "entity-agilelink",
+      "as_of": "2026-12-05",
+      "valid_until": null
+    },
+    {
+      "id": "claim-datasheet-revision-planned",
+      "statement": "型錄會改版（使用者 2026-12-05 確認）；DefenseTrust 型錄中與核准口徑不符的說法不比照「舊文章不修改」。改版時程與內容未確認，改版前現行型錄的該等句子不得引用。",
+      "status": "approved_current",
+      "sources": [
+        "human-2026-12-05-001",
+        "datasheet-defensetrust"
+      ],
+      "locator": "raw/human human-2026-12-05-001 r1.json statements_verbatim[0]",
       "page_id": "issue-datasheet-discrepancies",
       "as_of": "2026-12-05",
       "valid_until": null
