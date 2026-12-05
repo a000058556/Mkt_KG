@@ -1,0 +1,20 @@
+{
+  "source_type": "human_confirmation",
+  "source_id": "human-2026-12-05-009",
+  "confirmed_at": "2026-12-05",
+  "confirmed_by": "key.tsai@uguard.com.tw",
+  "channel": "Claude Code session with the knowledge-base maintainer",
+  "context": "After the agent viewed the logged-in DefenseCloud subscribe page (official-defensecloud-site r2) and reported the four enterprise plan limits and that the page shows no price, it asked (1) whether enterprise pricing stays as contact-sales and (2) whether the enterprise limits are approved as current claims.",
+  "statements_verbatim": [
+    "企業方案報價洽業務，額度核准為現行宣稱"
+  ],
+  "interpretation": {
+    "pricing": "DefenseCloud enterprise plan pricing is not published; copy should say to contact UGUARD sales and must not state or estimate a price.",
+    "limits": "The enterprise plan limits seen on the service site on 2026-12-05 (Enterprise-M/L/XL/Cus: unlimited daily queries, API plan, API intel list 300,000 / 500,000 / 1,000,000 / unlimited records, 30 list retrievals per day) are approved as current claims."
+  },
+  "not_confirmed": [
+    "Whether the 1-year purchase term shown on the page is the only term offered",
+    "External naming of the custom tier (site: Enterprise-Cus; datasheet: Enterprise Custom)",
+    "Any enterprise price figure"
+  ]
+}

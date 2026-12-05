@@ -200,6 +200,22 @@
       "review_due": "2027-06-05",
       "scope": "DefenseTrust 情資類別數寫 15+；不涵蓋 DefenseCloud 網站的類別數（14 或 17）。發布前人工對照最新型錄。",
       "evidence_path": "raw/human/2026-12-05/human-2026-12-05-008/r1.json"
+    },
+    {
+      "claim_id": "claim-defensecloud-enterprise-limits",
+      "approved_by": "key.tsai@uguard.com.tw",
+      "approved_at": "2026-12-05",
+      "review_due": "2027-06-05",
+      "scope": "四個企業方案的查詢上限、API 清單筆數與每日次數。不涵蓋購買年數、客製級距的對外名稱、價格。服務網站變動時以網站為準，發布前人工重新查網站。",
+      "evidence_path": "raw/human/2026-12-05/human-2026-12-05-009/r1.json"
+    },
+    {
+      "claim_id": "claim-defensecloud-enterprise-pricing",
+      "approved_by": "key.tsai@uguard.com.tw",
+      "approved_at": "2026-12-05",
+      "review_due": "2027-06-05",
+      "scope": "企業方案報價寫「洽業務」。不核准任何金額。",
+      "evidence_path": "raw/human/2026-12-05/human-2026-12-05-009/r1.json"
     }
   ]
 }

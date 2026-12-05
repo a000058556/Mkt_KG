@@ -962,6 +962,32 @@
       "page_id": "entity-cloud-platforms",
       "as_of": "2026-12-05",
       "valid_until": null
+    },
+    {
+      "id": "claim-defensecloud-enterprise-limits",
+      "statement": "DefenseCloud 企業方案分 Enterprise-M、Enterprise-L、Enterprise-XL、Enterprise-Cus 四級：每日查詢皆無限制、皆含 API、API 情資清單每日可取用 30 次；API 情資清單取得筆數為 300,000／500,000／1,000,000／無限制（使用者 2026-12-05 核准，依據當日服務網站訂閱頁）。以服務網站為準，引用前重新查網站。",
+      "status": "approved_current",
+      "sources": [
+        "human-2026-12-05-009",
+        "official-defensecloud-site"
+      ],
+      "locator": "raw/human human-2026-12-05-009 r1.json statements_verbatim[0]",
+      "page_id": "entity-cloud-platforms",
+      "as_of": "2026-12-05",
+      "valid_until": null
+    },
+    {
+      "id": "claim-defensecloud-enterprise-pricing",
+      "statement": "DefenseCloud 企業方案報價洽業務（使用者 2026-12-05 確認）；服務網站與型錄都沒有企業方案價格，稿件不得寫出或推算金額。",
+      "status": "approved_current",
+      "sources": [
+        "human-2026-12-05-009",
+        "official-defensecloud-site"
+      ],
+      "locator": "raw/human human-2026-12-05-009 r1.json statements_verbatim[0]",
+      "page_id": "entity-cloud-platforms",
+      "as_of": "2026-12-05",
+      "valid_until": null
     }
   ]
 }

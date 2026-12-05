@@ -9,7 +9,7 @@ status: "source_reported"
 created: "2026-12-05"
 updated: "2026-12-05"
 sources: ["official-defensecloud-site"]
-related: ["entity-cloud-platforms", "human-2026-12-05-003", "datasheet-defensecloud", "issue-threat-intel-figures", "issue-datasheet-discrepancies", "entity-defensetrust", "human-2026-12-05-004", "human-2026-12-05-005", "human-2026-12-05-006", "human-2026-12-05-008"]
+related: ["entity-cloud-platforms", "human-2026-12-05-003", "datasheet-defensecloud", "issue-threat-intel-figures", "issue-datasheet-discrepancies", "entity-defensetrust", "human-2026-12-05-004", "human-2026-12-05-005", "human-2026-12-05-006", "human-2026-12-05-008", "human-2026-12-05-009"]
 ---
 
 # DefenseCloud 服務網站（2026-12-05 快照）
@@ -51,7 +51,7 @@ related: ["entity-cloud-platforms", "human-2026-12-05-003", "datasheet-defensecl
 | Enterprise-XL | 無限制 | 是 | 1,000,000 | 30 | 1 年 |
 | Enterprise-Cus | 無限制 | 是 | 無限制 | 30 | 1 年 |
 
-- **頁面沒有任何價格或幣別**。企業方案報價仍須洽業務。
+- **頁面沒有任何價格或幣別**。經 [使用者確認](human-2026-12-05-009.md)（2026-12-05）企業方案報價洽業務，上表額度核准為現行宣稱。
 - 與 [DefenseCloud 型錄](datasheet-defensecloud.md) 對照：四個級距的額度（30 萬／50 萬／100 萬／無限制、每日 30 次、查詢無限制）完全相同。名稱寫法不同：網站 Enterprise-M／L／XL／Cus，型錄 Enterprise M／L／XL／Custom。
 - 申請區塊：可勾選「提出客製方案申請」、填購買年數（預設 1）；「送出申請後，管理員審核通過會寄送啟用序號到企業信箱。」另有「啟用企業方案」輸入序號的欄位。與 r1 介面文字的描述一致。
 - 企業帳號的訂閱頁只顯示企業方案，沒有顯示四個月訂閱方案。

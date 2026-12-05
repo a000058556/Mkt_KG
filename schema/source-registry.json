@@ -3439,6 +3439,31 @@
       "ingested_record_sha256": {
         "zh-TW": "de93c5f3631220ef32da948dd0caedae44374b92cbc5da4ea227fc0d68c0d3fc"
       }
+    },
+    {
+      "id": "human-2026-12-05-009",
+      "kind": "human",
+      "title": "使用者確認：DefenseCloud 企業方案報價洽業務、額度核准",
+      "url": null,
+      "published_at": "2026-12-05",
+      "source_updated_at": null,
+      "completeness": "full_verbatim_statement",
+      "provenance": "user_confirmation_in_session",
+      "variants": {
+        "zh-TW": {
+          "path": "raw/human/2026-12-05/human-2026-12-05-009/r1.json",
+          "pointer": "",
+          "file_sha256": "ef69b888bcb83be2a0c7e10bc6ffee72b1e10b94945e12b8a8c188cc62b0c100",
+          "record_sha256": "72991e6dbcdcef5c538ef2d849ce94d59b1c5c76bfc870a716510e3e7e45e8a0"
+        }
+      },
+      "ingest_status": "ingested",
+      "source_page": "wiki/sources/human-2026-12-05-009.md",
+      "ingested_at": "2026-12-05",
+      "ingest_run": "approval-018",
+      "ingested_record_sha256": {
+        "zh-TW": "72991e6dbcdcef5c538ef2d849ce94d59b1c5c76bfc870a716510e3e7e45e8a0"
+      }
     }
   ]
 }

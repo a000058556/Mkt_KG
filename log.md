@@ -208,3 +208,11 @@
 - 登入帳號自己的生效方案與到期日屬帳號資料，未記錄。
 - 更新：服務網站來源頁、雲端平台、來源缺口、human-2026-12-05-008 來源頁、README。
 - 未解：企業方案報價（無公開來源）；會員區其餘四頁與公開頁面未檢視；TrafficShaper 英文版獨有項目；人工確認的負責人與頻率。
+
+## [2026-12-05] correction | approval-018：DefenseCloud 企業方案額度核准、報價洽業務
+
+- 來源：human-2026-12-05-009，使用者原話「企業方案報價洽業務，額度核准為現行宣稱」，存為新 raw 並加入雜湊基準。
+- 核准：新增 claim-defensecloud-enterprise-limits 與 claim-defensecloud-enterprise-pricing（approved_current，複審 2027-06-05）。claim-defensecloud-site-enterprise-plans 保留為網站快照紀錄（source_reported）。
+- 範圍解讀：核准查詢上限、API 清單筆數與每日次數；購買年數、客製級距對外名稱、任何金額不在核准範圍。
+- 更新：雲端平台、服務網站來源頁、人工審核確認清單、來源缺口、README。
+- 未解：會員區其餘四頁未檢視；TrafficShaper 英文版獨有項目；人工確認的負責人與頻率。

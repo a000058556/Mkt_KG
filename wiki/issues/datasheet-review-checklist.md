@@ -8,7 +8,7 @@ language: "zh-TW"
 status: "needs_review"
 created: "2026-12-05"
 updated: "2026-12-05"
-sources: ["human-2026-12-05-007", "datasheet-agilelink", "datasheet-defensetrust", "datasheet-trafficshaper", "datasheet-agilecloud", "human-2026-12-05-001", "human-2026-12-05-002", "human-2026-12-05-003", "human-2026-12-05-008"]
+sources: ["human-2026-12-05-007", "datasheet-agilelink", "datasheet-defensetrust", "datasheet-trafficshaper", "datasheet-agilecloud", "human-2026-12-05-001", "human-2026-12-05-002", "human-2026-12-05-003", "human-2026-12-05-008", "human-2026-12-05-009", "official-defensecloud-site"]
 related: ["synthesis-datasheet-spec-summary", "issue-datasheet-discrepancies", "entity-agilelink", "entity-defensetrust", "entity-trafficshaper", "entity-cloud-platforms", "writing-product-article"]
 ---
 
@@ -86,6 +86,7 @@ related: ["synthesis-datasheet-spec-summary", "issue-datasheet-discrepancies", "
 ## 不在本清單的項目
 
 - **DefenseCloud 方案額度與價格**：以 [服務網站](../sources/official-defensecloud-site.md) 為準，引用前重新查網站。
+- ☐ DefenseCloud 企業方案額度（[使用者核准](../sources/human-2026-12-05-009.md)，2026-12-05）：Enterprise-M／L／XL／Cus，查詢無限制，API 情資清單 300,000／500,000／1,000,000／無限制，每日 30 次。企業方案頁需登入企業帳號才看得到，確認時由有帳號的人員查看。報價一律寫「洽業務」。
 - **型錄的宣傳措辭**（不中斷、不延遲、每天更新、誤報率近乎零、業界最快、防禦零時差攻擊）：不是規格數字，沒有核准，限制見 [Data Sheet 差異](datasheet-discrepancies.md)。
 - TrafficShaper 英文版獨有的 2FA 列、CSV 匯出與 RBAC 註記：尚未確認。
 

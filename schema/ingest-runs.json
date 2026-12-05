@@ -364,6 +364,18 @@
       "reference_only_sources": 0,
       "pending_sources": 0,
       "authorization": "User signed in to an enterprise account in Chrome and asked the agent to view https://defensecloud.uguardnetworks.com/subscribe (「已登入，再試一次」). Read-only; new revision r2 added to the existing source, r1 files untouched."
+    },
+    {
+      "id": "approval-018",
+      "date": "2026-12-05",
+      "state": "completed",
+      "sources": [
+        "human-2026-12-05-009"
+      ],
+      "full_text_sources": 1,
+      "reference_only_sources": 0,
+      "pending_sources": 0,
+      "authorization": "User statement 「企業方案報價洽業務，額度核准為現行宣稱」 recorded verbatim as raw human evidence."
     }
   ]
 }
