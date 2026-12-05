@@ -126,3 +126,11 @@
 
 - 依使用者要求更新 README：來源 86 筆（全文 66、線索 20，含 9 筆使用者確認與官網夥伴快照）、131 頁、10 項 approved_current 宣稱、決策 Q10、範例草稿。
 - 新增「用 AI 撰寫推廣文章」展示段落，連到 templates/multichannel-campaign-prompt.md；補上 Windows 執行 `python -X utf8` 的提示。
+
+## [2026-12-05] ingest | ingest-004：五份產品 Data Sheet
+
+- 來源：使用者放入 raw/datasheet/ 的 10 個 PDF，登錄為 datasheet-agilelink、datasheet-defensetrust、datasheet-trafficshaper、datasheet-agilecloud、datasheet-defensecloud。原檔未移動；每個來源新增 manifest（raw/datasheet/2026-12-05/<id>/r1.json）記錄路徑與 SHA-256，並加入雜湊基準。
+- 閱讀：繁中五份逐頁閱讀；英文 AgileLink、TrafficShaper 與日文 DefenseCloud 同樣逐頁閱讀；英文 DefenseTrust、AgileCloud 只比對文字擷取。
+- 新增 7 頁：5 個來源頁、issue-datasheet-discrepancies、synthesis-datasheet-spec-summary。更新 AgileLink、DefenseTrust、TrafficShaper、雲端平台、X-View、WarpTunnel、GTC、情資數字、來源缺口、訊息時間軸，以及 README、Schema（補記 PDF 來源的 manifest 登錄方式，版本不變）。
+- claims 新增 8 筆（規格 4、GSLB Coming Soon 1、needs_review 3）；沒有新增核准。別名新增 22 個。
+- 未解：DefenseTrust 型錄的「每天更新／誤報率近乎零／業界最快」與核准口徑不符，是否改版待決定；AL-300B 與 AL-300B_OT、TS-100A 的繁中英文規格不同；DefenseCloud NT$ 價格時效未確認；型錄規格數字未核准。報告：reports/2026-12-05-ingest-004.md。

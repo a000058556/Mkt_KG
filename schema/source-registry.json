@@ -3020,6 +3020,171 @@
       "ingested_record_sha256": {
         "zh-TW": "7c222880faf61c924961649699d616420ec3fa4c2ea100f9471e887f108a68a8"
       }
+    },
+    {
+      "id": "datasheet-agilelink",
+      "kind": "datasheet",
+      "title": "AgileLink Data Sheet：新世代廣域網路管理暨 Starlink 低軌衛星整合",
+      "url": null,
+      "published_at": "2026-09-16",
+      "source_updated_at": null,
+      "retrieved_at": "2026-12-05",
+      "completeness": "full_pdf_read_zh_tw",
+      "provenance": "user_provided_file",
+      "variants": {
+        "zh-TW": {
+          "path": "raw/datasheet/2026-12-05/datasheet-agilelink/r1.json",
+          "pointer": "/variants/zh-TW",
+          "file_sha256": "43f53492c7587daa721dd748c882ca55c2f3ee9f7d7226e9f51aec809d71e0c4",
+          "record_sha256": "e3c8035bfe88a4c56b539353dd213a134e7f66ed61fcccacbf9d7a9f642f3d9f"
+        },
+        "en": {
+          "path": "raw/datasheet/2026-12-05/datasheet-agilelink/r1.json",
+          "pointer": "/variants/en",
+          "file_sha256": "43f53492c7587daa721dd748c882ca55c2f3ee9f7d7226e9f51aec809d71e0c4",
+          "record_sha256": "4fdfed074b1537b40701cf0c8dec5c730885d528ec7ffd897c8d8adae1998336"
+        }
+      },
+      "ingest_status": "ingested",
+      "source_page": "wiki/sources/datasheet-agilelink.md",
+      "ingested_at": "2026-12-05",
+      "ingest_run": "ingest-004",
+      "ingested_record_sha256": {
+        "zh-TW": "e3c8035bfe88a4c56b539353dd213a134e7f66ed61fcccacbf9d7a9f642f3d9f",
+        "en": "4fdfed074b1537b40701cf0c8dec5c730885d528ec7ffd897c8d8adae1998336"
+      }
+    },
+    {
+      "id": "datasheet-defensetrust",
+      "kind": "datasheet",
+      "title": "DefenseTrust Data Sheet：新世代威脅情資管理平台",
+      "url": null,
+      "published_at": "2026-10-05",
+      "source_updated_at": null,
+      "retrieved_at": "2026-12-05",
+      "completeness": "full_pdf_read_zh_tw",
+      "provenance": "user_provided_file",
+      "variants": {
+        "zh-TW": {
+          "path": "raw/datasheet/2026-12-05/datasheet-defensetrust/r1.json",
+          "pointer": "/variants/zh-TW",
+          "file_sha256": "f930f066dc6f19d395acc9a8a1a4475377a6051e66898b7de5ad9f3f488268ed",
+          "record_sha256": "aa7b9b1b3b8f748b2b5d1119d25a16715a429466a5911a9cb178428427a95547"
+        },
+        "en": {
+          "path": "raw/datasheet/2026-12-05/datasheet-defensetrust/r1.json",
+          "pointer": "/variants/en",
+          "file_sha256": "f930f066dc6f19d395acc9a8a1a4475377a6051e66898b7de5ad9f3f488268ed",
+          "record_sha256": "d3f59f9efde00864c64754c4eb19e13e861a50744d5eaa5ed023d2c45da7a8a1"
+        }
+      },
+      "ingest_status": "ingested",
+      "source_page": "wiki/sources/datasheet-defensetrust.md",
+      "ingested_at": "2026-12-05",
+      "ingest_run": "ingest-004",
+      "ingested_record_sha256": {
+        "zh-TW": "aa7b9b1b3b8f748b2b5d1119d25a16715a429466a5911a9cb178428427a95547",
+        "en": "d3f59f9efde00864c64754c4eb19e13e861a50744d5eaa5ed023d2c45da7a8a1"
+      }
+    },
+    {
+      "id": "datasheet-trafficshaper",
+      "kind": "datasheet",
+      "title": "TrafficShaper Data Sheet：新世代內網流量管理",
+      "url": null,
+      "published_at": "2026-09-16",
+      "source_updated_at": null,
+      "retrieved_at": "2026-12-05",
+      "completeness": "full_pdf_read_zh_tw",
+      "provenance": "user_provided_file",
+      "variants": {
+        "zh-TW": {
+          "path": "raw/datasheet/2026-12-05/datasheet-trafficshaper/r1.json",
+          "pointer": "/variants/zh-TW",
+          "file_sha256": "874e0c3555bef891ba1d5402b817c4a3e158b119c357cf565bb9067c2af0bf90",
+          "record_sha256": "132e647a93a71dcaae32611a3aa652e982b247e4ec2644bfc75d8146dd3b946e"
+        },
+        "en": {
+          "path": "raw/datasheet/2026-12-05/datasheet-trafficshaper/r1.json",
+          "pointer": "/variants/en",
+          "file_sha256": "874e0c3555bef891ba1d5402b817c4a3e158b119c357cf565bb9067c2af0bf90",
+          "record_sha256": "14eeeb82e3a17f20fd82af374795ce21952082a6c33b7056fc5276b893fe70a9"
+        }
+      },
+      "ingest_status": "ingested",
+      "source_page": "wiki/sources/datasheet-trafficshaper.md",
+      "ingested_at": "2026-12-05",
+      "ingest_run": "ingest-004",
+      "ingested_record_sha256": {
+        "zh-TW": "132e647a93a71dcaae32611a3aa652e982b247e4ec2644bfc75d8146dd3b946e",
+        "en": "14eeeb82e3a17f20fd82af374795ce21952082a6c33b7056fc5276b893fe70a9"
+      }
+    },
+    {
+      "id": "datasheet-agilecloud",
+      "kind": "datasheet",
+      "title": "AgileCloud Data Sheet：企業級 AI 雲端監控與告警服務",
+      "url": null,
+      "published_at": null,
+      "source_updated_at": null,
+      "retrieved_at": "2026-12-05",
+      "completeness": "full_pdf_read_zh_tw",
+      "provenance": "user_provided_file",
+      "variants": {
+        "zh-TW": {
+          "path": "raw/datasheet/2026-12-05/datasheet-agilecloud/r1.json",
+          "pointer": "/variants/zh-TW",
+          "file_sha256": "8b6c22f6b17c343d71fb106a3d49a6a00a4d90a97150b57b8ab7c0cace751da3",
+          "record_sha256": "dffbf2714b3debeeb0c075cd03130f14f408cb00700023f8a671572beefdf0d3"
+        },
+        "en": {
+          "path": "raw/datasheet/2026-12-05/datasheet-agilecloud/r1.json",
+          "pointer": "/variants/en",
+          "file_sha256": "8b6c22f6b17c343d71fb106a3d49a6a00a4d90a97150b57b8ab7c0cace751da3",
+          "record_sha256": "acad3f41c4298c80f56b8e2724263b9de7400e661c9c52ab389d58e3c9ca8aea"
+        }
+      },
+      "ingest_status": "ingested",
+      "source_page": "wiki/sources/datasheet-agilecloud.md",
+      "ingested_at": "2026-12-05",
+      "ingest_run": "ingest-004",
+      "ingested_record_sha256": {
+        "zh-TW": "dffbf2714b3debeeb0c075cd03130f14f408cb00700023f8a671572beefdf0d3",
+        "en": "acad3f41c4298c80f56b8e2724263b9de7400e661c9c52ab389d58e3c9ca8aea"
+      }
+    },
+    {
+      "id": "datasheet-defensecloud",
+      "kind": "datasheet",
+      "title": "DefenseCloud Data Sheet：SaaS 威脅情資雲服務平台",
+      "url": null,
+      "published_at": "2026-04-23",
+      "source_updated_at": null,
+      "retrieved_at": "2026-12-05",
+      "completeness": "full_pdf_read_zh_tw",
+      "provenance": "user_provided_file",
+      "variants": {
+        "zh-TW": {
+          "path": "raw/datasheet/2026-12-05/datasheet-defensecloud/r1.json",
+          "pointer": "/variants/zh-TW",
+          "file_sha256": "09e4598093c56bdf999611a23a3fcee539339b4df368d6f2319cbeb3433d6601",
+          "record_sha256": "aceca4fe6b000075943337d32ac74db248040179bc22a3dc6375e381a35f068c"
+        },
+        "jp": {
+          "path": "raw/datasheet/2026-12-05/datasheet-defensecloud/r1.json",
+          "pointer": "/variants/jp",
+          "file_sha256": "09e4598093c56bdf999611a23a3fcee539339b4df368d6f2319cbeb3433d6601",
+          "record_sha256": "d9226068261a4a0c4c48f08e888d8d3e4fecbf8e75d0e6c4fbc8c92254ca4059"
+        }
+      },
+      "ingest_status": "ingested",
+      "source_page": "wiki/sources/datasheet-defensecloud.md",
+      "ingested_at": "2026-12-05",
+      "ingest_run": "ingest-004",
+      "ingested_record_sha256": {
+        "zh-TW": "aceca4fe6b000075943337d32ac74db248040179bc22a3dc6375e381a35f068c",
+        "jp": "d9226068261a4a0c4c48f08e888d8d3e4fecbf8e75d0e6c4fbc8c92254ca4059"
+      }
     }
   ]
 }

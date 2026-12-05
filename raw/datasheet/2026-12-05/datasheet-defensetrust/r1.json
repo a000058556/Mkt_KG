@@ -1,0 +1,29 @@
+{
+  "source_id": "datasheet-defensetrust",
+  "revision": "r1",
+  "kind": "datasheet",
+  "title": "DefenseTrust Data Sheet：新世代威脅情資管理平台",
+  "received_at": "2026-12-05",
+  "provenance": "User placed the PDF files in raw/datasheet/ and asked for ingest on 2026-12-05; original distribution channel and URL not stated.",
+  "note": "Manifest only. The PDF files are the evidence; this record pins their paths and SHA-256 so the registry can reference binary sources.",
+  "variants": {
+    "zh-TW": {
+      "file": "raw/datasheet/(TW)DefenseTrust datasheet_261005.pdf",
+      "sha256": "77e0a81998d1cd411c10a00236e8ca9926c1872ffc2ec744c18cfea7c64e65f5",
+      "bytes": 1212144,
+      "pages": 2,
+      "footer_date": "Oct 05, 2026",
+      "filename_date": "261005",
+      "read_method": "visual_full"
+    },
+    "en": {
+      "file": "raw/datasheet/(EN)DefenseTrust datasheet_en_261005.pdf",
+      "sha256": "cef2001722e9f31ee28e07df8b484ccaa556d9e3cf471bded33153c3e73e2321",
+      "bytes": 1482601,
+      "pages": 2,
+      "footer_date": "Oct 05, 2026",
+      "filename_date": "261005",
+      "read_method": "text_extraction_only"
+    }
+  }
+}

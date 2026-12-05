@@ -1,0 +1,29 @@
+{
+  "source_id": "datasheet-trafficshaper",
+  "revision": "r1",
+  "kind": "datasheet",
+  "title": "TrafficShaper Data Sheet：新世代內網流量管理",
+  "received_at": "2026-12-05",
+  "provenance": "User placed the PDF files in raw/datasheet/ and asked for ingest on 2026-12-05; original distribution channel and URL not stated.",
+  "note": "Manifest only. The PDF files are the evidence; this record pins their paths and SHA-256 so the registry can reference binary sources.",
+  "variants": {
+    "zh-TW": {
+      "file": "raw/datasheet/(TW)Traffic Shaper _datasheet_260916.pdf",
+      "sha256": "cabc7bd0402d38fa9f502a6b2fd380027acf31579e888999eddff12f54b36ddb",
+      "bytes": 1770080,
+      "pages": 2,
+      "footer_date": "Sep 16, 2026",
+      "filename_date": "260916",
+      "read_method": "visual_full"
+    },
+    "en": {
+      "file": "raw/datasheet/(EN)Traffic Shaper _datasheet_260916.pdf",
+      "sha256": "68a9415c7cb1a890891c2975bf07e3147efca38c1a5c6fb588fcdb1d2e3e4c8e",
+      "bytes": 1580195,
+      "pages": 2,
+      "footer_date": "Sep 16, 2026",
+      "filename_date": "260916",
+      "read_method": "visual_full"
+    }
+  }
+}

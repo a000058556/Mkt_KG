@@ -6,7 +6,7 @@
 
 | 路徑 | 責任 |
 |---|---|
-| `raw/official/`、`raw/facebook/`、`raw/external/` | 不可變來源快照；新增可以，既有內容不可覆寫 |
+| `raw/official/`、`raw/facebook/`、`raw/external/`、`raw/human/`、`raw/datasheet/` | 不可變來源快照；新增可以，既有內容不可覆寫。human 為使用者確認原話，datasheet 為使用者提供的產品型錄 PDF |
 | `reading/`、`catalog/` | 前階段擷取衍生資料；不是已完成 Ingest 的 Wiki |
 | `wiki/sources/` | 已讀來源的摘要、原文定位、可信程度與限制 |
 | `wiki/entities/` | 公司、夥伴、產品等跨來源整合 |
@@ -75,6 +75,7 @@
 - 完成後記錄 ingested_at、ingest_run、ingested_record_sha256。相同 digest 重跑屬 no-op，不新增重複頁；回報即可。新修訂須保留舊 variants 於 `revisions` 後再更新當前 variants，並重讀受影響頁。
 - 初次 pilot 為 5 個邏輯來源（4 個全文、1 個摘要線索），不是 5 個 API 檔，也不是所有 76 筆來源已處理。
 - 新 raw 入庫後將檔案 SHA 加入 raw_sha256 基準；既有基準值不可藉重算來掩蓋修改。
+- 非 JSON 的來源檔（如 PDF）保留在原路徑與原檔名，另建 `raw/<kind>/YYYY-MM-DD/<source-id>/<revision>.json` manifest 記錄各語言檔案的路徑、SHA-256、頁數與文件日期；variants 指向 manifest 的 JSON Pointer。來源檔與 manifest 都加入 raw_sha256 基準；來源檔更新時新增 manifest 修訂。來源頁以「PDF 頁碼＋段落或表格名稱」定位。（2026-12-05 ingest-004 起採用，屬既有登錄規則的落地方式，Schema 版本不變。）
 
 ## 宣稱與人員核准
 

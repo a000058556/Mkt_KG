@@ -2,7 +2,7 @@
 
 先從產品、議題或寫作頁閱讀；需要查證時沿來源頁追溯 raw。頁面是來源化知識，不代表現行宣稱已核准。
 
-來源登錄 86 筆：全文已 Ingest 66、線索已登記 20、待處理 0。
+來源登錄 91 筆：全文已 Ingest 71、線索已登記 20、待處理 0。
 
 目前進度：[pilot 執行紀錄](schema/ingest-runs.json)；[首次整合發現](wiki/syntheses/pilot-findings.md)。
 
@@ -11,16 +11,16 @@
 ## 公司、夥伴與產品
 
 - [AAEON 研揚科技](wiki/entities/aaeon.md) — UGUARD 的硬體策略夥伴；記錄 2024 合作與 COMPUTEX 2025 共同展出的來源說法。（historical_only）
-- [AgileLink](wiki/entities/agilelink.md) — 整合多 WAN、策略路由與 DNS 安全定位的歷史產品敘述，與修補狀態分層保存。（source_reported）
+- [AgileLink](wiki/entities/agilelink.md) — 整合多 WAN、策略路由與 DNS 安全定位的產品敘述，加上 2026-09 型錄的機型與規格；與修補狀態分層保存。（source_reported）
 - [AgileShaper](wiki/entities/agileshaper.md) — TrafficShaper 的上位版，開發中，預計 2027 年下半年發布（使用者確認）。（needs_review）
 - [Axiomtek 艾訊](wiki/entities/axiomtek.md) — 工業電腦硬體夥伴；記錄 2025 合作公告、COMPUTEX 2026 共同展出與相容性說法。（source_reported）
 - [通路與代理夥伴](wiki/entities/channel-partners.md) — 官網 2026-11-01 精選夥伴清單與歷年代理公告的對照；以官網快照為現況依據。（source_reported）
-- [DefenseCloud 與 AgileCloud](wiki/entities/cloud-platforms.md) — DefenseCloud 情資雲與訂閱方案、AgileCloud 雲端監控的來源說法；數字口徑待確認。（source_reported）
-- [DefenseTrust](wiki/entities/defensetrust.md) — 整合情資比對、策略阻擋、部署與報表的來源說法，數字與絕對化用語另列待確認。（source_reported）
+- [DefenseCloud 與 AgileCloud](wiki/entities/cloud-platforms.md) — DefenseCloud 情資雲與訂閱方案、AgileCloud 雲端監控的來源說法，加上 2026 年型錄的方案表與 VM 配置；價格時效待確認。（source_reported）
+- [DefenseTrust](wiki/entities/defensetrust.md) — 整合情資比對、策略阻擋、部署與報表的來源說法，加上 2026-10 型錄的機型與規格；數字與絕對化用語另列待確認。（source_reported）
 - [Innotel](wiki/entities/innotel.md) — 2024 年宣布的越南品牌代理商；目前只有一篇官網短公告。（historical_only）
 - [MetaAge 邁達特](wiki/entities/metaage.md) — 保留 2026 合作公告中的代理與在地服務角色。（source_reported）
 - [朔宇科技 PETACOM](wiki/entities/shuoyu.md) — 2025 年簽約的台灣資安代理商，已從代理商中除名（使用者確認）；僅作歷史紀錄。（historical_only）
-- [TrafficShaper](wiki/entities/trafficshaper.md) — Layer 7 應用辨識、頻寬政策與 In-line／SPAN 部署的來源說法；上位版 AgileShaper 開發中。（source_reported）
+- [TrafficShaper](wiki/entities/trafficshaper.md) — Layer 7 應用辨識、頻寬政策與 In-line／SPAN 部署的來源說法，加上 2026-09 型錄的機型與規格；上位版 AgileShaper 開發中。（source_reported）
 - [UGUARD NETWORKS](wiki/entities/uguard.md) — 依試行來源整理公司定位與產品關聯，保留時間限制。（source_reported）
 - [WarpTunnel™](wiki/entities/warptunnel.md) — AgileLink 的多路徑 VPN／雲端隧道功能，記錄來源說法與「零時差」用語風險。（source_reported）
 - [X-View 集中報表](wiki/entities/x-view.md) — 跨 AgileLink、DefenseTrust、Traffic Shaper 的集中管理報表與 AI 情資報告說法。（source_reported）
@@ -58,11 +58,17 @@
 
 ## 綜合分析
 
+- [產品規格總覽：2026 年 Data Sheet](wiki/syntheses/datasheet-spec-summary.md) — 把五份型錄的機型、效能級距、部署模式與共通功能並排，供撰稿查規格；數值為型錄說法，未經核准。（inferred）
 - [產品訊息演進：2024–2026](wiki/syntheses/messaging-timeline.md) — 依官網 API 日期整理產品組合、主打訊息與合作夥伴的變化，供選題與避免引用過時說法。（inferred）
 - [首次 Ingest：可累積的行銷知識](wiki/syntheses/pilot-findings.md) — 以跨來源整合示範產品、合作、時效及文案觀察。（inferred）
 
 ## 來源摘要
 
+- [AgileCloud Data Sheet（檔名日期 2026-08-27）](wiki/sources/datasheet-agilecloud.md) — AgileCloud 產品型錄：集中化監控告警、雲端報表、AI 流量分析與異常偵測說明，以及 1~20 台設備的 VM 配置參考。（source_reported）
+- [AgileLink Data Sheet（2026-09-16）](wiki/sources/datasheet-agilelink.md) — AgileLink 產品型錄：STARLINK 整合、SLB、2FA、DNSSEC、GTC 說明與 AL-300B_OT～AL-6000B 六款機型規格表；繁中與英文版入門機型規格不同。（source_reported）
+- [DefenseCloud Data Sheet（繁中 2026-04-23／日文 2026-05-12）](wiki/sources/datasheet-defensecloud.md) — DefenseCloud 產品型錄：SaaS 情資查詢、結合 DefenseTrust、訂閱與買斷方案；繁中版列出 NT$ 月訂閱價格，日文版沒有價格。（source_reported）
+- [DefenseTrust Data Sheet（2026-10-05）](wiki/sources/datasheet-defensetrust.md) — DefenseTrust 產品型錄：情資平台說明、DefenseCloud 蜜罐與欺敵、DPDK 與 DT-1050／2120／3150 規格表；含與核准口徑不一致的「每天更新」「誤報率近乎零」。（source_reported）
+- [TrafficShaper Data Sheet（2026-09-16）](wiki/sources/datasheet-trafficshaper.md) — TrafficShaper 產品型錄：Layer 7 應用識別與流量管控、認證整合、資產識別與 TS-100A～TS-5000A 規格表；繁中與英文版 TS-100A 介面數不同。（source_reported）
 - [艾訊新聞：COMPUTEX 2026 攜手 UGUARD 展出](wiki/sources/external-285134be29ce.md) — 艾訊官網新聞的清單摘要，描述 COMPUTEX 2026 與 UGUARD 共同展出；屬已過期展會資訊。（reference_only）
 - [資安人轉載：UGUARD 攜手邁達特](wiki/sources/external-339127206f46.md) — 資安人科技網刊出的 UGUARD／邁達特合作新聞稿，與 iThome PR 版同題同稿。（reference_only）
 - [iThome 轉載：DefenseCloud 訂閱查詢全球黑名單](wiki/sources/external-37c35327340f.md) — iThome PR 頻道轉載官網 news/46，清單只有截斷摘要。（reference_only）
@@ -153,9 +159,10 @@
 ## 待確認與缺口
 
 - [待確認：公司資料與內文不一致](wiki/issues/content-inconsistencies.md) — 公司設立日、分公司、OpenAI 說法待確認；職稱已處理，原文瑕疵依決策不修改。（needs_review）
+- [待確認：Data Sheet 語言版本差異與不符核准口徑的說法](wiki/issues/datasheet-discrepancies.md) — 五份型錄的繁中／英日規格差異、DefenseTrust 型錄的禁用說法、DefenseCloud 價格時效與型錄內部數字不一；均待產品或業務確認。（needs_review）
 - [待確認：DefenseTrust CTA 指向 TrafficShaper](wiki/issues/facebook-cta.md) — 保留來源錯配，撰稿前確認應使用的產品連結。（needs_review）
 - [紀錄：news/45 中英日內容差異](wiki/issues/promotion-language.md) — 中文版多出產品說明段及主動防禦段 AgileLink 條件；依決策 Q8 以繁中為準。（historical_only）
-- [來源覆蓋與缺口](wiki/issues/source-gaps.md) — 76 個來源均已處理：56 全文、20 僅線索；FB 歷史、外部全文與圖片仍缺。（needs_review）
+- [來源覆蓋與缺口](wiki/issues/source-gaps.md) — 官網、FB、外部來源已全部處理，2026-12 新增五份產品型錄；FB 歷史、外部全文、圖片與部分語言版型錄仍缺。（needs_review）
 - [威脅情資數字：已核准口徑與禁用說法](wiki/issues/threat-intel-figures.md) — 情資頻率、量級、224 國與攔截超過 80% 已核准；零誤判不可使用。（source_reported）
 - [待確認：活動、修補進度與絕對化宣稱](wiki/issues/time-sensitive-claims.md) — 區分過期、歷史狀態及缺乏測試條件的宣傳措辭。（needs_review）
 - [紀錄：英日版翻譯差異](wiki/issues/translation-differences.md) — 英日版的反義、數量級、數字歸屬與增刪段落；以繁中為準，依決策 Q10 舊文章不修改。（historical_only）

@@ -7,9 +7,9 @@ summary: "依官網 API 日期整理產品組合、主打訊息與合作夥伴�
 language: "zh-TW"
 status: "inferred"
 created: "2026-11-01"
-updated: "2026-11-01"
-sources: ["official-news-001", "official-news-006", "official-news-007", "official-news-008", "official-news-009", "official-news-011", "official-news-017", "official-news-024", "official-news-032", "official-news-033", "official-news-035", "official-news-037", "official-news-039", "official-news-044", "official-news-045", "official-news-046", "official-news-048", "official-news-054", "official-news-055", "official-news-057", "official-news-058", "official-news-059"]
-related: ["entity-uguard", "entity-defensetrust", "entity-agilelink", "issue-threat-intel-figures"]
+updated: "2026-12-05"
+sources: ["official-news-001", "official-news-006", "official-news-007", "official-news-008", "official-news-009", "official-news-011", "official-news-017", "official-news-024", "official-news-032", "official-news-033", "official-news-035", "official-news-037", "official-news-039", "official-news-044", "official-news-045", "official-news-046", "official-news-048", "official-news-054", "official-news-055", "official-news-057", "official-news-058", "official-news-059", "datasheet-agilelink", "datasheet-defensetrust", "datasheet-trafficshaper", "datasheet-agilecloud", "datasheet-defensecloud"]
+related: ["entity-uguard", "entity-defensetrust", "entity-agilelink", "issue-threat-intel-figures", "synthesis-datasheet-spec-summary"]
 ---
 
 # 產品訊息演進：2024–2026
@@ -33,3 +33,7 @@ related: ["entity-uguard", "entity-defensetrust", "entity-agilelink", "issue-thr
 - 合作敘事從硬體夥伴（AAEON、艾訊）延伸到通路代理（Innotel、朔宇、邁達特）；代理現況都未確認。
 
 這是依來源日期的整理，不代表產品實際上市或停產時間。
+
+## 補充：2026 年產品型錄
+
+2026-12-05 收錄的五份產品型錄（DefenseCloud 2026-04、AgileCloud 2026-08、AgileLink 與 TrafficShaper 2026-09、DefenseTrust 2026-10）提供機型與規格數值，不是依發文日期排列的訊息，另整理在 [產品規格總覽](datasheet-spec-summary.md)。

@@ -3,13 +3,13 @@ schema_version: "1.0.0"
 id: "entity-defensetrust"
 type: "entity"
 title: "DefenseTrust"
-summary: "整合情資比對、策略阻擋、部署與報表的來源說法，數字與絕對化用語另列待確認。"
+summary: "整合情資比對、策略阻擋、部署與報表的來源說法，加上 2026-10 型錄的機型與規格；數字與絕對化用語另列待確認。"
 language: "zh-TW"
 status: "source_reported"
 created: "2026-11-01"
-updated: "2026-11-01"
-sources: ["facebook-pfbid0AMmGpcRMbRVaJt5HDHR6Ap49giTEcmR8sXYGvPregZ75e8PrgB4LLGuPNoL3Ap1Vl", "official-news-045", "official-news-060", "official-news-005", "official-news-006", "official-news-012", "official-news-013", "official-news-017", "official-news-018", "official-news-020", "official-news-024", "official-news-034", "official-news-041", "official-news-054", "official-news-055", "official-news-058"]
-related: ["human-2026-11-01-005", "human-2026-11-01-003", "human-2026-11-01-004", "human-2026-11-01-002", "concept-threat-intelligence", "issue-facebook-cta", "issue-time-sensitive-claims", "issue-promotion-language", "issue-threat-intel-figures", "concept-ngfw-complement", "concept-iso-27001", "entity-x-view", "entity-aaeon"]
+updated: "2026-12-05"
+sources: ["facebook-pfbid0AMmGpcRMbRVaJt5HDHR6Ap49giTEcmR8sXYGvPregZ75e8PrgB4LLGuPNoL3Ap1Vl", "official-news-045", "official-news-060", "official-news-005", "official-news-006", "official-news-012", "official-news-013", "official-news-017", "official-news-018", "official-news-020", "official-news-024", "official-news-034", "official-news-041", "official-news-054", "official-news-055", "official-news-058", "datasheet-defensetrust", "datasheet-defensecloud"]
+related: ["human-2026-11-01-005", "human-2026-11-01-003", "human-2026-11-01-004", "human-2026-11-01-002", "concept-threat-intelligence", "issue-facebook-cta", "issue-time-sensitive-claims", "issue-promotion-language", "issue-threat-intel-figures", "concept-ngfw-complement", "concept-iso-27001", "entity-x-view", "entity-aaeon", "issue-datasheet-discrepancies", "synthesis-datasheet-spec-summary"]
 ---
 
 # DefenseTrust
@@ -45,3 +45,14 @@ related: ["human-2026-11-01-005", "human-2026-11-01-003", "human-2026-11-01-004"
 ## 待確認
 
 [CTA 連結](../issues/facebook-cta.md) 目的地不符；[修補快照](../sources/official-news-060.md) 的驗證中狀態尚無較新資料。品牌別名 Defense Trust 僅用於檢索歸一，引用原文時保留原有拼法。
+
+## 型錄規格（2026-10-05 Data Sheet）
+
+[DefenseTrust 型錄](../sources/datasheet-defensetrust.md) 列出機型與數值，以下皆為型錄說法：
+
+- **機型**：DT-1050、DT-2120、DT-3150；Threat Protection Throughput 36／72／122 Gbps，同時連線數 8,000K／10,000K／16,000K，皆為 1U，RJ45 與 10G SFP+ 內建硬體 Bypass。依據：繁中 PDF 第 2 頁「硬體規格表」。
+- **情資相關規格**：全球威脅情報數量 (IP, Domain) 1,000,000~1,200,000，與核准的「百萬筆等級」一致；情資匯入 API／CSV 清單；情資類別 (15+)；AI 情資分析報表匯出 PDF／CSV／Markdown；工作模式 Inline／Mirror。
+- 型錄也列出應用識別、第七層流量管控、應用程式管理類別 (10,000±) 與內建 [X-View](x-view.md) 報表（含情報命中日誌）。
+- 與 DefenseCloud 的關係：型錄稱蜜罐與欺敵系統由 DefenseCloud 獵捕系統提供，並可追溯查詢 IP／URL／Domain；[DefenseCloud 型錄](../sources/datasheet-defensecloud.md) 的架構圖是 DefenseCloud 向 DefenseTrust 更新情資庫。
+
+**不可沿用的型錄句子**：型錄日期早於 2026-11-01 的使用者確認，仍寫「情資資料庫每天更新」「業界最快」「誤報率近乎零」「近乎零誤判」。新稿一律用上方核准口徑。型錄側欄寫「19 種類威脅情資」，規格表寫「情資類別 (15+)」，數字不一。見 [Data Sheet 差異](../issues/datasheet-discrepancies.md)；各產品並排見 [產品規格總覽](../syntheses/datasheet-spec-summary.md)。

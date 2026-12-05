@@ -678,6 +678,107 @@
       "page_id": "entity-uguard",
       "as_of": "2026-11-01",
       "valid_until": null
+    },
+    {
+      "id": "claim-agilelink-datasheet-specs",
+      "statement": "AgileLink 2026-09-16 Data Sheet 列出 AL-300B_OT／600B／1000B／3000B／5000B／6000B 的 WAN Throughput 4～80 Gbps、同時連線數 1,000K～12,000K（標示為最大理論值）等規格；註明效能依購買授權而定、規格可不另行通知修改。現行銷售型號與數值未核准。",
+      "status": "source_reported",
+      "sources": [
+        "datasheet-agilelink"
+      ],
+      "locator": "繁中 PDF 第 2 頁「硬體規格表」",
+      "page_id": "entity-agilelink",
+      "as_of": "2026-09-16",
+      "valid_until": null
+    },
+    {
+      "id": "claim-agilelink-gslb-coming-soon",
+      "statement": "AgileLink 2026-09-16 Data Sheet 把 SLB 的「GSLB 跨地區部署支援」標為 Coming Soon；不可寫成已提供。",
+      "status": "source_reported",
+      "sources": [
+        "datasheet-agilelink"
+      ],
+      "locator": "繁中 PDF 第 1 頁「SLB 伺服器負載平衡功能」第 4 點",
+      "page_id": "entity-agilelink",
+      "as_of": "2026-09-16",
+      "valid_until": null
+    },
+    {
+      "id": "claim-defensetrust-datasheet-specs",
+      "statement": "DefenseTrust 2026-10-05 Data Sheet 列出 DT-1050／2120／3150 的 Threat Protection Throughput 36／72／122 Gbps、全球威脅情報數量 1,000,000~1,200,000、工作模式 Inline／Mirror 等規格；註明效能依購買授權而定。現行銷售型號與數值未核准。",
+      "status": "source_reported",
+      "sources": [
+        "datasheet-defensetrust"
+      ],
+      "locator": "繁中 PDF 第 2 頁「硬體規格表」",
+      "page_id": "entity-defensetrust",
+      "as_of": "2026-10-05",
+      "valid_until": null
+    },
+    {
+      "id": "claim-defensetrust-datasheet-wording",
+      "statement": "DefenseTrust 2026-10-05 Data Sheet 仍寫「情資資料庫每天更新」「業界最快」「誤報率近乎零」「近乎零誤判」「防禦零時差攻擊」，與 2026-11-01 核准口徑（最晚每小時更新；零誤判不可使用）不一致；Data Sheet 是否改版待使用者決定。",
+      "status": "needs_review",
+      "sources": [
+        "datasheet-defensetrust",
+        "human-2026-11-01-002",
+        "human-2026-11-01-005"
+      ],
+      "locator": "繁中 PDF 第 1 頁產品簡介段與「精準阻擋&全球情報快速更新」三欄",
+      "page_id": "issue-datasheet-discrepancies",
+      "as_of": "2026-12-05",
+      "valid_until": null
+    },
+    {
+      "id": "claim-trafficshaper-datasheet-specs",
+      "statement": "TrafficShaper 2026-09-16 Data Sheet 列出 TS-100A／1000A／3000A／5000A 的 Link Speed with Shaping 5／10／20／40 Gbps、同時連線數 2,000K～10,000K、工作模式橋接 (Inline)／旁接 (SPAN) 等規格；註明效能依購買授權而定。現行銷售型號與數值未核准。",
+      "status": "source_reported",
+      "sources": [
+        "datasheet-trafficshaper"
+      ],
+      "locator": "繁中 PDF 第 2 頁「硬體規格表」",
+      "page_id": "entity-trafficshaper",
+      "as_of": "2026-09-16",
+      "valid_until": null
+    },
+    {
+      "id": "claim-agilecloud-datasheet",
+      "statement": "AgileCloud Data Sheet（檔名日期 2026-08-27）描述集中化監控告警、雲端報表與 AI 流量分析，並列出 1~20 台設備的 VM 配置參考（CPU 20 core、記憶體 64G、最低頻寬 100M、VMware ESXi 6.5／Proxmox VE 9.2）。「AI 預測」「合規管理」等效益未附驗證條件。",
+      "status": "source_reported",
+      "sources": [
+        "datasheet-agilecloud"
+      ],
+      "locator": "繁中 PDF 第 1 頁三項功能說明與「規格表」",
+      "page_id": "entity-cloud-platforms",
+      "as_of": "2026-08-27",
+      "valid_until": null
+    },
+    {
+      "id": "claim-defensecloud-datasheet-pricing",
+      "statement": "DefenseCloud 繁中 Data Sheet（頁尾 2026-04-23）列出月訂閱 Basic NT$299、Basic+ NT$599、Pro NT$2600、Pro+ NT$5200（每 30 天）及 Enterprise M／L／XL 情資資料集上限 30 萬／50 萬／100 萬筆；日文版（2026-05-12）未列價格。價格是否現行未確認，對外引用前需業務確認。",
+      "status": "needs_review",
+      "sources": [
+        "datasheet-defensecloud"
+      ],
+      "locator": "繁中 PDF 第 2 頁方案卡片；日文 PDF 第 2 頁",
+      "page_id": "entity-cloud-platforms",
+      "as_of": "2026-04-23",
+      "valid_until": null
+    },
+    {
+      "id": "claim-datasheet-language-differences",
+      "statement": "Data Sheet 繁中與英文版規格不一致：AgileLink 入門機型（AL-300B_OT 與 AL-300B 的介面、外型、電源、溫度及 SSL VPN 帳號數）、TrafficShaper TS-100A（Bypass 組數、SFP 埠數）、報表匯出格式與 2FA 列；另有同系列應用程式數量 9,100± 與 10,000±、情資種類 19 與 15+ 的口徑差異。以繁中為準只決定採用版本，正確數值待產品確認。",
+      "status": "needs_review",
+      "sources": [
+        "datasheet-agilelink",
+        "datasheet-trafficshaper",
+        "datasheet-defensetrust",
+        "datasheet-defensecloud"
+      ],
+      "locator": "各 PDF 第 2 頁規格表；逐項見 issue-datasheet-discrepancies",
+      "page_id": "issue-datasheet-discrepancies",
+      "as_of": "2026-12-05",
+      "valid_until": null
     }
   ]
 }

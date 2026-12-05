@@ -6,12 +6,13 @@
 
 ## 目前成果
 
-- 來源登錄 86 筆，全部處理：66 筆全文整合，20 筆只有線索（外部摘要或只有圖片的貼文），記為 reference_only。
+- 來源登錄 91 筆，全部處理：71 筆全文整合，20 筆只有線索（外部摘要或只有圖片的貼文），記為 reference_only。
   - 官網文章 60 篇與官網合作夥伴清單快照（2026-11-01）、FB 貼文 1 篇、外部來源 15 個。
   - 使用者確認 9 筆，存為 raw/human 的人工紀錄，作為核准依據。
+  - 產品型錄 5 份（AgileLink、DefenseTrust、TrafficShaper、AgileCloud、DefenseCloud，共 10 個 PDF），2026-12-05 收錄；機型與規格見 [產品規格總覽](wiki/syntheses/datasheet-spec-summary.md)，待確認事項見 [Data Sheet 差異](wiki/issues/datasheet-discrepancies.md)。
 - 官網三語算同一來源的不同版本，以繁中為主要來源（[決策 Q8](docs/DECISIONS.md)）；官網舊文章不修改，問題只記錄在 Wiki（決策 Q10）。
-- 131 個 Wiki 頁面：產品、夥伴、概念、活動、寫作、待確認事項與 [訊息時間軸](wiki/syntheses/messaging-timeline.md)。
-- 47 項宣稱中 10 項已由使用者核准為現行說法（approved_current）。例如：
+- 138 個 Wiki 頁面：產品、夥伴、概念、活動、寫作、待確認事項與 [訊息時間軸](wiki/syntheses/messaging-timeline.md)。
+- 55 項宣稱中 10 項已由使用者核准為現行說法（approved_current）。例如：
   - 情資最晚每小時更新，DefenseTrust 每 3 分鐘請求一次。
   - 情資保持在百萬筆等級、涵蓋 224 國，攔截超過 80% 已知惡意網站。
   - 健檢活動與汰舊換新方案仍在進行。

@@ -225,6 +225,24 @@
       "reference_only_sources": 0,
       "pending_sources": 0,
       "authorization": "User statement 「朔宇已從代理商中除名，Jason Yen是公司老闆不用特別描述，舊文章不修改」 recorded verbatim as raw human evidence."
+    },
+    {
+      "id": "ingest-004",
+      "date": "2026-12-05",
+      "state": "completed",
+      "sources": [
+        "datasheet-agilelink",
+        "datasheet-defensetrust",
+        "datasheet-trafficshaper",
+        "datasheet-agilecloud",
+        "datasheet-defensecloud"
+      ],
+      "full_text_sources": 5,
+      "reference_only_sources": 0,
+      "language_policy": "zh-TW primary (DECISIONS Q8). All five zh-TW PDFs read page by page (text and rendered pages). EN AgileLink, EN Traffic Shaper and JP DefenseCloud read the same way; EN DefenseTrust and EN AgileCloud compared from pdftotext output only.",
+      "method": "Single agent read the PDFs directly; binary files are pinned through a new manifest JSON per source under raw/datasheet/2026-12-05/. No sub-agents.",
+      "pending_sources": 0,
+      "authorization": "User said 「raw資料新增了產品的datasheet 幫我ingest到知識庫中」 on 2026-12-05."
     }
   ]
 }

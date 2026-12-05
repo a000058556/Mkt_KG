@@ -1,0 +1,29 @@
+{
+  "source_id": "datasheet-defensecloud",
+  "revision": "r1",
+  "kind": "datasheet",
+  "title": "DefenseCloud Data Sheet：SaaS 威脅情資雲服務平台",
+  "received_at": "2026-12-05",
+  "provenance": "User placed the PDF files in raw/datasheet/ and asked for ingest on 2026-12-05; original distribution channel and URL not stated.",
+  "note": "Manifest only. The PDF files are the evidence; this record pins their paths and SHA-256 so the registry can reference binary sources.",
+  "variants": {
+    "zh-TW": {
+      "file": "raw/datasheet/(TW)DefenseCloud_datasheet.pdf",
+      "sha256": "88f371795ab7f600258c6cf1009168b6912083368c54303ffd511fc39031b804",
+      "bytes": 2239094,
+      "pages": 2,
+      "footer_date": "Apr 23, 2026",
+      "filename_date": null,
+      "read_method": "visual_full"
+    },
+    "jp": {
+      "file": "raw/datasheet/(JP)DefenseCloud_datasheet_260512.pdf",
+      "sha256": "e9eedee86a2e5b55b1a27951a993ba3e37fb27796852b17b894f4c0a384f7e78",
+      "bytes": 2191982,
+      "pages": 2,
+      "footer_date": "May 12, 2026",
+      "filename_date": "260512",
+      "read_method": "visual_full"
+    }
+  }
+}

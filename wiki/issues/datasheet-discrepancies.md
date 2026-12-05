@@ -1,0 +1,84 @@
+---
+schema_version: "1.0.0"
+id: "issue-datasheet-discrepancies"
+type: "issue"
+title: "待確認：Data Sheet 語言版本差異與不符核准口徑的說法"
+summary: "五份型錄的繁中／英日規格差異、DefenseTrust 型錄的禁用說法、DefenseCloud 價格時效與型錄內部數字不一；均待產品或業務確認。"
+language: "zh-TW"
+status: "needs_review"
+created: "2026-12-05"
+updated: "2026-12-05"
+sources: ["datasheet-agilelink", "datasheet-defensetrust", "datasheet-trafficshaper", "datasheet-agilecloud", "datasheet-defensecloud", "human-2026-11-01-002", "human-2026-11-01-005"]
+related: ["issue-threat-intel-figures", "issue-translation-differences", "issue-time-sensitive-claims", "synthesis-datasheet-spec-summary", "entity-agilelink", "entity-defensetrust", "entity-trafficshaper", "entity-cloud-platforms"]
+---
+
+# 待確認：Data Sheet 語言版本差異與不符核准口徑的說法
+
+2026-12-05 Ingest 五份產品型錄（ingest-004）時發現的問題。依 [決策 Q8](../../docs/DECISIONS.md)，Wiki 採用繁中版數值；但以繁中為準只決定採用哪個版本，不代表繁中數值已被確認正確。規格差異若是英文版才對，繁中型錄就需要更正。
+
+## 1. 與核准口徑不一致（DefenseTrust 型錄）
+
+[DefenseTrust 型錄](../sources/datasheet-defensetrust.md)（2026-10-05）第 1 頁的說法，與 2026-11-01 使用者確認的 [情資數字口徑](threat-intel-figures.md) 對照：
+
+| 型錄寫法 | 核准口徑 | 處置 |
+|---|---|---|
+| 情資資料庫「每天更新」「全球情資，每日更新」 | 情資最晚每小時更新；DefenseTrust 每 3 分鐘請求（[澄清](../sources/human-2026-11-01-002.md)） | 新稿用核准口徑 |
+| 「誤報率近乎零」「對惡意 IP 的阻擋近乎零誤判」 | 不可使用（[確認](../sources/human-2026-11-01-005.md)） | 新稿不得引用 |
+| 「業界最快」「最全面」 | 未經確認，不建議使用 | 新稿不得引用 |
+| 「防禦零時差攻擊」 | 絕對化措辭，見 [時效及宣稱事項](time-sensitive-claims.md) | 保留條件或不用 |
+| 攔截超過 80% 已知惡意網站；情資 1,000,000~1,200,000 | 一致 | 可用 |
+
+型錄日期早於使用者確認，所以這不是新矛盾，而是型錄尚未跟上。[決策 Q10](../../docs/DECISIONS.md)「舊文章不修改」針對的是官網既有文章；型錄是仍在發送的銷售文件，是否比照不修改，**需使用者決定**。在決定前，本 Wiki 把這些句子視為歷史來源用語。
+
+## 2. 繁中與英文版規格不同
+
+| 產品 | 項目 | 繁中版 | 英文版 |
+|---|---|---|---|
+| [AgileLink](../sources/datasheet-agilelink.md) | 入門機型名稱 | AL-300B_OT | AL-300B |
+| | GbE RJ45／GbE SFP／2.5GbE RJ45 | 2／2／2 | 6／–／– |
+| | Form Factor | DIN-rail | Desktop |
+| | 電源 | 9 to 36V DC | 40W single power supply |
+| | 工作溫度 | -40°C to +70°C | 0°C to +45°C（與其他機型同列） |
+| | Concurrent SSL VPN 帳號數 | – | 20 |
+| | Client-based SSL VPN 支援作業系統 | –（其他機型有） | 全機型 |
+| [TrafficShaper](../sources/datasheet-trafficshaper.md) | TS-100A GbE RJ45／(Bypass 組數) | 6／(1) | 6／(2) |
+| | TS-100A GbE SFP | – | 2 |
+| | 歷史報表匯出格式 | PDF、Excel、HTML | PDF／Excel／CSV／HTML |
+| | 2FA 功能列 | 無 | 有 |
+| | RBAC 註記 | 三階層並支援限定管理內容 | IP/MAC scanning over Layer3 |
+
+AgileLink 兩版的效能數字相同（4 Gbps、300 Mbps、1,000K、50K、60 條隧道），只有硬體形態不同，比較像 AL-300B（桌上型）與 AL-300B_OT（工控 DIN 軌）是兩款機型、兩版各列其一；但來源沒有說明，這是推論。[AgileCloud 型錄](../sources/datasheet-agilecloud.md) 架構圖有「AgileLink OT」，可作旁證。**待確認：兩款是否都在銷售、各自的正確規格。**
+
+## 3. 型錄之間與型錄內部的口徑差異
+
+- **應用程式管理類別**：AgileLink 寫 (9,100±)，TrafficShaper 與 DefenseTrust 寫 (10,000±)。是否共用同一特徵庫未說明。
+- **情資種類**：DefenseTrust 型錄側欄「19 種類威脅情資」，同份規格表「情資類別 (15+)」。既有文章有「19 種惡意檢測引擎」「13 類」等說法，見 [情資數字](threat-intel-figures.md)。
+- **流量管控規則**：AgileLink 與 TrafficShaper 列有「自訂降速、多階段加倍懲罰、國別阻斷與限流」與「AI 分配」，DefenseTrust 沒有。可能是產品差異，未確認。
+- **DefenseTrust 工作模式** 寫 Inline／Mirror；TrafficShaper 寫橋接 (Inline)／旁接 (SPAN)。用詞不同，是否同義未說明。
+- **GTC 支援記錄類型**：型錄列 PTR、不列 AAAA；[news/7](../sources/official-news-007.md) 有 AAAA，[news/39](../sources/official-news-039.md) 無 PTR。見 [GTC](../concepts/global-traffic-collaboration.md)。
+
+## 4. 價格與版本時效（DefenseCloud、AgileCloud）
+
+- [DefenseCloud 型錄](../sources/datasheet-defensecloud.md) 繁中版（2026-04-23）列 NT$299／599／2600／5200 月訂閱價；較晚的日文版（2026-05-12）不列價格。繁中檔名沒有日期，無法確認是否為最新版。**待確認：現行價格、是否可對外引用。**
+- DefenseCloud 型錄是五份中最舊的；之後 DefenseTrust 型錄（2026-10）的情資數量寫 100～120 萬，DefenseCloud 截圖畫面約 160～170 萬，兩者是不同時間、不同口徑的數字，不要互相換算。
+- [AgileCloud 型錄](../sources/datasheet-agilecloud.md) 頁面沒有日期，繁中檔名 260827、英文檔名 260907。規格表建議 VMware ESXi 6.5，版本偏舊；型錄未說明是最低版本還是建議版本以外也支援。**待確認：部署形態（客戶自建 VM 或代管）、支援的產品線、超過 20 台設備的配置。**
+
+## 5. 絕對化與未定義的措辭
+
+- AgileLink「確保語音、視訊與關鍵應用不中斷、不延遲」：沒有切換時間或 SLA。
+- AgileLink GSLB 標示 Coming Soon：不可寫成已提供，上市時間未知。
+- TrafficShaper「AI Bandwidth」「AI 分配」、AgileCloud「AI 智慧流量分析與預測」「合規管理體系」：沒有機制或驗證說明。
+- DefenseCloud「IP 洗白機制（1 小時）」：運作方式未說明；日文版譯為 IP 白名單登錄功能。
+
+## 6. 原文瑕疵（僅記錄）
+
+DefenseTrust：「Porxy代理」「追朔查詢」「獵補系統」。AgileLink：「Agilelink」「頻寛」「：：」。DefenseCloud：版權列「PTE,. LTD.」；日文版殘留中文「無限制」。
+
+## 需要使用者決定
+
+1. DefenseTrust 型錄的「每天更新／誤報率近乎零／業界最快」是否改版，或比照決策 Q10 不修改。
+2. AL-300B 與 AL-300B_OT、TS-100A 的正確規格以哪一版為準。
+3. DefenseCloud 月訂閱價格是否現行、可否對外引用。
+4. 型錄規格數字（Throughput、連線數等）可否列為核准的現行宣稱；目前全部是 source_reported。
+
+規格整理見 [產品規格總覽](../syntheses/datasheet-spec-summary.md)；官網文章的翻譯差異另見 [翻譯差異](translation-differences.md)。

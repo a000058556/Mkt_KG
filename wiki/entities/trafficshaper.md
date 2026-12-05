@@ -3,13 +3,13 @@ schema_version: "1.0.0"
 id: "entity-trafficshaper"
 type: "entity"
 title: "TrafficShaper"
-summary: "Layer 7 應用辨識、頻寬政策與 In-line／SPAN 部署的來源說法；上位版 AgileShaper 開發中。"
+summary: "Layer 7 應用辨識、頻寬政策與 In-line／SPAN 部署的來源說法，加上 2026-09 型錄的機型與規格；上位版 AgileShaper 開發中。"
 language: "zh-TW"
 status: "source_reported"
 created: "2026-11-01"
-updated: "2026-11-01"
-sources: ["official-news-045", "official-news-060", "facebook-pfbid0AMmGpcRMbRVaJt5HDHR6Ap49giTEcmR8sXYGvPregZ75e8PrgB4LLGuPNoL3Ap1Vl", "official-news-008", "official-news-017", "official-news-024", "official-news-035", "official-news-044", "official-news-057", "human-2026-11-01-008"]
-related: ["issue-facebook-cta", "issue-time-sensitive-claims", "concept-traffic-management", "entity-agileshaper", "entity-x-view"]
+updated: "2026-12-05"
+sources: ["official-news-045", "official-news-060", "facebook-pfbid0AMmGpcRMbRVaJt5HDHR6Ap49giTEcmR8sXYGvPregZ75e8PrgB4LLGuPNoL3Ap1Vl", "official-news-008", "official-news-017", "official-news-024", "official-news-035", "official-news-044", "official-news-057", "human-2026-11-01-008", "datasheet-trafficshaper"]
+related: ["issue-facebook-cta", "issue-time-sensitive-claims", "concept-traffic-management", "entity-agileshaper", "entity-x-view", "issue-datasheet-discrepancies", "synthesis-datasheet-spec-summary"]
 ---
 
 # TrafficShaper
@@ -33,3 +33,14 @@ related: ["issue-facebook-cta", "issue-time-sensitive-claims", "concept-traffic-
 ## 待確認
 
 2026 COMPUTEX 預告的 [AgileShaper](agileshaper.md) 是 TrafficShaper 的上位版（[確認](../sources/human-2026-11-01-008.md)），仍在開發中、預計 2027 年下半年發布；TrafficShaper 之後是否繼續銷售未確認。「確保營運不中斷」等旁路說法沒有測試條件；產品名在原文有 Traffic Shaper／TrafficShaper 兩種寫法。
+
+## 型錄規格（2026-09-16 Data Sheet）
+
+[TrafficShaper 型錄](../sources/datasheet-trafficshaper.md) 把產品定位為「新世代內網流量管理」，以下皆為型錄說法：
+
+- **機型**：TS-100A、TS-1000A、TS-3000A、TS-5000A；Link Speed with Shaping 5／10／20／40 Gbps，同時連線數 2,000K～10,000K，皆為 1U，RJ45 與 10G SFP+ 內建硬體 Bypass。依據：繁中 PDF 第 2 頁「硬體規格表」。
+- **型錄新增、既有文章未見的功能**：資產識別（資產特徵資料庫 600+）、IPAM、防止私接 DHCP、跨三層 MAC 識別、AAA 認證 (802.1X)，帳號來源含 RADIUS／AD／LDAP／POP3／SSO／Gmail、Google FIM、訪客帳號管理、終端管理（共享上網管理、移動裝置發現、終端提醒）、IPv6、RBAC。依據：第 1 頁三個功能區塊與第 2 頁「網路功能」「終端管理」。
+- 應用程式管理類別 (10,000±)、網頁類別 (64+)；工作模式寫橋接 (Inline)／旁接 (SPAN)，與既有文章的 In-line／SPAN 說法一致。
+- 「AI Bandwidth（智能）」「AI 分配」只有名稱，沒有機制說明。
+
+限制：型錄自註效能依購買授權而定。TS-100A 的 Bypass 組數與 SFP 埠數在繁中、英文版不同，見 [Data Sheet 差異](../issues/datasheet-discrepancies.md)。型錄沒有提到 AgileShaper。各產品並排見 [產品規格總覽](../syntheses/datasheet-spec-summary.md)。

@@ -1,0 +1,29 @@
+{
+  "source_id": "datasheet-agilecloud",
+  "revision": "r1",
+  "kind": "datasheet",
+  "title": "AgileCloud Data Sheet：企業級 AI 雲端監控與告警服務",
+  "received_at": "2026-12-05",
+  "provenance": "User placed the PDF files in raw/datasheet/ and asked for ingest on 2026-12-05; original distribution channel and URL not stated.",
+  "note": "Manifest only. The PDF files are the evidence; this record pins their paths and SHA-256 so the registry can reference binary sources.",
+  "variants": {
+    "zh-TW": {
+      "file": "raw/datasheet/(TW)AgileCloud_datasheet_260827.pdf",
+      "sha256": "cee1ead4a791dfef0b0c88648d854924e58c122f8a40685038fbfee8f1fd3066",
+      "bytes": 1821531,
+      "pages": 1,
+      "footer_date": null,
+      "filename_date": "260827",
+      "read_method": "visual_full"
+    },
+    "en": {
+      "file": "raw/datasheet/(EN)AgileCloud_datasheet_260907.pdf",
+      "sha256": "f443ac2da01f5cdb6b418df27521d1b74d8794c485cc6f9d9cc42208a6199c1e",
+      "bytes": 1382775,
+      "pages": 1,
+      "footer_date": null,
+      "filename_date": "260907",
+      "read_method": "text_extraction_only"
+    }
+  }
+}

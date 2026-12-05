@@ -1,0 +1,29 @@
+{
+  "source_id": "datasheet-agilelink",
+  "revision": "r1",
+  "kind": "datasheet",
+  "title": "AgileLink Data Sheet：新世代廣域網路管理暨 Starlink 低軌衛星整合",
+  "received_at": "2026-12-05",
+  "provenance": "User placed the PDF files in raw/datasheet/ and asked for ingest on 2026-12-05; original distribution channel and URL not stated.",
+  "note": "Manifest only. The PDF files are the evidence; this record pins their paths and SHA-256 so the registry can reference binary sources.",
+  "variants": {
+    "zh-TW": {
+      "file": "raw/datasheet/(TW)AgileLink_datasheet_260916.pdf",
+      "sha256": "8ce44ec1097f7ef3e910f0c3b1ac20fe30b91884b196cb4ff96bb7e45bafd20a",
+      "bytes": 3400117,
+      "pages": 2,
+      "footer_date": "Sep 16, 2026",
+      "filename_date": "260916",
+      "read_method": "visual_full"
+    },
+    "en": {
+      "file": "raw/datasheet/(EN)AgileLink_datasheet_260916.pdf",
+      "sha256": "bae6670c02736157b6b52baba99e2b6bf1b6e9e265cf43b5e33335b5ec1e15a6",
+      "bytes": 2920603,
+      "pages": 2,
+      "footer_date": "Sep 16, 2026",
+      "filename_date": "260916",
+      "read_method": "visual_full"
+    }
+  }
+}
