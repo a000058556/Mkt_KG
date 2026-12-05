@@ -1,0 +1,17 @@
+{
+  "source_type": "human_confirmation",
+  "source_id": "human-2026-12-05-011",
+  "confirmed_at": "2026-12-05",
+  "confirmed_by": "key.tsai@uguard.com.tw",
+  "channel": "Claude Code session with the knowledge-base maintainer",
+  "context": "Item the agent listed as outside approval-019: whether the other three DefenseCloud enterprise tiers are written Enterprise M / L / XL (datasheet, with a space) or Enterprise-M / L / XL (service site, with a hyphen).",
+  "statements_verbatim": [
+    "M／L／XL 以型錄寫法為主"
+  ],
+  "interpretation": {
+    "naming": "In external copy the three tiers are written as in the datasheet: Enterprise M, Enterprise L, Enterprise XL (with a space). The hyphenated site labels are not the wording for copy."
+  },
+  "not_confirmed": [
+    "Whether the service site labels will be changed to match"
+  ]
+}

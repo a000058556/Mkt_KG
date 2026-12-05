@@ -3489,6 +3489,31 @@
       "ingested_record_sha256": {
         "zh-TW": "7e84366638a1408e9aa55c2f40b18601b1d284b81eae8d088a20b4a4ef82f23a"
       }
+    },
+    {
+      "id": "human-2026-12-05-011",
+      "kind": "human",
+      "title": "使用者確認：企業方案 M／L／XL 以型錄寫法為主",
+      "url": null,
+      "published_at": "2026-12-05",
+      "source_updated_at": null,
+      "completeness": "full_verbatim_statement",
+      "provenance": "user_confirmation_in_session",
+      "variants": {
+        "zh-TW": {
+          "path": "raw/human/2026-12-05/human-2026-12-05-011/r1.json",
+          "pointer": "",
+          "file_sha256": "a16c10c70b04013480ce416fba2dbb269355837168c7c0e293442325500dd766",
+          "record_sha256": "803f92290d44337342f8c7457ca3e7d235962a824453292a6a11996ee851e077"
+        }
+      },
+      "ingest_status": "ingested",
+      "source_page": "wiki/sources/human-2026-12-05-011.md",
+      "ingested_at": "2026-12-05",
+      "ingest_run": "approval-020",
+      "ingested_record_sha256": {
+        "zh-TW": "803f92290d44337342f8c7457ca3e7d235962a824453292a6a11996ee851e077"
+      }
     }
   ]
 }

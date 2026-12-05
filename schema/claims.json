@@ -1015,6 +1015,20 @@
       "page_id": "entity-cloud-platforms",
       "as_of": "2026-12-05",
       "valid_until": null
+    },
+    {
+      "id": "claim-defensecloud-enterprise-tier-names",
+      "statement": "DefenseCloud 企業方案 M／L／XL 三級對外名稱以型錄寫法為主：Enterprise M、Enterprise L、Enterprise XL（空格，不加連字號）（使用者 2026-12-05 確認）。連同 Enterprise Custom，四級名稱都依型錄。",
+      "status": "approved_current",
+      "sources": [
+        "human-2026-12-05-011",
+        "datasheet-defensecloud",
+        "official-defensecloud-site"
+      ],
+      "locator": "raw/human human-2026-12-05-011 r1.json statements_verbatim[0]",
+      "page_id": "entity-cloud-platforms",
+      "as_of": "2026-12-05",
+      "valid_until": null
     }
   ]
 }

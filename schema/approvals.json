@@ -232,6 +232,14 @@
       "review_due": "2027-06-05",
       "scope": "企業方案以 1 年期為主要寫法。不核准多年期的存在或條件。",
       "evidence_path": "raw/human/2026-12-05/human-2026-12-05-010/r1.json"
+    },
+    {
+      "claim_id": "claim-defensecloud-enterprise-tier-names",
+      "approved_by": "key.tsai@uguard.com.tw",
+      "approved_at": "2026-12-05",
+      "review_due": "2027-06-05",
+      "scope": "企業方案 M／L／XL 在稿件中的名稱寫法。型錄改版若更動名稱，以新版型錄重新確認。",
+      "evidence_path": "raw/human/2026-12-05/human-2026-12-05-011/r1.json"
     }
   ]
 }
