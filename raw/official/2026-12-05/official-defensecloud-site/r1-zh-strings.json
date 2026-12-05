@@ -1,0 +1,3942 @@
+{
+ "note": "Derived extraction, not the page as rendered: every key:\"value\" pair containing CJK text in the front-end bundle, in bundle order. Section nesting is lost; keys repeat across sections. Includes address-form data (Taiwan county names).",
+ "bundle_url": "https://defensecloud.uguardnetworks.com/assets/index-633eae7f.js",
+ "bundle_sha256": "d9e28b7f29f6f9e0f13b5c76f90763d03a0b9fbd37af4228d9a79681a8890a03",
+ "strings": [
+  {
+   "offset": 245100,
+   "key": "title",
+   "text": "DefenseCloud | AI 威脅情資與 IP 風險評估"
+  },
+  {
+   "offset": 245140,
+   "key": "description",
+   "text": "DefenseCloud 提供 AI 風險評估、IP 情資查詢與威脅情報分析，協助團隊快速掌握可信度與攻擊風險。"
+  },
+  {
+   "offset": 252548,
+   "key": "label",
+   "text": "繁中"
+  },
+  {
+   "offset": 255508,
+   "key": "label",
+   "text": "繁中"
+  },
+  {
+   "offset": 257785,
+   "key": "切換為亮色模式",
+   "text": "切換為深色模式"
+  },
+  {
+   "offset": 1104082,
+   "key": "zh",
+   "text": "台灣"
+  },
+  {
+   "offset": 1104107,
+   "key": "zh",
+   "text": "香港"
+  },
+  {
+   "offset": 1104135,
+   "key": "zh",
+   "text": "澳門"
+  },
+  {
+   "offset": 1104172,
+   "key": "name",
+   "text": "彰化縣"
+  },
+  {
+   "offset": 1104221,
+   "key": "name",
+   "text": "嘉義市"
+  },
+  {
+   "offset": 1104266,
+   "key": "name",
+   "text": "嘉義縣"
+  },
+  {
+   "offset": 1104313,
+   "key": "name",
+   "text": "新竹縣"
+  },
+  {
+   "offset": 1104361,
+   "key": "name",
+   "text": "新竹市"
+  },
+  {
+   "offset": 1104407,
+   "key": "name",
+   "text": "花蓮縣"
+  },
+  {
+   "offset": 1104455,
+   "key": "name",
+   "text": "宜蘭縣"
+  },
+  {
+   "offset": 1104501,
+   "key": "name",
+   "text": "基隆市"
+  },
+  {
+   "offset": 1104547,
+   "key": "name",
+   "text": "高雄市"
+  },
+  {
+   "offset": 1104595,
+   "key": "name",
+   "text": "金門縣"
+  },
+  {
+   "offset": 1104642,
+   "key": "name",
+   "text": "連江縣"
+  },
+  {
+   "offset": 1104693,
+   "key": "name",
+   "text": "苗栗縣"
+  },
+  {
+   "offset": 1104740,
+   "key": "name",
+   "text": "南投縣"
+  },
+  {
+   "offset": 1104787,
+   "key": "name",
+   "text": "新北市"
+  },
+  {
+   "offset": 1104836,
+   "key": "name",
+   "text": "澎湖縣"
+  },
+  {
+   "offset": 1104883,
+   "key": "name",
+   "text": "屏東縣"
+  },
+  {
+   "offset": 1104932,
+   "key": "name",
+   "text": "台中市"
+  },
+  {
+   "offset": 1104979,
+   "key": "name",
+   "text": "台南市"
+  },
+  {
+   "offset": 1105024,
+   "key": "name",
+   "text": "台北市"
+  },
+  {
+   "offset": 1105069,
+   "key": "name",
+   "text": "台東縣"
+  },
+  {
+   "offset": 1105117,
+   "key": "name",
+   "text": "桃園市"
+  },
+  {
+   "offset": 1105163,
+   "key": "name",
+   "text": "雲林縣"
+  },
+  {
+   "offset": 1243900,
+   "key": "fallback",
+   "text": "請求 body 不是有效的 JSON。"
+  },
+  {
+   "offset": 1244015,
+   "key": "fallback",
+   "text": "ip 缺少或不是有效的 IP 位址。"
+  },
+  {
+   "offset": 1244132,
+   "key": "fallback",
+   "text": "查無此 IP 的情資資料。"
+  },
+  {
+   "offset": 1244252,
+   "key": "fallback",
+   "text": "已超過每日查詢上限。"
+  },
+  {
+   "offset": 1244367,
+   "key": "fallback",
+   "text": "limit 必須是有效的正整數。"
+  },
+  {
+   "offset": 1244493,
+   "key": "fallback",
+   "text": "riskScore 不是有效的分數或分數區間。"
+  },
+  {
+   "offset": 1244623,
+   "key": "fallback",
+   "text": "category 不是有效的類別參數。"
+  },
+  {
+   "offset": 1244752,
+   "key": "fallback",
+   "text": "ipVersion 有帶入但不是 4、6 或 4,6。"
+  },
+  {
+   "offset": 1244885,
+   "key": "fallback",
+   "text": "已超過 API 清單每日請求上限。"
+  },
+  {
+   "offset": 1265235,
+   "key": "home",
+   "text": "首頁"
+  },
+  {
+   "offset": 1265245,
+   "key": "login",
+   "text": "登入"
+  },
+  {
+   "offset": 1265256,
+   "key": "register",
+   "text": "註冊"
+  },
+  {
+   "offset": 1265270,
+   "key": "memberStatus",
+   "text": "會員狀態"
+  },
+  {
+   "offset": 1265290,
+   "key": "memberProfile",
+   "text": "會員資料"
+  },
+  {
+   "offset": 1265311,
+   "key": "logout",
+   "text": "登出"
+  },
+  {
+   "offset": 1265323,
+   "key": "langZh",
+   "text": "中文"
+  },
+  {
+   "offset": 1265357,
+   "key": "loginTitle",
+   "text": "登入"
+  },
+  {
+   "offset": 1265373,
+   "key": "registerTitle",
+   "text": "註冊"
+  },
+  {
+   "offset": 1265406,
+   "key": "password",
+   "text": "密碼"
+  },
+  {
+   "offset": 1265420,
+   "key": "confirmPassword",
+   "text": "確認密碼"
+  },
+  {
+   "offset": 1265443,
+   "key": "firstName",
+   "text": "名字"
+  },
+  {
+   "offset": 1265458,
+   "key": "lastName",
+   "text": "姓氏"
+  },
+  {
+   "offset": 1265472,
+   "key": "country",
+   "text": "國家"
+  },
+  {
+   "offset": 1265485,
+   "key": "region",
+   "text": "地區 / 城市"
+  },
+  {
+   "offset": 1265502,
+   "key": "phone",
+   "text": "電話"
+  },
+  {
+   "offset": 1265513,
+   "key": "submitLogin",
+   "text": "登入"
+  },
+  {
+   "offset": 1265530,
+   "key": "submitRegister",
+   "text": "註冊"
+  },
+  {
+   "offset": 1265550,
+   "key": "noAccount",
+   "text": "還沒有帳號？"
+  },
+  {
+   "offset": 1265569,
+   "key": "hasAccount",
+   "text": "已經有帳號？"
+  },
+  {
+   "offset": 1265589,
+   "key": "createAccount",
+   "text": "建立帳號"
+  },
+  {
+   "offset": 1265610,
+   "key": "forgotPassword",
+   "text": "忘記密碼？"
+  },
+  {
+   "offset": 1265633,
+   "key": "accountNotVerified",
+   "text": "請先完成 Email 驗證。"
+  },
+  {
+   "offset": 1265669,
+   "key": "resendVerifyEmail",
+   "text": "重新寄送驗證信"
+  },
+  {
+   "offset": 1265697,
+   "key": "resendVerifyEmailSent",
+   "text": "驗證信已寄出，請檢查信箱。"
+  },
+  {
+   "offset": 1265735,
+   "key": "resendVerifyEmailFailed",
+   "text": "寄送失敗，請稍後再試。"
+  },
+  {
+   "offset": 1265781,
+   "key": "invalidCredentials",
+   "text": "帳號或密碼錯誤。"
+  },
+  {
+   "offset": 1265811,
+   "key": "accountNotVerified",
+   "text": "請先完成 Email 驗證。"
+  },
+  {
+   "offset": 1265847,
+   "key": "generic",
+   "text": "發生錯誤。"
+  },
+  {
+   "offset": 1265863,
+   "key": "accountPendingApproval",
+   "text": "企業帳號已完成 Email 驗證，正在等待管理員審核。"
+  },
+  {
+   "offset": 1265917,
+   "key": "createEnterpriseAccount",
+   "text": "註冊企業用戶"
+  },
+  {
+   "offset": 1265950,
+   "key": "registerPersonal",
+   "text": "一般用戶"
+  },
+  {
+   "offset": 1265974,
+   "key": "registerEnterprise",
+   "text": "註冊企業用戶"
+  },
+  {
+   "offset": 1266002,
+   "key": "registerPickerSubtitle",
+   "text": "請先選擇要建立的一般會員或企業用戶帳號。"
+  },
+  {
+   "offset": 1266048,
+   "key": "registerPickerBadgePersonal",
+   "text": "個人"
+  },
+  {
+   "offset": 1266081,
+   "key": "registerPickerBadgeEnterprise",
+   "text": "企業"
+  },
+  {
+   "offset": 1266116,
+   "key": "registerPickerPersonalHint",
+   "text": "使用名字、姓氏與 Email 完成註冊。"
+  },
+  {
+   "offset": 1266166,
+   "key": "registerPickerEnterpriseHint",
+   "text": "需填寫公司資料並完成 Email 驗證與管理員審核。"
+  },
+  {
+   "offset": 1266224,
+   "key": "registerPickerBack",
+   "text": "重新選擇帳號類型"
+  },
+  {
+   "offset": 1266254,
+   "key": "companyName",
+   "text": "企業名稱"
+  },
+  {
+   "offset": 1266273,
+   "key": "enterpriseEmail",
+   "text": "企業信箱"
+  },
+  {
+   "offset": 1266296,
+   "key": "taxId",
+   "text": "統一編號"
+  },
+  {
+   "offset": 1266309,
+   "key": "contactName",
+   "text": "聯絡人姓名"
+  },
+  {
+   "offset": 1266334,
+   "key": "success",
+   "text": "註冊成功，請至信箱點擊驗證連結。"
+  },
+  {
+   "offset": 1266361,
+   "key": "emailExists",
+   "text": "此 Email 已被註冊。"
+  },
+  {
+   "offset": 1266389,
+   "key": "required",
+   "text": "請填寫必填欄位。"
+  },
+  {
+   "offset": 1266423,
+   "key": "selectCountry",
+   "text": "請選擇國家"
+  },
+  {
+   "offset": 1266445,
+   "key": "selectRegion",
+   "text": "請選擇地區"
+  },
+  {
+   "offset": 1266466,
+   "key": "regionUnavailable",
+   "text": "目前無可選地區資料"
+  },
+  {
+   "offset": 1266510,
+   "key": "emailRequired",
+   "text": "請輸入 Email。"
+  },
+  {
+   "offset": 1266537,
+   "key": "emailInvalid",
+   "text": "請輸入有效的 Email 格式。"
+  },
+  {
+   "offset": 1266569,
+   "key": "enterpriseBusinessEmailRequired",
+   "text": "企業用戶請使用公司信箱"
+  },
+  {
+   "offset": 1266615,
+   "key": "passwordRequired",
+   "text": "請輸入密碼。"
+  },
+  {
+   "offset": 1266641,
+   "key": "passwordMinLength",
+   "text": "密碼至少需要 6 碼。"
+  },
+  {
+   "offset": 1266673,
+   "key": "passwordInvalid",
+   "text": "密碼不可包含空白字元。"
+  },
+  {
+   "offset": 1266703,
+   "key": "confirmPasswordRequired",
+   "text": "請再次輸入確認密碼。"
+  },
+  {
+   "offset": 1266740,
+   "key": "passwordMismatch",
+   "text": "兩次輸入的密碼不一致。"
+  },
+  {
+   "offset": 1266771,
+   "key": "firstNameRequired",
+   "text": "請輸入名字。"
+  },
+  {
+   "offset": 1266798,
+   "key": "firstNameInvalid",
+   "text": "請輸入有效的名字格式。"
+  },
+  {
+   "offset": 1266829,
+   "key": "lastNameRequired",
+   "text": "請輸入姓氏。"
+  },
+  {
+   "offset": 1266855,
+   "key": "lastNameInvalid",
+   "text": "請輸入有效的姓氏格式。"
+  },
+  {
+   "offset": 1266885,
+   "key": "countryRequired",
+   "text": "請選擇國家。"
+  },
+  {
+   "offset": 1266910,
+   "key": "countryInvalid",
+   "text": "請選擇有效的國家。"
+  },
+  {
+   "offset": 1266937,
+   "key": "regionRequired",
+   "text": "請選擇地區。"
+  },
+  {
+   "offset": 1266961,
+   "key": "regionInvalid",
+   "text": "請輸入有效的地區或城市格式。"
+  },
+  {
+   "offset": 1266992,
+   "key": "phoneRequired",
+   "text": "請輸入電話。"
+  },
+  {
+   "offset": 1267015,
+   "key": "phoneInvalid",
+   "text": "請輸入有效的電話號碼。"
+  },
+  {
+   "offset": 1267051,
+   "key": "network",
+   "text": "網路錯誤，請稍後再試。"
+  },
+  {
+   "offset": 1267073,
+   "key": "emailExists",
+   "text": "此 Email 已被註冊。"
+  },
+  {
+   "offset": 1267101,
+   "key": "missingRequiredFields",
+   "text": "請填寫所有必填欄位。"
+  },
+  {
+   "offset": 1267136,
+   "key": "invalidBody",
+   "text": "請求格式錯誤。"
+  },
+  {
+   "offset": 1267158,
+   "key": "serverError",
+   "text": "伺服器錯誤，請稍後再試。"
+  },
+  {
+   "offset": 1267185,
+   "key": "generic",
+   "text": "發生錯誤，請稍後再試。"
+  },
+  {
+   "offset": 1267207,
+   "key": "genericWithCode",
+   "text": "發生錯誤（{code}），請稍後再試。"
+  },
+  {
+   "offset": 1267246,
+   "key": "enterpriseSuccess",
+   "text": "企業帳號註冊成功，請先完成 Email 驗證；驗證後仍需等待管理員審核。"
+  },
+  {
+   "offset": 1267308,
+   "key": "title",
+   "text": "驗證 Email"
+  },
+  {
+   "offset": 1267325,
+   "key": "success",
+   "text": "驗證成功，請登入。"
+  },
+  {
+   "offset": 1267345,
+   "key": "failed",
+   "text": "驗證連結無效或已過期。"
+  },
+  {
+   "offset": 1267366,
+   "key": "pendingApproval",
+   "text": "Email 驗證完成，企業帳號正在等待管理員審核。"
+  },
+  {
+   "offset": 1267415,
+   "key": "title",
+   "text": "忘記密碼"
+  },
+  {
+   "offset": 1267428,
+   "key": "hint",
+   "text": "輸入您註冊的 Email，我們會寄送重設密碼連結。"
+  },
+  {
+   "offset": 1267461,
+   "key": "submit",
+   "text": "寄送重設連結"
+  },
+  {
+   "offset": 1267477,
+   "key": "success",
+   "text": "若該 Email 已註冊，您將收到重設連結，請檢查信箱。"
+  },
+  {
+   "offset": 1267516,
+   "key": "successSent",
+   "text": "重設密碼信已寄出，請檢查信箱。"
+  },
+  {
+   "offset": 1267546,
+   "key": "backToLogin",
+   "text": "返回登入"
+  },
+  {
+   "offset": 1267573,
+   "key": "accountInvalid",
+   "text": "帳號不存在或資料異常。"
+  },
+  {
+   "offset": 1267602,
+   "key": "generic",
+   "text": "發生錯誤，請稍後再試。"
+  },
+  {
+   "offset": 1267630,
+   "key": "title",
+   "text": "重設密碼"
+  },
+  {
+   "offset": 1267643,
+   "key": "newPassword",
+   "text": "新密碼"
+  },
+  {
+   "offset": 1267661,
+   "key": "confirmPassword",
+   "text": "確認密碼"
+  },
+  {
+   "offset": 1267684,
+   "key": "submit",
+   "text": "重設密碼"
+  },
+  {
+   "offset": 1267698,
+   "key": "success",
+   "text": "密碼已重設，請使用新密碼登入。"
+  },
+  {
+   "offset": 1267724,
+   "key": "failed",
+   "text": "連結無效或已過期，請重新申請。"
+  },
+  {
+   "offset": 1267749,
+   "key": "passwordMismatch",
+   "text": "兩次輸入的密碼不一致。"
+  },
+  {
+   "offset": 1267780,
+   "key": "backToLogin",
+   "text": "返回登入"
+  },
+  {
+   "offset": 1267807,
+   "key": "invalidOrExpired",
+   "text": "連結無效或已過期，請重新申請。"
+  },
+  {
+   "offset": 1267842,
+   "key": "invalidLink",
+   "text": "連結無效。"
+  },
+  {
+   "offset": 1267862,
+   "key": "generic",
+   "text": "發生錯誤。"
+  },
+  {
+   "offset": 1267884,
+   "key": "title",
+   "text": "會員狀態"
+  },
+  {
+   "offset": 1267897,
+   "key": "memberType",
+   "text": "訂閱狀態"
+  },
+  {
+   "offset": 1267915,
+   "key": "noSubscription",
+   "text": "尚未訂閱"
+  },
+  {
+   "offset": 1267937,
+   "key": "profileTitle",
+   "text": "會員資料"
+  },
+  {
+   "offset": 1267957,
+   "key": "profileInfo",
+   "text": "基本資訊"
+  },
+  {
+   "offset": 1267976,
+   "key": "editProfile",
+   "text": "編輯"
+  },
+  {
+   "offset": 1267993,
+   "key": "saveProfile",
+   "text": "儲存"
+  },
+  {
+   "offset": 1268010,
+   "key": "cancelEditProfile",
+   "text": "取消"
+  },
+  {
+   "offset": 1268033,
+   "key": "profileUpdateInvalid",
+   "text": "請確認姓名、國家與必要的地區欄位。"
+  },
+  {
+   "offset": 1268074,
+   "key": "profileUpdateSuccess",
+   "text": "會員資料已更新。"
+  },
+  {
+   "offset": 1268106,
+   "key": "profileUpdateFailed",
+   "text": "會員資料更新失敗。"
+  },
+  {
+   "offset": 1268138,
+   "key": "subscriptionSummary",
+   "text": "訂閱摘要"
+  },
+  {
+   "offset": 1268165,
+   "key": "fullName",
+   "text": "姓名"
+  },
+  {
+   "offset": 1268179,
+   "key": "emailVerified",
+   "text": "Email 驗證"
+  },
+  {
+   "offset": 1268204,
+   "key": "verifiedYes",
+   "text": "已驗證"
+  },
+  {
+   "offset": 1268222,
+   "key": "verifiedNo",
+   "text": "未驗證"
+  },
+  {
+   "offset": 1268239,
+   "key": "planName",
+   "text": "方案名稱"
+  },
+  {
+   "offset": 1268255,
+   "key": "expiresAt",
+   "text": "到期時間"
+  },
+  {
+   "offset": 1268272,
+   "key": "joinedAt",
+   "text": "加入時間"
+  },
+  {
+   "offset": 1268288,
+   "key": "guest",
+   "text": "訪客"
+  },
+  {
+   "offset": 1268299,
+   "key": "subscriptionMonth",
+   "text": "月訂閱"
+  },
+  {
+   "offset": 1268323,
+   "key": "subscriptionYear",
+   "text": "年訂閱"
+  },
+  {
+   "offset": 1268346,
+   "key": "project",
+   "text": "專案會員"
+  },
+  {
+   "offset": 1268361,
+   "key": "subscriptions",
+   "text": "訂閱紀錄"
+  },
+  {
+   "offset": 1268382,
+   "key": "orders",
+   "text": "訂單紀錄"
+  },
+  {
+   "offset": 1268396,
+   "key": "orderNo",
+   "text": "訂單編號"
+  },
+  {
+   "offset": 1268411,
+   "key": "amount",
+   "text": "金額"
+  },
+  {
+   "offset": 1268423,
+   "key": "status",
+   "text": "狀態"
+  },
+  {
+   "offset": 1268435,
+   "key": "orderOverview",
+   "text": "總覽"
+  },
+  {
+   "offset": 1268454,
+   "key": "subscriptionOrders",
+   "text": "訂閱訂單"
+  },
+  {
+   "offset": 1268480,
+   "key": "activationOrders",
+   "text": "授權訂單"
+  },
+  {
+   "offset": 1268504,
+   "key": "activatedAt",
+   "text": "啟用時間"
+  },
+  {
+   "offset": 1268523,
+   "key": "activationCodeStatus",
+   "text": "序號狀態"
+  },
+  {
+   "offset": 1268551,
+   "key": "activationCodeUsed",
+   "text": "已啟用"
+  },
+  {
+   "offset": 1268576,
+   "key": "activationCodePending",
+   "text": "等待序號發放"
+  },
+  {
+   "offset": 1268607,
+   "key": "activationCodeCancelled",
+   "text": "已取消"
+  },
+  {
+   "offset": 1268637,
+   "key": "activationCodeFailed",
+   "text": "失敗"
+  },
+  {
+   "offset": 1268663,
+   "key": "enterpriseYears",
+   "text": "年數"
+  },
+  {
+   "offset": 1268684,
+   "key": "licenceLength",
+   "text": "授權長度"
+  },
+  {
+   "offset": 1268705,
+   "key": "licenceUnitYears",
+   "text": "年"
+  },
+  {
+   "offset": 1268726,
+   "key": "licenceUnitDays",
+   "text": "天"
+  },
+  {
+   "offset": 1268746,
+   "key": "activationCodeSent",
+   "text": "序號已寄出，請前往訂閱頁啟用"
+  },
+  {
+   "offset": 1268782,
+   "key": "orderVoided",
+   "text": "已作廢"
+  },
+  {
+   "offset": 1268800,
+   "key": "voidReason",
+   "text": "作廢原因"
+  },
+  {
+   "offset": 1268818,
+   "key": "rejectReason",
+   "text": "回絕原因"
+  },
+  {
+   "offset": 1268838,
+   "key": "rejectedByAdmin",
+   "text": "已回絕"
+  },
+  {
+   "offset": 1268860,
+   "key": "rejectedByMember",
+   "text": "已取消（自行取消）"
+  },
+  {
+   "offset": 1268889,
+   "key": "orderDetails",
+   "text": "詳細資訊"
+  },
+  {
+   "offset": 1268909,
+   "key": "orderPaid",
+   "text": "已付款"
+  },
+  {
+   "offset": 1268925,
+   "key": "orderPending",
+   "text": "待付款"
+  },
+  {
+   "offset": 1268944,
+   "key": "orderFailed",
+   "text": "付款失敗"
+  },
+  {
+   "offset": 1268963,
+   "key": "orderCancelled",
+   "text": "已取消"
+  },
+  {
+   "offset": 1268984,
+   "key": "autoRenewStatus",
+   "text": "自動續訂"
+  },
+  {
+   "offset": 1269007,
+   "key": "autoRenewAuthorizationAmount",
+   "text": "續訂授權金額"
+  },
+  {
+   "offset": 1269045,
+   "key": "autoRenewActive",
+   "text": "自動續訂中"
+  },
+  {
+   "offset": 1269069,
+   "key": "autoRenewDowngrade",
+   "text": "降級續訂"
+  },
+  {
+   "offset": 1269095,
+   "key": "downgradePlanLabel",
+   "text": "降級方案"
+  },
+  {
+   "offset": 1269121,
+   "key": "autoRenewDisabled",
+   "text": "手動續訂"
+  },
+  {
+   "offset": 1269146,
+   "key": "autoRenewFailed",
+   "text": "續扣失敗"
+  },
+  {
+   "offset": 1269169,
+   "key": "autoRenewPending",
+   "text": "等待續訂授權"
+  },
+  {
+   "offset": 1269195,
+   "key": "autoRenewAuthIncomplete",
+   "text": "續訂授權未完成"
+  },
+  {
+   "offset": 1269229,
+   "key": "autoRenewStopped",
+   "text": "已停止自動續訂"
+  },
+  {
+   "offset": 1269256,
+   "key": "autoRenewUnknown",
+   "text": "處理中"
+  },
+  {
+   "offset": 1269279,
+   "key": "nextBillingAt",
+   "text": "下次扣款時間"
+  },
+  {
+   "offset": 1269302,
+   "key": "currentPlan",
+   "text": "現在方案"
+  },
+  {
+   "offset": 1269321,
+   "key": "planType",
+   "text": "類型"
+  },
+  {
+   "offset": 1269335,
+   "key": "planActive",
+   "text": "生效中"
+  },
+  {
+   "offset": 1269352,
+   "key": "planEnded",
+   "text": "已停止"
+  },
+  {
+   "offset": 1269368,
+   "key": "perMonth",
+   "text": "/月"
+  },
+  {
+   "offset": 1269382,
+   "key": "perYear",
+   "text": "/年"
+  },
+  {
+   "offset": 1269395,
+   "key": "upgradeDifference",
+   "text": "升級差額"
+  },
+  {
+   "offset": 1269420,
+   "key": "subscriptionPayment",
+   "text": "訂閱"
+  },
+  {
+   "offset": 1269445,
+   "key": "yearSuffix",
+   "text": "年"
+  },
+  {
+   "offset": 1269460,
+   "key": "monthSuffix",
+   "text": "月"
+  },
+  {
+   "offset": 1269476,
+   "key": "renewalFailedHint",
+   "text": "請更新付款資訊，或重新訂閱。"
+  },
+  {
+   "offset": 1269511,
+   "key": "renewalGraceNotice",
+   "text": "續扣失敗，請於 {date} 前補付，否則方案將停止。"
+  },
+  {
+   "offset": 1269560,
+   "key": "renewalPayNow",
+   "text": "前往補付"
+  },
+  {
+   "offset": 1269581,
+   "key": "stopAutoRenew",
+   "text": "停止自動續訂"
+  },
+  {
+   "offset": 1269604,
+   "key": "stoppingAutoRenew",
+   "text": "停止中..."
+  },
+  {
+   "offset": 1269631,
+   "key": "stopAutoRenewConfirm",
+   "text": "確定要停止這筆訂閱的自動續訂嗎？"
+  },
+  {
+   "offset": 1269671,
+   "key": "stopAutoRenewFailed",
+   "text": "停止自動續訂失敗。"
+  },
+  {
+   "offset": 1269703,
+   "key": "stopAutoRenewUpgradePending",
+   "text": "有一筆升級待付款，完成付款或付款期限過後，才能停止自動續訂。"
+  },
+  {
+   "offset": 1269764,
+   "key": "stopAutoRenewConfirmWithDowngrade",
+   "text": "確定要停止這筆訂閱的自動續訂嗎？停止後會一併取消已排程的降級，目前方案到期後不再續訂。"
+  },
+  {
+   "offset": 1269844,
+   "key": "stopAutoRenewDowngradeCancelled",
+   "text": "已停止自動續訂，並已一併取消排程的降級。"
+  },
+  {
+   "offset": 1269899,
+   "key": "scheduledDowngradeTo",
+   "text": "已排程降級為 {plan}，{date} 生效"
+  },
+  {
+   "offset": 1269946,
+   "key": "scheduledDowngradeToNoDate",
+   "text": "已排程降級為 {plan}，目前方案到期後生效"
+  },
+  {
+   "offset": 1269999,
+   "key": "scheduledDowngradeNextCharge",
+   "text": "下期扣款：{amount}（{plan}）"
+  },
+  {
+   "offset": 1270052,
+   "key": "upgradeCreditLabel",
+   "text": "折抵金額"
+  },
+  {
+   "offset": 1270078,
+   "key": "paidAt",
+   "text": "付款時間"
+  },
+  {
+   "offset": 1270092,
+   "key": "noRecords",
+   "text": "目前沒有資料。"
+  },
+  {
+   "offset": 1270112,
+   "key": "loginRequired",
+   "text": "請先登入查看會員資訊。"
+  },
+  {
+   "offset": 1270140,
+   "key": "apiAccess",
+   "text": "API 存取"
+  },
+  {
+   "offset": 1270159,
+   "key": "apiDocs",
+   "text": "API 文件"
+  },
+  {
+   "offset": 1270176,
+   "key": "apiDocsSubtitle",
+   "text": "提供外部情資查詢與清單 API 的使用說明。"
+  },
+  {
+   "offset": 1270217,
+   "key": "apiDocsOverview",
+   "text": "總覽"
+  },
+  {
+   "offset": 1270238,
+   "key": "apiDocsRules",
+   "text": "方案規則"
+  },
+  {
+   "offset": 1270258,
+   "key": "apiDocsAuth",
+   "text": "驗證方式"
+  },
+  {
+   "offset": 1270277,
+   "key": "apiDocsAuthHint",
+   "text": "建議優先使用 X-API-Key 作為主要驗證方式；同時也支援 Authorization Bearer 以相容常見整合。"
+  },
+  {
+   "offset": 1270357,
+   "key": "apiDocsVersion",
+   "text": "版本"
+  },
+  {
+   "offset": 1270377,
+   "key": "apiDocsBasePath",
+   "text": "基礎路徑"
+  },
+  {
+   "offset": 1270400,
+   "key": "apiDocsAuthLabel",
+   "text": "驗證"
+  },
+  {
+   "offset": 1270449,
+   "key": "apiDocsFormat",
+   "text": "格式"
+  },
+  {
+   "offset": 1270494,
+   "key": "apiDocsField",
+   "text": "欄位"
+  },
+  {
+   "offset": 1270512,
+   "key": "apiDocsType",
+   "text": "型別"
+  },
+  {
+   "offset": 1270529,
+   "key": "apiDocsRequired",
+   "text": "必填"
+  },
+  {
+   "offset": 1270550,
+   "key": "apiDocsDescription",
+   "text": "說明"
+  },
+  {
+   "offset": 1270574,
+   "key": "apiDocsRequestFields",
+   "text": "請求欄位"
+  },
+  {
+   "offset": 1270602,
+   "key": "apiDocsRequestExample",
+   "text": "請求範例"
+  },
+  {
+   "offset": 1270631,
+   "key": "apiDocsResponseExample",
+   "text": "回應範例"
+  },
+  {
+   "offset": 1270661,
+   "key": "apiDocsResponseFields",
+   "text": "回應欄位"
+  },
+  {
+   "offset": 1270690,
+   "key": "apiDocsHistoryHint",
+   "text": "只有在 history=true 時才會回傳這個欄位。"
+  },
+  {
+   "offset": 1270739,
+   "key": "apiDocsRequiredYes",
+   "text": "是"
+  },
+  {
+   "offset": 1270762,
+   "key": "apiDocsRequiredNo",
+   "text": "否"
+  },
+  {
+   "offset": 1270784,
+   "key": "apiDocsTypeString",
+   "text": "字串"
+  },
+  {
+   "offset": 1270807,
+   "key": "apiDocsTypeBoolean",
+   "text": "布林值"
+  },
+  {
+   "offset": 1270832,
+   "key": "apiDocsTypeNumber",
+   "text": "數字"
+  },
+  {
+   "offset": 1270855,
+   "key": "apiDocsTypeNumberOrRange",
+   "text": "數字或範圍"
+  },
+  {
+   "offset": 1270888,
+   "key": "apiDocsTypeNumberNull",
+   "text": "數字 | null"
+  },
+  {
+   "offset": 1270922,
+   "key": "apiDocsTypeNumberStringNull",
+   "text": "數字 | 字串 | null"
+  },
+  {
+   "offset": 1270967,
+   "key": "apiDocsTypeStringArray",
+   "text": "字串陣列"
+  },
+  {
+   "offset": 1270997,
+   "key": "apiDocsRule1",
+   "text": "只有API方案可以使用 API Key。"
+  },
+  {
+   "offset": 1271033,
+   "key": "apiDocsRule2",
+   "text": "POST /api/v2/intel/query 與網頁查詢共用每日查詢額度。"
+  },
+  {
+   "offset": 1271088,
+   "key": "apiDocsRule3",
+   "text": "GET /api/v2/intel/list 會使用每日清單額度。"
+  },
+  {
+   "offset": 1271137,
+   "key": "apiDocsRule4",
+   "text": "GET /api/v2/intel/list 受方案的API情資清單取得筆數限制。"
+  },
+  {
+   "offset": 1271194,
+   "key": "apiDocsRule5",
+   "text": "所有每日額度皆於台北時間（UTC+8）每日 00:00 重置，即 UTC 前一日 16:00。"
+  },
+  {
+   "offset": 1271257,
+   "key": "apiDocsQueryDesc",
+   "text": "查詢單一 IP，回傳風險摘要、網路資訊與選填的歷史資料。"
+  },
+  {
+   "offset": 1271305,
+   "key": "apiDocsQueryFieldIp",
+   "text": "要查詢的 IPv4 或 IPv6 位址。"
+  },
+  {
+   "offset": 1271348,
+   "key": "apiDocsQueryFieldHistory",
+   "text": "為 true 時回傳 30 天歷史陣列。"
+  },
+  {
+   "offset": 1271396,
+   "key": "apiDocsListDesc",
+   "text": "取得威脅情資清單，依風險分數再依時間新舊排序，並可依風險分數與類別篩選。"
+  },
+  {
+   "offset": 1271451,
+   "key": "apiDocsListFieldLimit",
+   "text": "要取得的資料筆數。"
+  },
+  {
+   "offset": 1271485,
+   "key": "apiDocsListFieldRiskScore",
+   "text": "例如：50 或 80~90。"
+  },
+  {
+   "offset": 1271528,
+   "key": "apiDocsListFieldCategory",
+   "text": "依威脅類別篩選；以逗號分隔為 OR（符合任一即可）。區分大小寫，比對情資的類別標籤。"
+  },
+  {
+   "offset": 1271598,
+   "key": "apiDocsListFieldIpVersion",
+   "text": "要取得的 IP 版本：4（只回傳 IPv4）、6（只回傳 IPv6）或 4,6（IPv4 與 IPv6 混合）。預設為 4。"
+  },
+  {
+   "offset": 1271689,
+   "key": "apiDocsListNote1",
+   "text": "若未帶 limit，會先使用系統預設筆數 100。"
+  },
+  {
+   "offset": 1271734,
+   "key": "apiDocsListNote2",
+   "text": "riskScore=50 會比對分數剛好等於 50 的資料。"
+  },
+  {
+   "offset": 1271784,
+   "key": "apiDocsListNote3",
+   "text": "riskScore=80~90 會比對分數介於 80 到 90 的資料，包含邊界值。"
+  },
+  {
+   "offset": 1271846,
+   "key": "apiDocsListNote4",
+   "text": "category 以逗號分隔為 OR 比對（符合任一即可），例如 category=phishing,botnet 會回傳標記 phishing 或 botnet 的資料；可用值見上方欄位的綠色標籤。"
+  },
+  {
+   "offset": 1271966,
+   "key": "apiDocsListNote5",
+   "text": "結果會依風險分數由高到低排序，分數相同再依最後出現時間由新到舊排序——最高可信度且最新的情資排在前面。即使 fetch 筆數很小，仍會先取得分數最高的資料（例如分數 100 會在分數 90 之前）。"
+  },
+  {
+   "offset": 1272085,
+   "key": "apiDocsListNote6",
+   "text": "清單只包含在庫情資。"
+  },
+  {
+   "offset": 1272115,
+   "key": "apiDocsListNote7",
+   "text": "未帶 ipVersion 時，行為與先前相同，只回傳 IPv4；您既有的串接不需要修改。"
+  },
+  {
+   "offset": 1272179,
+   "key": "apiDocsListNote8",
+   "text": "ipVersion=4,6 會回傳 IPv4 與 IPv6 混合的清單，排序規則不變；4 與 6 的順序不拘。若重複帶入參數（例如 ipVersion=4&ipVersion=6），只會採用第一個，不會混合；要混合請使用 ipVersion=4,6。"
+  },
+  {
+   "offset": 1272324,
+   "key": "apiDocsListNote9",
+   "text": "回應沒有 IP 版本欄位；IPv6 的 ip 會以壓縮的小寫形式回傳（例如 2a06:4883:5000::61）。"
+  },
+  {
+   "offset": 1272402,
+   "key": "apiDocsListNote10",
+   "text": "使用 ipVersion=4,6 時，分數與最後出現時間都相同的資料，彼此的先後順序不固定；limit 較小時，IPv6 可能排不進同分的 IPv4 之中。若您需要確實取得 IPv6 情資，請使用 ipVersion=6。"
+  },
+  {
+   "offset": 1272534,
+   "key": "apiDocsQueryResponseRiskScore",
+   "text": "解析後的風險分數。"
+  },
+  {
+   "offset": 1272576,
+   "key": "apiDocsQueryResponseInFeedToday",
+   "text": "yes 或 no。"
+  },
+  {
+   "offset": 1272620,
+   "key": "apiDocsQueryResponseFirstSeen",
+   "text": "若有資料則回傳首次出現時間。"
+  },
+  {
+   "offset": 1272667,
+   "key": "apiDocsQueryResponseLastSeen",
+   "text": "若有資料則回傳最後出現時間。"
+  },
+  {
+   "offset": 1272713,
+   "key": "apiDocsQueryResponseCountry",
+   "text": "IP 國別代碼。"
+  },
+  {
+   "offset": 1272752,
+   "key": "apiDocsQueryResponseDaysSeen",
+   "text": "該 IP 在近 30 天出現的天數。"
+  },
+  {
+   "offset": 1272802,
+   "key": "apiDocsQueryResponseCategories",
+   "text": "目前的威脅分類。"
+  },
+  {
+   "offset": 1272844,
+   "key": "apiDocsQueryNetworkIp",
+   "text": "查詢的 IP 位址，以正規化後的寫法回傳（IPv6 為壓縮的小寫形式），可能與您送出的寫法不同。"
+  },
+  {
+   "offset": 1272917,
+   "key": "apiDocsQueryNetworkIsp",
+   "text": "ISP 或所屬組織。"
+  },
+  {
+   "offset": 1272953,
+   "key": "apiDocsQueryNetworkOrganization",
+   "text": "若有資料則回傳組織名稱。"
+  },
+  {
+   "offset": 1273000,
+   "key": "apiDocsQueryNetworkDomain",
+   "text": "若有資料則回傳網域。"
+  },
+  {
+   "offset": 1273039,
+   "key": "apiDocsQueryNetworkAsn",
+   "text": "ASN 值。"
+  },
+  {
+   "offset": 1273071,
+   "key": "apiDocsQueryNetworkAsName",
+   "text": "若有資料則回傳自治系統名稱。"
+  },
+  {
+   "offset": 1273114,
+   "key": "apiDocsQueryNetworkHostnames",
+   "text": "若有資料則回傳主機名稱。"
+  },
+  {
+   "offset": 1273158,
+   "key": "apiDocsQueryNetworkUsageType",
+   "text": "來自提供者資料的使用類型。"
+  },
+  {
+   "offset": 1273203,
+   "key": "apiDocsQueryNetworkIpVersion",
+   "text": "IPv4 或 IPv6。"
+  },
+  {
+   "offset": 1273247,
+   "key": "apiDocsQueryHistoryDay",
+   "text": "YYYY-MM-DD 格式日期。"
+  },
+  {
+   "offset": 1273289,
+   "key": "apiDocsQueryHistoryInfeed",
+   "text": "yes 或 no。"
+  },
+  {
+   "offset": 1273327,
+   "key": "apiDocsQueryHistoryScore",
+   "text": "該日的風險分數。"
+  },
+  {
+   "offset": 1273363,
+   "key": "apiDocsListResponseRequestAt",
+   "text": "伺服器回應時間，格式為 RFC3339。"
+  },
+  {
+   "offset": 1273415,
+   "key": "apiDocsListResponseIp",
+   "text": "威脅 IP。"
+  },
+  {
+   "offset": 1273446,
+   "key": "apiDocsListResponseRiskScore",
+   "text": "目前的風險分數。"
+  },
+  {
+   "offset": 1273486,
+   "key": "apiDocsListResponseLastSeen",
+   "text": "最後出現時間，格式為 RFC3339。"
+  },
+  {
+   "offset": 1273536,
+   "key": "apiManagement",
+   "text": "API 金鑰管理"
+  },
+  {
+   "offset": 1273561,
+   "key": "apiEnabled",
+   "text": "您目前的訂閱支援 API 存取。"
+  },
+  {
+   "offset": 1273591,
+   "key": "apiUpgradeHint",
+   "text": "升級至 API 方案即可建立並使用 API 金鑰。"
+  },
+  {
+   "offset": 1273634,
+   "key": "dailyQueryUsedToday",
+   "text": "今日查詢使用量"
+  },
+  {
+   "offset": 1273664,
+   "key": "dailyQueryRemaining",
+   "text": "今日剩餘查詢量"
+  },
+  {
+   "offset": 1273694,
+   "key": "dailyQuerySharedHint",
+   "text": "網頁查詢與 API 查詢共用同一組每日查詢額度。"
+  },
+  {
+   "offset": 1273742,
+   "key": "apiCreateKey",
+   "text": "建立 API 金鑰"
+  },
+  {
+   "offset": 1273767,
+   "key": "apiCreateDesc",
+   "text": "每把金鑰都會獨立追蹤 API 使用量，包含查詢次數與清單請求。"
+  },
+  {
+   "offset": 1273815,
+   "key": "apiKeyName",
+   "text": "API 金鑰名稱"
+  },
+  {
+   "offset": 1273837,
+   "key": "apiKeyNameRequired",
+   "text": "請輸入 API 金鑰名稱。"
+  },
+  {
+   "offset": 1273872,
+   "key": "apiKeySearchPlaceholder",
+   "text": "搜尋 API 金鑰"
+  },
+  {
+   "offset": 1273908,
+   "key": "apiHideInactive",
+   "text": "隱藏停用"
+  },
+  {
+   "offset": 1273931,
+   "key": "apiNewToken",
+   "text": "新 API 金鑰"
+  },
+  {
+   "offset": 1273954,
+   "key": "apiCopy",
+   "text": "複製"
+  },
+  {
+   "offset": 1273967,
+   "key": "apiTokenHint",
+   "text": "此 token 只會顯示一次，請妥善保存。"
+  },
+  {
+   "offset": 1274004,
+   "key": "apiKeys",
+   "text": "API 金鑰"
+  },
+  {
+   "offset": 1274021,
+   "key": "webQueryUsage",
+   "text": "網頁查詢使用量"
+  },
+  {
+   "offset": 1274045,
+   "key": "webQueryUsageHint",
+   "text": "最近 30 天的網頁查詢"
+  },
+  {
+   "offset": 1274078,
+   "key": "apiQueryToday",
+   "text": "今日查詢"
+  },
+  {
+   "offset": 1274099,
+   "key": "apiQueryTotal",
+   "text": "查詢總量"
+  },
+  {
+   "offset": 1274120,
+   "key": "apiUsage30d",
+   "text": "30 天"
+  },
+  {
+   "offset": 1274139,
+   "key": "apiQueryUsage",
+   "text": "查詢"
+  },
+  {
+   "offset": 1274158,
+   "key": "apiUnnamedKey",
+   "text": "未命名金鑰"
+  },
+  {
+   "offset": 1274180,
+   "key": "apiStatusActive",
+   "text": "啟用"
+  },
+  {
+   "offset": 1274201,
+   "key": "apiStatusInactive",
+   "text": "停用"
+  },
+  {
+   "offset": 1274224,
+   "key": "apiListToday",
+   "text": "今日清單"
+  },
+  {
+   "offset": 1274244,
+   "key": "apiListTotal",
+   "text": "清單總量"
+  },
+  {
+   "offset": 1274264,
+   "key": "apiLastUsed",
+   "text": "最後使用"
+  },
+  {
+   "offset": 1274283,
+   "key": "apiUsageHistory30d",
+   "text": "最近 30 天使用量"
+  },
+  {
+   "offset": 1274315,
+   "key": "apiListUsage",
+   "text": "清單"
+  },
+  {
+   "offset": 1274333,
+   "key": "apiDailyRequests",
+   "text": "每日請求"
+  },
+  {
+   "offset": 1274357,
+   "key": "apiListQuotaToday",
+   "text": "API 清單每日額度"
+  },
+  {
+   "offset": 1274388,
+   "key": "apiSharedListQuotaToday",
+   "text": "共用 API 清單額度"
+  },
+  {
+   "offset": 1274426,
+   "key": "apiQuotaUsed",
+   "text": "已用"
+  },
+  {
+   "offset": 1274444,
+   "key": "apiQuotaUsedAllKeys",
+   "text": "所有金鑰已用"
+  },
+  {
+   "offset": 1274473,
+   "key": "apiQuotaRemaining",
+   "text": "剩餘"
+  },
+  {
+   "offset": 1274496,
+   "key": "apiDeactivate",
+   "text": "停用"
+  },
+  {
+   "offset": 1274515,
+   "key": "apiExamples",
+   "text": "API 範例"
+  },
+  {
+   "offset": 1274536,
+   "key": "apiQueryExample",
+   "text": "威脅情資查詢"
+  },
+  {
+   "offset": 1274561,
+   "key": "apiListExample",
+   "text": "威脅情資清單"
+  },
+  {
+   "offset": 1274585,
+   "key": "apiHistorySummary",
+   "text": "每日查詢/清單使用趨勢"
+  },
+  {
+   "offset": 1274617,
+   "key": "apiPlanRequired",
+   "text": "您目前的訂閱不支援建立 API 金鑰。"
+  },
+  {
+   "offset": 1274655,
+   "key": "apiCreateSuccess",
+   "text": "API 金鑰已建立。"
+  },
+  {
+   "offset": 1274685,
+   "key": "apiDeactivateSuccess",
+   "text": "API 金鑰已停用。"
+  },
+  {
+   "offset": 1274719,
+   "key": "apiCopySuccess",
+   "text": "API 金鑰已複製到剪貼簿。"
+  },
+  {
+   "offset": 1274751,
+   "key": "apiCopyFailed",
+   "text": "無法複製 API 金鑰。"
+  },
+  {
+   "offset": 1274780,
+   "key": "autoRenewSetupRequired",
+   "text": "待完成未來續訂授權"
+  },
+  {
+   "offset": 1274815,
+   "key": "autoRenewSetupHint",
+   "text": "升級差額已付款，請再完成第二步的 PayPal 授權。今天不會再扣新方案費用，會從下次扣款日開始生效。"
+  },
+  {
+   "offset": 1274888,
+   "key": "resumeAutoRenewSetup",
+   "text": "完成未來自動續訂授權"
+  },
+  {
+   "offset": 1274922,
+   "key": "startingAutoRenewSetup",
+   "text": "開啟中..."
+  },
+  {
+   "offset": 1274954,
+   "key": "autoRenewSetupFailed",
+   "text": "啟動續訂授權失敗。"
+  },
+  {
+   "offset": 1274987,
+   "key": "upgradePaymentPaid",
+   "text": "升級差額已付款"
+  },
+  {
+   "offset": 1275016,
+   "key": "upgradePaymentPending",
+   "text": "升級差額待付款"
+  },
+  {
+   "offset": 1275048,
+   "key": "upgradeRecurringPending",
+   "text": "待完成未來續訂授權"
+  },
+  {
+   "offset": 1275084,
+   "key": "upgradeRecurringComplete",
+   "text": "未來續訂授權完成"
+  },
+  {
+   "offset": 1275120,
+   "key": "accountType",
+   "text": "帳號類型"
+  },
+  {
+   "offset": 1275139,
+   "key": "enterpriseAccount",
+   "text": "企業用戶"
+  },
+  {
+   "offset": 1275164,
+   "key": "companyName",
+   "text": "企業名稱"
+  },
+  {
+   "offset": 1275183,
+   "key": "contactName",
+   "text": "聯絡人姓名"
+  },
+  {
+   "offset": 1275203,
+   "key": "taxId",
+   "text": "統一編號"
+  },
+  {
+   "offset": 1275216,
+   "key": "apiDocsErrorsTitle",
+   "text": "錯誤回應"
+  },
+  {
+   "offset": 1275242,
+   "key": "apiDocsErrorsIntro",
+   "text": "所有 /api/v2 端點都會回傳 JSON 錯誤格式。參數錯誤時會直接回傳明確錯誤碼，且不會扣使用次數。"
+  },
+  {
+   "offset": 1275317,
+   "key": "apiDocsErrorCode",
+   "text": "錯誤碼"
+  },
+  {
+   "offset": 1275340,
+   "key": "apiDocsHttpStatus",
+   "text": "HTTP 狀態"
+  },
+  {
+   "offset": 1275368,
+   "key": "apiDocsConsumesQuota",
+   "text": "是否扣次數"
+  },
+  {
+   "offset": 1275397,
+   "key": "apiDocsConsumesQuotaNo",
+   "text": "否"
+  },
+  {
+   "offset": 1275424,
+   "key": "apiDocsQueryErrorInvalidBody",
+   "text": "請求 body 不是有效的 JSON。"
+  },
+  {
+   "offset": 1275475,
+   "key": "apiDocsQueryErrorInvalidIp",
+   "text": "ip 缺少或不是有效的 IP 位址。"
+  },
+  {
+   "offset": 1275523,
+   "key": "apiDocsQueryErrorIpNotFound",
+   "text": "查無此 IP 的情資資料。"
+  },
+  {
+   "offset": 1275567,
+   "key": "apiDocsQueryErrorUsageLimit",
+   "text": "已超過每日查詢上限。"
+  },
+  {
+   "offset": 1275608,
+   "key": "apiDocsListErrorInvalidLimit",
+   "text": "limit 必須是有效的正整數。"
+  },
+  {
+   "offset": 1275656,
+   "key": "apiDocsListErrorInvalidRiskScore",
+   "text": "riskScore 不是有效的分數或分數區間。"
+  },
+  {
+   "offset": 1275715,
+   "key": "apiDocsListErrorInvalidCategory",
+   "text": "category 有帶入但不含任何有效的類別。"
+  },
+  {
+   "offset": 1275773,
+   "key": "apiDocsListErrorInvalidIpVersion",
+   "text": "ipVersion 有帶入但不是 4、6 或 4,6。"
+  },
+  {
+   "offset": 1275836,
+   "key": "apiDocsListErrorUsageLimit",
+   "text": "已超過 API 清單每日請求上限。"
+  },
+  {
+   "offset": 1275888,
+   "key": "dailyQueryLimit",
+   "text": "每日查詢上限"
+  },
+  {
+   "offset": 1275913,
+   "key": "dailyQueryUnlimited",
+   "text": "無限制"
+  },
+  {
+   "offset": 1275939,
+   "key": "apiPlan",
+   "text": "API 方案"
+  },
+  {
+   "offset": 1275956,
+   "key": "apiListFetchLimit",
+   "text": "API 情資清單取得筆數"
+  },
+  {
+   "offset": 1275989,
+   "key": "apiDailyRequestLimit",
+   "text": "API 情資清單每日可取用次數"
+  },
+  {
+   "offset": 1276028,
+   "key": "title",
+   "text": "方案"
+  },
+  {
+   "offset": 1276039,
+   "key": "noPlans",
+   "text": "目前沒有可用方案。"
+  },
+  {
+   "offset": 1276059,
+   "key": "days",
+   "text": "天"
+  },
+  {
+   "offset": 1276068,
+   "key": "perMonth",
+   "text": "月"
+  },
+  {
+   "offset": 1276081,
+   "key": "perMonths",
+   "text": "{count} 個月"
+  },
+  {
+   "offset": 1276104,
+   "key": "perYear",
+   "text": "年"
+  },
+  {
+   "offset": 1276116,
+   "key": "perYears",
+   "text": "{count} 年"
+  },
+  {
+   "offset": 1276137,
+   "key": "select",
+   "text": "選擇"
+  },
+  {
+   "offset": 1276149,
+   "key": "paymentMethod",
+   "text": "付款方式"
+  },
+  {
+   "offset": 1276170,
+   "key": "purchaseNoticeTitle",
+   "text": "購買須知"
+  },
+  {
+   "offset": 1276197,
+   "key": "purchaseNoticeNoRefund",
+   "text": "訂閱服務於完成訂閱後不接受退款。"
+  },
+  {
+   "offset": 1276239,
+   "key": "purchaseNoticeCancelBeforeRenewal",
+   "text": "可於下次扣款前取消自動續訂。"
+  },
+  {
+   "offset": 1276290,
+   "key": "purchaseNoticeAccessUntilEnd",
+   "text": "解除訂閱後，方案將持續至目前有效期間結束。"
+  },
+  {
+   "offset": 1276343,
+   "key": "confirmSubscribe",
+   "text": "確認並前往付款"
+  },
+  {
+   "offset": 1276370,
+   "key": "confirmUpgrade",
+   "text": "確認升級付款"
+  },
+  {
+   "offset": 1276394,
+   "key": "confirmDowngrade",
+   "text": "確認降級方案設定"
+  },
+  {
+   "offset": 1276422,
+   "key": "currentPlan",
+   "text": "目前方案"
+  },
+  {
+   "offset": 1276441,
+   "key": "upgradeSummaryTitle",
+   "text": "升級摘要"
+  },
+  {
+   "offset": 1276468,
+   "key": "downgradeSummaryTitle",
+   "text": "降級摘要"
+  },
+  {
+   "offset": 1276497,
+   "key": "currentPlanPrice",
+   "text": "目前方案價格"
+  },
+  {
+   "offset": 1276523,
+   "key": "currentPlanExpiresAt",
+   "text": "目前方案到期時間"
+  },
+  {
+   "offset": 1276555,
+   "key": "usedDays",
+   "text": "已使用天數"
+  },
+  {
+   "offset": 1276572,
+   "key": "remainingDays",
+   "text": "剩餘天數"
+  },
+  {
+   "offset": 1276593,
+   "key": "used",
+   "text": "已使用"
+  },
+  {
+   "offset": 1276604,
+   "key": "remaining",
+   "text": "剩餘"
+  },
+  {
+   "offset": 1276619,
+   "key": "daysUnit",
+   "text": "天"
+  },
+  {
+   "offset": 1276632,
+   "key": "hoursUnit",
+   "text": "小時"
+  },
+  {
+   "offset": 1276647,
+   "key": "unusedCredit",
+   "text": "可折抵金額"
+  },
+  {
+   "offset": 1276668,
+   "key": "unusedCreditHint",
+   "text": "未使用現方案剩餘期間折抵至新方案"
+  },
+  {
+   "offset": 1276704,
+   "key": "targetPlan",
+   "text": "目標方案"
+  },
+  {
+   "offset": 1276722,
+   "key": "targetPlanPrice",
+   "text": "目標方案價格"
+  },
+  {
+   "offset": 1276747,
+   "key": "targetProratedCharge",
+   "text": "新方案本期費用"
+  },
+  {
+   "offset": 1276778,
+   "key": "payableNow",
+   "text": "本次應付金額"
+  },
+  {
+   "offset": 1276798,
+   "key": "payableNowFormula",
+   "text": "本次應付 = 新方案本期費用 − 可折抵金額"
+  },
+  {
+   "offset": 1276841,
+   "key": "downgradeStartsAt",
+   "text": "降級生效時間"
+  },
+  {
+   "offset": 1276868,
+   "key": "scheduledDowngradeTitle",
+   "text": "降級續訂"
+  },
+  {
+   "offset": 1276899,
+   "key": "scheduledDowngradeDescription",
+   "text": "目前已有一筆較低階方案的降級續訂排程。現行方案會持續到到期日，並在排定扣款成功後才會生效降級方案。"
+  },
+  {
+   "offset": 1276981,
+   "key": "scheduledDowngradeLocked",
+   "text": "目前已有降級續訂設定，請先取消降級續訂，才能重新選擇其他方案。"
+  },
+  {
+   "offset": 1277040,
+   "key": "scheduledDowngradeActive",
+   "text": "降級續訂中"
+  },
+  {
+   "offset": 1277073,
+   "key": "cancelDowngradeFirst",
+   "text": "請先取消降級續訂"
+  },
+  {
+   "offset": 1277105,
+   "key": "cancelScheduledDowngrade",
+   "text": "取消降級續訂"
+  },
+  {
+   "offset": 1277139,
+   "key": "scheduledDowngradeCancelled",
+   "text": "已取消降級續訂，現在可以重新選擇其他方案。"
+  },
+  {
+   "offset": 1277191,
+   "key": "downgradeScheduledSuccess",
+   "text": "降級已排程，將於目前方案到期日生效。"
+  },
+  {
+   "offset": 1277238,
+   "key": "cancelScheduledDowngradeFailed",
+   "text": "取消降級續訂失敗。"
+  },
+  {
+   "offset": 1277281,
+   "key": "stripeDowngradeFailed",
+   "text": "付款服務暫時無法設定降級，請稍後再試；若持續失敗請聯絡客服。"
+  },
+  {
+   "offset": 1277336,
+   "key": "stripeCancelFailed",
+   "text": "付款服務暫時無法完成取消，請稍後再試；若持續失敗請聯絡客服。"
+  },
+  {
+   "offset": 1277388,
+   "key": "renewalInProgress",
+   "text": "續約處理中，請稍後再試。"
+  },
+  {
+   "offset": 1277421,
+   "key": "alreadySubscribed",
+   "text": "您目前已訂閱此方案，無需重複購買。"
+  },
+  {
+   "offset": 1277459,
+   "key": "alreadySubscribedPlan",
+   "text": "您目前已訂閱 {plan}，無需重複購買。"
+  },
+  {
+   "offset": 1277505,
+   "key": "pendingUpgradeTitle",
+   "text": "升級待付款"
+  },
+  {
+   "offset": 1277533,
+   "key": "pendingUpgradeDescription",
+   "text": "有一筆升級待付款。付款完成前仍維持目前方案；付款成功後才會換成新方案。"
+  },
+  {
+   "offset": 1277597,
+   "key": "pendingUpgradeLocked",
+   "text": "有一筆升級待付款，完成付款或付款期限過後，才能重新選擇其他方案。"
+  },
+  {
+   "offset": 1277653,
+   "key": "pendingUpgradeExpiresAt",
+   "text": "付款期限"
+  },
+  {
+   "offset": 1277684,
+   "key": "payPendingUpgrade",
+   "text": "前往付款"
+  },
+  {
+   "offset": 1277709,
+   "key": "pendingUpgradeActive",
+   "text": "升級待付款"
+  },
+  {
+   "offset": 1277738,
+   "key": "payPendingUpgradeFirst",
+   "text": "請先完成升級付款"
+  },
+  {
+   "offset": 1277772,
+   "key": "upgradeSuccess",
+   "text": "升級完成，新方案已生效。"
+  },
+  {
+   "offset": 1277802,
+   "key": "upgradeRenewalReopenFailed",
+   "text": "升級完成，新方案已生效，但自動續訂未能重新開啟，目前訂閱將於到期日結束。請聯絡客服協助重新開啟自動續訂。"
+  },
+  {
+   "offset": 1277884,
+   "key": "upgradePolicyNote",
+   "text": "升級付款成功後，新方案會立即生效，舊自動續訂會停止，下一次扣款時間將從今天重新計算。"
+  },
+  {
+   "offset": 1277947,
+   "key": "upgradePolicyTwoStepNote",
+   "text": "此升級採支付升級差額。今天不會再扣新方案費用，會從下次扣款日開始扣新方案費用。"
+  },
+  {
+   "offset": 1278014,
+   "key": "downgradePolicyNote",
+   "text": "降級會停止目前方案的自動續訂，並將較低階方案的定期扣款設定在目前方案到期日。到期日當天扣款成功後才會生效；若扣款失敗，訂閱將回到預設方案。"
+  },
+  {
+   "offset": 1278106,
+   "key": "years",
+   "text": "年"
+  },
+  {
+   "offset": 1278116,
+   "key": "selectPlan",
+   "text": "選擇方案"
+  },
+  {
+   "offset": 1278134,
+   "key": "recommended",
+   "text": "推薦"
+  },
+  {
+   "offset": 1278151,
+   "key": "enterpriseTitle",
+   "text": "企業方案"
+  },
+  {
+   "offset": 1278174,
+   "key": "enterpriseSubtitle",
+   "text": "企業用戶可提交購買申請並以啟用序號開通。"
+  },
+  {
+   "offset": 1278216,
+   "key": "noEnterprisePlans",
+   "text": "目前沒有可申請的企業方案。"
+  },
+  {
+   "offset": 1278250,
+   "key": "enterpriseYears",
+   "text": "購買年數"
+  },
+  {
+   "offset": 1278273,
+   "key": "enterpriseDays",
+   "text": "授權天數"
+  },
+  {
+   "offset": 1278295,
+   "key": "invalidDays",
+   "text": "授權天數不正確，請輸入 1 到 3650 之間的整數天數。"
+  },
+  {
+   "offset": 1278339,
+   "key": "invalidRequest",
+   "text": "請求格式錯誤，請重新整理頁面後再試一次。"
+  },
+  {
+   "offset": 1278377,
+   "key": "customRequestAlreadyPending",
+   "text": "您已有一筆待處理的客製方案申請，管理員審核中。"
+  },
+  {
+   "offset": 1278431,
+   "key": "pendingCustomRequestNotice",
+   "text": "您有一筆待審核的客製方案申請（{days} 天）。"
+  },
+  {
+   "offset": 1278486,
+   "key": "assignedCustomRequestNotice",
+   "text": "您的客製方案申請（{days} 天）已核准，啟用序號已寄至您的企業信箱，請於下方輸入序號完成啟用。"
+  },
+  {
+   "offset": 1278566,
+   "key": "cancelCustomRequest",
+   "text": "取消申請"
+  },
+  {
+   "offset": 1278593,
+   "key": "cancelCustomRequestConfirm",
+   "text": "確定取消這筆客製方案申請嗎？"
+  },
+  {
+   "offset": 1278637,
+   "key": "cancelCustomRequestSuccess",
+   "text": "客製方案申請已取消，您可以重新提出申請。"
+  },
+  {
+   "offset": 1278687,
+   "key": "noPendingCustomRequest",
+   "text": "目前沒有待處理的客製方案申請。"
+  },
+  {
+   "offset": 1278728,
+   "key": "customRequestNotPending",
+   "text": "這筆申請已被管理員處理，請重新整理頁面查看結果。"
+  },
+  {
+   "offset": 1278779,
+   "key": "serverError",
+   "text": "系統暫時無法處理，請稍後再試一次。"
+  },
+  {
+   "offset": 1278811,
+   "key": "activationOrderNotPending",
+   "text": "此訂單已失效，無法使用此序號啟用，請聯絡管理員。"
+  },
+  {
+   "offset": 1278864,
+   "key": "activationOrderAlreadyPaid",
+   "text": "此方案已經啟用完成，無需重複啟用。"
+  },
+  {
+   "offset": 1278911,
+   "key": "activationCodeNotFound",
+   "text": "找不到此啟用序號，請確認輸入是否正確。"
+  },
+  {
+   "offset": 1278956,
+   "key": "activationCodeAlreadyUsed",
+   "text": "此序號已被兌換，請確認是否拿錯序號。"
+  },
+  {
+   "offset": 1279003,
+   "key": "activationCodeNotAllowed",
+   "text": "此啟用序號不屬於您的帳號。"
+  },
+  {
+   "offset": 1279044,
+   "key": "activationCodePlanMismatch",
+   "text": "此啟用序號與所選方案不符。"
+  },
+  {
+   "offset": 1279087,
+   "key": "enterpriseRequestTitle",
+   "text": "企業方案申請"
+  },
+  {
+   "offset": 1279119,
+   "key": "enterpriseRequestHint",
+   "text": "送出申請後，管理員審核通過會寄送啟用序號到企業信箱。"
+  },
+  {
+   "offset": 1279170,
+   "key": "enterprisePlanLocked",
+   "text": "此方案僅能在授權到期前 30 天內再次申請。"
+  },
+  {
+   "offset": 1279216,
+   "key": "submitEnterpriseRequest",
+   "text": "提交企業方案申請"
+  },
+  {
+   "offset": 1279251,
+   "key": "enterpriseRequestSuccess",
+   "text": "企業方案申請已送出，待管理員審核後會寄送啟用序號。"
+  },
+  {
+   "offset": 1279304,
+   "key": "customRequestToggle",
+   "text": "提出客製方案申請"
+  },
+  {
+   "offset": 1279335,
+   "key": "customRequestHint",
+   "text": "送出後管理員會為您指派客製方案並寄送啟用序號，授權天數自啟用日起算。"
+  },
+  {
+   "offset": 1279390,
+   "key": "submitCustomRequest",
+   "text": "提交客製方案申請"
+  },
+  {
+   "offset": 1279421,
+   "key": "customRequestSuccess",
+   "text": "客製方案申請已送出，待管理員指派方案並寄送啟用序號。"
+  },
+  {
+   "offset": 1279471,
+   "key": "selectPlanFirst",
+   "text": "請先選擇方案"
+  },
+  {
+   "offset": 1279496,
+   "key": "enterpriseActivateTitle",
+   "text": "啟用企業方案"
+  },
+  {
+   "offset": 1279529,
+   "key": "activePlanTitle",
+   "text": "目前生效方案"
+  },
+  {
+   "offset": 1279554,
+   "key": "enterpriseActivateHint",
+   "text": "收到啟用序號後，輸入序號即可完成啟用。"
+  },
+  {
+   "offset": 1279599,
+   "key": "activationCodePlaceholder",
+   "text": "輸入啟用序號"
+  },
+  {
+   "offset": 1279634,
+   "key": "activateNow",
+   "text": "立即啟用"
+  },
+  {
+   "offset": 1279653,
+   "key": "enterpriseActivateSuccess",
+   "text": "企業方案已成功啟用。"
+  },
+  {
+   "offset": 1279692,
+   "key": "enterpriseActivateFailed",
+   "text": "啟用失敗，請確認啟用序號是否正確。"
+  },
+  {
+   "offset": 1279742,
+   "key": "title",
+   "text": "付款結果"
+  },
+  {
+   "offset": 1279755,
+   "key": "success",
+   "text": "付款成功，感謝您的訂閱。"
+  },
+  {
+   "offset": 1279778,
+   "key": "cancelled",
+   "text": "您已返回網站，這次尚未完成付款。"
+  },
+  {
+   "offset": 1279807,
+   "key": "pendingOrFailed",
+   "text": "訂單處理中或付款尚未完成。"
+  },
+  {
+   "offset": 1279839,
+   "key": "loadingDoNotRefresh",
+   "text": "付款狀態載入中，請勿重新整理頁面。"
+  },
+  {
+   "offset": 1279879,
+   "key": "orderNotFound",
+   "text": "找不到訂單。"
+  },
+  {
+   "offset": 1279902,
+   "key": "setupAutoRenew",
+   "text": "授權未來自動續訂"
+  },
+  {
+   "offset": 1279928,
+   "key": "setupAutoRenewNote",
+   "text": "第一步已完成，這次付款只支付升級差額。第二步是授權新方案的 PayPal 未來自動續訂，今天不會再扣新方案費用，會從下次扣款日開始生效。"
+  },
+  {
+   "offset": 1280018,
+   "key": "upgradeStepOneSuccess",
+   "text": "升級差額已付款，還需要再完成一步，授權新方案的未來自動續訂。"
+  },
+  {
+   "offset": 1280073,
+   "key": "subscriptionAuthorizationCancelled",
+   "text": "您已返回網站，尚未完成 PayPal 授權，未來自動續訂目前還沒有開通。"
+  },
+  {
+   "offset": 1280147,
+   "key": "futureAutoRenewAuthorized",
+   "text": "未來自動續訂授權已完成，系統會於下次扣款時間開始收取新方案費用。"
+  },
+  {
+   "offset": 1280208,
+   "key": "futureDowngradeAuthorized",
+   "text": "未來降級授權已完成，系統會在目前方案到期日扣款較低階方案，並於扣款成功後生效。"
+  },
+  {
+   "offset": 1280281,
+   "key": "loading",
+   "text": "載入中..."
+  },
+  {
+   "offset": 1280298,
+   "key": "error",
+   "text": "發生錯誤，請稍後再試。"
+  },
+  {
+   "offset": 1280318,
+   "key": "yes",
+   "text": "是"
+  },
+  {
+   "offset": 1280326,
+   "key": "no",
+   "text": "否"
+  },
+  {
+   "offset": 1280338,
+   "key": "manageButton",
+   "text": "Cookie 設定"
+  },
+  {
+   "offset": 1280363,
+   "key": "bannerTitle",
+   "text": "Cookie 使用偏好"
+  },
+  {
+   "offset": 1280389,
+   "key": "bannerDescription",
+   "text": "我們會使用必要 Cookie 維持平台安全與運作，並在您同意後才啟用偏好與分析類 Cookie。"
+  },
+  {
+   "offset": 1280458,
+   "key": "policyLinkText",
+   "text": "查看 Cookie 政策"
+  },
+  {
+   "offset": 1280488,
+   "key": "acceptAll",
+   "text": "全部同意"
+  },
+  {
+   "offset": 1280505,
+   "key": "rejectOptional",
+   "text": "僅必要 Cookie"
+  },
+  {
+   "offset": 1280533,
+   "key": "customize",
+   "text": "自訂偏好"
+  },
+  {
+   "offset": 1280550,
+   "key": "close",
+   "text": "關閉"
+  },
+  {
+   "offset": 1280561,
+   "key": "savePreferences",
+   "text": "儲存偏好"
+  },
+  {
+   "offset": 1280584,
+   "key": "preferenceTitle",
+   "text": "管理 Cookie 偏好"
+  },
+  {
+   "offset": 1280615,
+   "key": "preferenceDescription",
+   "text": "您可以隨時變更同意設定；在您明確同意前，選用 Cookie 會維持停用。"
+  },
+  {
+   "offset": 1280676,
+   "key": "policyKicker",
+   "text": "隱私與法規"
+  },
+  {
+   "offset": 1280697,
+   "key": "policyTitle",
+   "text": "Cookie 政策"
+  },
+  {
+   "offset": 1280721,
+   "key": "policySubtitle",
+   "text": "本頁說明我們如何使用 Cookie 與相似技術，並對齊 GDPR 與 ePrivacy 等國際隱私規範。"
+  },
+  {
+   "offset": 1280814,
+   "key": "title",
+   "text": "必要 Cookie"
+  },
+  {
+   "offset": 1280832,
+   "key": "description",
+   "text": "用於登入工作階段、安全控制與平台核心功能，無法關閉。"
+  },
+  {
+   "offset": 1280887,
+   "key": "title",
+   "text": "偏好 Cookie"
+  },
+  {
+   "offset": 1280905,
+   "key": "description",
+   "text": "用於記住語系與介面偏好設定。"
+  },
+  {
+   "offset": 1280946,
+   "key": "title",
+   "text": "分析 Cookie"
+  },
+  {
+   "offset": 1280964,
+   "key": "description",
+   "text": "用於彙整使用趨勢與服務品質優化。"
+  },
+  {
+   "offset": 1281005,
+   "key": "lastUpdatedTitle",
+   "text": "最後更新日期"
+  },
+  {
+   "offset": 1281031,
+   "key": "lastUpdatedValue",
+   "text": "2026 年 4 月 14 日"
+  },
+  {
+   "offset": 1281066,
+   "key": "whatAreCookiesTitle",
+   "text": "Cookie 是什麼"
+  },
+  {
+   "offset": 1281099,
+   "key": "whatAreCookiesBody",
+   "text": "Cookie 是儲存在您裝置上的小型文字檔，協助完成驗證、服務提供與使用者體驗設定。"
+  },
+  {
+   "offset": 1281163,
+   "key": "legalBasisTitle",
+   "text": "法律依據與同意機制"
+  },
+  {
+   "offset": 1281191,
+   "key": "legalBasisBody",
+   "text": "必要 Cookie 依據提供服務之正當利益處理；偏好與分析 Cookie 僅在您明確同意後啟用。"
+  },
+  {
+   "offset": 1281257,
+   "key": "categoriesTitle",
+   "text": "Cookie 類別"
+  },
+  {
+   "offset": 1281285,
+   "key": "retentionTitle",
+   "text": "保存期間"
+  },
+  {
+   "offset": 1281307,
+   "key": "retentionBody",
+   "text": "Cookie 保存時間依用途而異。我們遵循資料最小化原則，只在提供服務或符合法律義務所需期間內保留資料。"
+  },
+  {
+   "offset": 1281376,
+   "key": "thirdPartyTitle",
+   "text": "第三方技術"
+  },
+  {
+   "offset": 1281400,
+   "key": "thirdPartyBody",
+   "text": "若啟用第三方工具，該等供應商須依適用隱私法規與安全要求處理資料。"
+  },
+  {
+   "offset": 1281450,
+   "key": "rightsTitle",
+   "text": "您的權利"
+  },
+  {
+   "offset": 1281477,
+   "key": "withdraw",
+   "text": "您可隨時透過 Cookie 設定撤回或調整選用 Cookie 同意。"
+  },
+  {
+   "offset": 1281523,
+   "key": "access",
+   "text": "在法律適用範圍內，您可要求存取、更正或刪除個人資料。"
+  },
+  {
+   "offset": 1281559,
+   "key": "complaint",
+   "text": "您可向所在地的資料保護主管機關提出申訴。"
+  },
+  {
+   "offset": 1281605,
+   "key": "necessary",
+   "text": "必要 Cookie：工作階段、安全防護與反濫用機制。"
+  },
+  {
+   "offset": 1281644,
+   "key": "preferences",
+   "text": "偏好 Cookie：語系選擇與介面行為設定。"
+  },
+  {
+   "offset": 1281681,
+   "key": "analytics",
+   "text": "分析 Cookie：彙整後的服務效能與使用洞察。"
+  },
+  {
+   "offset": 1281719,
+   "key": "contactTitle",
+   "text": "聯絡方式"
+  },
+  {
+   "offset": 1281739,
+   "key": "contactBody",
+   "text": "若有隱私相關問題，請透過 Contact 頁面的官方聯絡管道與我們聯繫。"
+  },
+  {
+   "offset": 1281796,
+   "key": "kicker",
+   "text": "隱私與法規"
+  },
+  {
+   "offset": 1281811,
+   "key": "title",
+   "text": "隱私權政策"
+  },
+  {
+   "offset": 1281825,
+   "key": "subtitle",
+   "text": "本政策說明 Defense Cloud 如何對網站訪客、會員、客戶聯絡人與授權使用者的個人資料進行蒐集、使用、共享、保護與跨境傳輸。"
+  },
+  {
+   "offset": 1281909,
+   "key": "lastUpdatedLabel",
+   "text": "最後更新"
+  },
+  {
+   "offset": 1281933,
+   "key": "lastUpdatedValue",
+   "text": "2026 年 4 月 14 日"
+  },
+  {
+   "offset": 1281968,
+   "key": "scopeLabel",
+   "text": "適用範圍"
+  },
+  {
+   "offset": 1281986,
+   "key": "scopeValue",
+   "text": "網站、會員服務、API 存取、客服支援與資安營運"
+  },
+  {
+   "offset": 1282047,
+   "key": "title",
+   "text": "資料控制者與適用對象"
+  },
+  {
+   "offset": 1282066,
+   "key": "body",
+   "text": "UGUARD NETWORKS TECHNOLOGY PTE. LTD. 在未另行簽訂企業契約另有約定時，為本平台個人資料之控制者。本政策適用於網站訪客、註冊會員、客戶管理員、計費聯絡人與本威脅情資平台的授權使用者。"
+  },
+  {
+   "offset": 1282195,
+   "key": "title",
+   "text": "我們蒐集的個人資料類別"
+  },
+  {
+   "offset": 1282222,
+   "key": "account",
+   "text": "帳戶與身分資料，例如姓名、電子郵件、公司名稱、國家、地區、電話、登入憑證與帳戶角色。"
+  },
+  {
+   "offset": 1282275,
+   "key": "usage",
+   "text": "服務使用資料，例如登入紀錄、Cookie 偏好設定、頁面瀏覽記錄、查詢歷程、訂閱事件、API Key 中繼資訊、裝置與瀏覽器技術訊號。"
+  },
+  {
+   "offset": 1282351,
+   "key": "intel",
+   "text": "資安與情資互動資料，例如 IP 查詢請求。"
+  },
+  {
+   "offset": 1282381,
+   "key": "support",
+   "text": "聯絡與商務資料，例如聯絡表單、客服請求、計費資料、交易紀錄與服務方案選擇。"
+  },
+  {
+   "offset": 1282441,
+   "key": "title",
+   "text": "我們處理個人資料的目的"
+  },
+  {
+   "offset": 1282468,
+   "key": "service",
+   "text": "用於建立帳戶、身分驗證、提供訂閱與 API 功能、處理會員需求並提供平台服務。"
+  },
+  {
+   "offset": 1282518,
+   "key": "security",
+   "text": "用於偵測濫用、維護平台安全、調查事件、執行服務條款，以及保護系統之機密性、完整性與可用性。"
+  },
+  {
+   "offset": 1282575,
+   "key": "billing",
+   "text": "用於訂單、付款、發票、啟用流程與客戶關係管理。"
+  },
+  {
+   "offset": 1282609,
+   "key": "compliance",
+   "text": "用於履行法律義務、回應合法請求、遵循稅務與會計規定，以及滿足監理申報要求。"
+  },
+  {
+   "offset": 1282660,
+   "key": "improvement",
+   "text": "在法令允許範圍內，用於分析服務效能、優化使用體驗、規劃產品功能與評估整體服務品質。"
+  },
+  {
+   "offset": 1282730,
+   "key": "title",
+   "text": "處理個人資料的法律依據"
+  },
+  {
+   "offset": 1282757,
+   "key": "contract",
+   "text": "契約履行：當處理行為對於提供您所請求的服務、管理帳戶、或履行訂閱與企業合作關係屬必要時。"
+  },
+  {
+   "offset": 1282813,
+   "key": "legitimateInterest",
+   "text": "正當利益：當處理對於資安防護、防止詐欺、服務管理、產品改進或內部治理屬合理必要，且不致不當侵害您之權益時。"
+  },
+  {
+   "offset": 1282888,
+   "key": "consent",
+   "text": "同意：當適用法令要求我們就選擇性 Cookie、行銷通訊或其他特定處理事項事先取得同意時。"
+  },
+  {
+   "offset": 1282944,
+   "key": "legalObligation",
+   "text": "法律義務：當我們必須依法保留或揭露資料，以回應法令、法院命令、稅務規範或監理要求時。"
+  },
+  {
+   "offset": 1283016,
+   "key": "title",
+   "text": "個人資料之共享與揭露"
+  },
+  {
+   "offset": 1283035,
+   "key": "body",
+   "text": "我們可能在必要範圍內與主機與雲端基礎設施供應商、金流與支付處理業者、客服或監控工具供應商、專業顧問、關係企業，以及有權機關共享資料。該等接收方只能依約定、保密義務或法律要求，於授權目的範圍內處理資料。"
+  },
+  {
+   "offset": 1283155,
+   "key": "title",
+   "text": "國際資料傳輸"
+  },
+  {
+   "offset": 1283170,
+   "key": "body",
+   "text": "由於我們的服務可能於多個司法轄區進行營運、支援或被存取，個人資料可能進行國際傳輸。於適用法令要求之情形下，我們會採取適當保障措施，例如契約性傳輸條款、合法機制與相應資安控制，以符合適用隱私法的保護標準。"
+  },
+  {
+   "offset": 1283291,
+   "key": "title",
+   "text": "資料保留期間"
+  },
+  {
+   "offset": 1283306,
+   "key": "body",
+   "text": "我們僅會在達成本政策所載目的之必要期間內保留個人資料，包括帳戶管理、計費處理、爭議處理、資安日誌、法律遵循與合理營運需求。不同資料類型的保留期間可能不同，並可能於主張、行使或抗辯法律請求時依法延長。"
+  },
+  {
+   "offset": 1283422,
+   "key": "title",
+   "text": "您的隱私權利"
+  },
+  {
+   "offset": 1283444,
+   "key": "access",
+   "text": "您可依法要求存取我們所保有之個人資料。"
+  },
+  {
+   "offset": 1283473,
+   "key": "correction",
+   "text": "您可要求更正不正確或不完整的個人資料。"
+  },
+  {
+   "offset": 1283506,
+   "key": "deletion",
+   "text": "於法令允許之情況下，您可要求刪除個人資料。"
+  },
+  {
+   "offset": 1283539,
+   "key": "portability",
+   "text": "於適用法制下，您可要求取得可攜式的個人資料副本。"
+  },
+  {
+   "offset": 1283578,
+   "key": "objection",
+   "text": "於適用法令下，您可對基於正當利益之處理提出異議或要求限制處理。"
+  },
+  {
+   "offset": 1283622,
+   "key": "withdraw",
+   "text": "對於以同意為依據的處理行為，您可隨時撤回同意，但不影響撤回前之合法處理。"
+  },
+  {
+   "offset": 1283670,
+   "key": "complaint",
+   "text": "若您認為我們侵害您之隱私或資料保護權益，您可向當地主管機關提出申訴。"
+  },
+  {
+   "offset": 1283728,
+   "key": "title",
+   "text": "Cookie 與類似技術"
+  },
+  {
+   "offset": 1283749,
+   "key": "body",
+   "text": "我們使用 Cookie 與類似技術以支援驗證、資安防護、偏好儲存與選擇性分析。非必要 Cookie 預設為關閉，除非您透過平台的 Cookie 控制介面明確同意。更多詳細資訊請參閱 Cookie 政策。"
+  },
+  {
+   "offset": 1283869,
+   "key": "title",
+   "text": "安全保護措施"
+  },
+  {
+   "offset": 1283884,
+   "key": "body",
+   "text": "我們採取管理性、技術性與組織性措施，以防止個人資料遭未經授權存取、揭露、變更或毀損。儲存與傳輸環境無法保證絕對無風險，但我們會依情資服務的資安需求採取分層防護控制。"
+  },
+  {
+   "offset": 1283985,
+   "key": "title",
+   "text": "兒童資料"
+  },
+  {
+   "offset": 1283998,
+   "key": "body",
+   "text": "本服務以企業與專業用戶為對象，並非針對兒童設計。若適用法令禁止，我們不會明知而蒐集兒童個人資料。若您認為兒童已向我們提供個人資料，請與我們聯絡，我們將進行審查並採取適當行動。"
+  },
+  {
+   "offset": 1284103,
+   "key": "title",
+   "text": "政策更新"
+  },
+  {
+   "offset": 1284116,
+   "key": "body",
+   "text": "我們可能因服務內容、法令要求或資安實務調整而更新本政策。若屬重大調整，我們會於本頁更新生效日期，並於法令要求時提供追加通知。"
+  },
+  {
+   "offset": 1284196,
+   "key": "title",
+   "text": "聯絡窗口與請求行使"
+  },
+  {
+   "offset": 1284214,
+   "key": "body",
+   "text": "若您需提出隱私權請求、資料當事人權利行使申請或相關申訴，請透過 Contact 頁面所列之官方支援管道聯絡我們。為保障資料安全，我們可能於處理請求前要求合理的身分驗證資訊。"
+  },
+  {
+   "offset": 1284323,
+   "key": "name",
+   "text": "姓名"
+  },
+  {
+   "offset": 1284347,
+   "key": "website",
+   "text": "網站"
+  },
+  {
+   "offset": 1284360,
+   "key": "message",
+   "text": "訊息"
+  },
+  {
+   "offset": 1284388,
+   "key": "name",
+   "text": "請輸入姓名"
+  },
+  {
+   "offset": 1284401,
+   "key": "email",
+   "text": "請輸入 Email"
+  },
+  {
+   "offset": 1284419,
+   "key": "phone",
+   "text": "手機號碼"
+  },
+  {
+   "offset": 1284432,
+   "key": "company",
+   "text": "公司"
+  },
+  {
+   "offset": 1284445,
+   "key": "message",
+   "text": "請輸入訊息"
+  },
+  {
+   "offset": 1284461,
+   "key": "messageLong",
+   "text": "請輸入詳細訊息..."
+  },
+  {
+   "offset": 1284533,
+   "key": "submitNow",
+   "text": "立即送出"
+  },
+  {
+   "offset": 1284550,
+   "key": "sendMessage",
+   "text": "送出訊息"
+  },
+  {
+   "offset": 1284582,
+   "key": "nameRequired",
+   "text": "請輸入姓名"
+  },
+  {
+   "offset": 1284603,
+   "key": "emailRequired",
+   "text": "請輸入 Email"
+  },
+  {
+   "offset": 1284629,
+   "key": "emailInvalid",
+   "text": "Email 格式不正確"
+  },
+  {
+   "offset": 1284656,
+   "key": "messageRequired",
+   "text": "請輸入訊息"
+  },
+  {
+   "offset": 1284680,
+   "key": "websiteRequired",
+   "text": "請輸入網站"
+  },
+  {
+   "offset": 1284704,
+   "key": "numberRequired",
+   "text": "請輸入數字"
+  },
+  {
+   "offset": 1284727,
+   "key": "phoneNumeric",
+   "text": "電話必須為數字"
+  },
+  {
+   "offset": 1284750,
+   "key": "companyRequired",
+   "text": "請輸入公司名稱"
+  },
+  {
+   "offset": 1284784,
+   "key": "messageSent",
+   "text": "訊息已送出"
+  },
+  {
+   "offset": 1284804,
+   "key": "subscribed",
+   "text": "已成功訂閱"
+  },
+  {
+   "offset": 1284830,
+   "key": "title",
+   "text": "留言回覆"
+  },
+  {
+   "offset": 1284843,
+   "key": "notes",
+   "text": "您的 Email 不會被公開，標示 * 的欄位為必填"
+  },
+  {
+   "offset": 1284878,
+   "key": "saveInfo",
+   "text": "在這台裝置記住我的姓名、Email 與網站，方便下次留言。"
+  },
+  {
+   "offset": 1284940,
+   "key": "title",
+   "text": "最新威脅情資"
+  },
+  {
+   "offset": 1284955,
+   "key": "latestSync",
+   "text": "最新同步"
+  },
+  {
+   "offset": 1284973,
+   "key": "unknownOrigin",
+   "text": "未知來源"
+  },
+  {
+   "offset": 1284994,
+   "key": "type",
+   "text": "IP 類型"
+  },
+  {
+   "offset": 1285007,
+   "key": "defaultType",
+   "text": "情資來源"
+  },
+  {
+   "offset": 1285073,
+   "key": "fallbackTags",
+   "text": "威脅情資來源"
+  },
+  {
+   "offset": 1285095,
+   "key": "riskCritical",
+   "text": "高度危險"
+  },
+  {
+   "offset": 1285115,
+   "key": "riskHigh",
+   "text": "高風險"
+  },
+  {
+   "offset": 1285130,
+   "key": "riskMedium",
+   "text": "中風險"
+  },
+  {
+   "offset": 1285147,
+   "key": "riskLow",
+   "text": "低風險"
+  },
+  {
+   "offset": 1285183,
+   "key": "eyebrow",
+   "text": "TI 地圖"
+  },
+  {
+   "offset": 1285199,
+   "key": "title",
+   "text": "威脅情資國別分布"
+  },
+  {
+   "offset": 1285216,
+   "key": "subtitle",
+   "text": "威脅情資來源國別分布，協助掌握高風險熱區"
+  },
+  {
+   "offset": 1285248,
+   "key": "liveMap",
+   "text": "全球威脅來源地圖"
+  },
+  {
+   "offset": 1285267,
+   "key": "topCountries",
+   "text": "高風險來源國家排行"
+  },
+  {
+   "offset": 1285292,
+   "key": "records",
+   "text": "情資筆數"
+  },
+  {
+   "offset": 1285307,
+   "key": "countries",
+   "text": "涵蓋國家"
+  },
+  {
+   "offset": 1285324,
+   "key": "loading",
+   "text": "載入中..."
+  },
+  {
+   "offset": 1285341,
+   "key": "empty",
+   "text": "目前沒有可用的國別分布資料"
+  },
+  {
+   "offset": 1285363,
+   "key": "unit",
+   "text": "筆"
+  },
+  {
+   "offset": 1285372,
+   "key": "mapHint",
+   "text": "標記大小代表威脅情資量體。"
+  },
+  {
+   "offset": 1285414,
+   "key": "eyebrow",
+   "text": "威脅類別矩陣"
+  },
+  {
+   "offset": 1285431,
+   "key": "title",
+   "text": "威脅情資類別熱區拼圖"
+  },
+  {
+   "offset": 1285450,
+   "key": "subtitle",
+   "text": "以 Treemap 呈現威脅情資的類別分布，快速辨識目前占比最高的攻擊類型與惡意活動。"
+  },
+  {
+   "offset": 1285505,
+   "key": "chartTitle",
+   "text": "威脅類別分布"
+  },
+  {
+   "offset": 1285525,
+   "key": "listTitle",
+   "text": "主要威脅類別排行"
+  },
+  {
+   "offset": 1285546,
+   "key": "coverage",
+   "text": "涵蓋類別"
+  },
+  {
+   "offset": 1285562,
+   "key": "records",
+   "text": "情資筆數"
+  },
+  {
+   "offset": 1285577,
+   "key": "loading",
+   "text": "載入中..."
+  },
+  {
+   "offset": 1285594,
+   "key": "empty",
+   "text": "目前沒有可用的威脅類別分布資料。"
+  },
+  {
+   "offset": 1285619,
+   "key": "share",
+   "text": "占比"
+  },
+  {
+   "offset": 1285630,
+   "key": "nodes",
+   "text": "類別節點"
+  },
+  {
+   "offset": 1285653,
+   "key": "title",
+   "text": "IP 情資查詢"
+  },
+  {
+   "offset": 1285669,
+   "key": "placeholder",
+   "text": "請輸入 IP 位址"
+  },
+  {
+   "offset": 1285693,
+   "key": "submit",
+   "text": "查詢"
+  },
+  {
+   "offset": 1285705,
+   "key": "resultTitle",
+   "text": "查詢結果"
+  },
+  {
+   "offset": 1285724,
+   "key": "invalidIp",
+   "text": "請輸入正確的 IP 位址。"
+  },
+  {
+   "offset": 1285750,
+   "key": "error",
+   "text": "查詢失敗，請稍後再試。"
+  },
+  {
+   "offset": 1285778,
+   "key": "invalid_ip",
+   "text": "請輸入正確的 IP 位址。"
+  },
+  {
+   "offset": 1285805,
+   "key": "usage_limit_exceeded",
+   "text": "您目前已達查詢上限，請稍後再試或升級方案。"
+  },
+  {
+   "offset": 1285850,
+   "key": "ip_not_found",
+   "text": "查無此 IP 的情資資料。"
+  },
+  {
+   "offset": 1285879,
+   "key": "method_not_allowed",
+   "text": "不允許的請求方法。"
+  },
+  {
+   "offset": 1285910,
+   "key": "invalid_body",
+   "text": "查詢請求格式錯誤。"
+  },
+  {
+   "offset": 1285978,
+   "key": "emptyTitle",
+   "text": "IP 情資查詢"
+  },
+  {
+   "offset": 1285999,
+   "key": "subtitle",
+   "text": "此頁會顯示完整查詢結果、本地情資狀態與近 30 天歷史變化。"
+  },
+  {
+   "offset": 1286041,
+   "key": "lastUpdated",
+   "text": "最後更新：{time}"
+  },
+  {
+   "offset": 1286067,
+   "key": "lastUpdatedUnknown",
+   "text": "最後更新時間未知"
+  },
+  {
+   "offset": 1286097,
+   "key": "exportPdf",
+   "text": "匯出 PDF"
+  },
+  {
+   "offset": 1286116,
+   "key": "print",
+   "text": "列印"
+  },
+  {
+   "offset": 1286127,
+   "key": "summary",
+   "text": "風險摘要"
+  },
+  {
+   "offset": 1286142,
+   "key": "totalIntelCount",
+   "text": "即時情資筆數"
+  },
+  {
+   "offset": 1286167,
+   "key": "intelDistributionScale",
+   "text": "情資可信度分布量表"
+  },
+  {
+   "offset": 1286202,
+   "key": "confidence20",
+   "text": "可信度 20"
+  },
+  {
+   "offset": 1286224,
+   "key": "confidence50",
+   "text": "可信度 50"
+  },
+  {
+   "offset": 1286246,
+   "key": "confidence90",
+   "text": "可信度 90"
+  },
+  {
+   "offset": 1286337,
+   "key": "confidence",
+   "text": "可信度"
+  },
+  {
+   "offset": 1286354,
+   "key": "currentConfidence",
+   "text": "目前可信度"
+  },
+  {
+   "offset": 1286380,
+   "key": "location",
+   "text": "地理位置"
+  },
+  {
+   "offset": 1286396,
+   "key": "map",
+   "text": "地圖"
+  },
+  {
+   "offset": 1286405,
+   "key": "mapLoading",
+   "text": "地圖載入中..."
+  },
+  {
+   "offset": 1286427,
+   "key": "mapUnavailable",
+   "text": "地圖暫時無法使用"
+  },
+  {
+   "offset": 1286453,
+   "key": "mapPrecisionCountry",
+   "text": "國家層級定位"
+  },
+  {
+   "offset": 1286482,
+   "key": "mapPrecisionRegion",
+   "text": "區域層級定位"
+  },
+  {
+   "offset": 1286510,
+   "key": "mapPrecisionCity",
+   "text": "城市層級定位"
+  },
+  {
+   "offset": 1286536,
+   "key": "mapPrecisionExact",
+   "text": "依經緯度精準定位"
+  },
+  {
+   "offset": 1286565,
+   "key": "mapDebugSource",
+   "text": "定位來源"
+  },
+  {
+   "offset": 1286587,
+   "key": "mapDebugTarget",
+   "text": "定位目標"
+  },
+  {
+   "offset": 1286609,
+   "key": "mapDebugActual",
+   "text": "實際地圖中心"
+  },
+  {
+   "offset": 1286633,
+   "key": "mapDebugStatus",
+   "text": "地圖狀態"
+  },
+  {
+   "offset": 1286655,
+   "key": "mapDebugError",
+   "text": "地圖錯誤"
+  },
+  {
+   "offset": 1286676,
+   "key": "mapDebugZoom",
+   "text": "地圖縮放"
+  },
+  {
+   "offset": 1286696,
+   "key": "mapDebugActualZoom",
+   "text": "實際地圖縮放"
+  },
+  {
+   "offset": 1286724,
+   "key": "network",
+   "text": "網路資訊"
+  },
+  {
+   "offset": 1286739,
+   "key": "localIntel",
+   "text": "本地情資"
+  },
+  {
+   "offset": 1286757,
+   "key": "secondaryIntel",
+   "text": "第二來源情資"
+  },
+  {
+   "offset": 1286781,
+   "key": "history30d",
+   "text": "30 天歷史"
+  },
+  {
+   "offset": 1286801,
+   "key": "changeSummary",
+   "text": "變化摘要"
+  },
+  {
+   "offset": 1286822,
+   "key": "reports",
+   "text": "回報紀錄"
+  },
+  {
+   "offset": 1286837,
+   "key": "rawData",
+   "text": "原始資料"
+  },
+  {
+   "offset": 1286852,
+   "key": "provider",
+   "text": "來源"
+  },
+  {
+   "offset": 1286866,
+   "key": "score",
+   "text": "風險分數"
+  },
+  {
+   "offset": 1286879,
+   "key": "totalReports",
+   "text": "回報總數"
+  },
+  {
+   "offset": 1286899,
+   "key": "distinctUsers",
+   "text": "回報人數"
+  },
+  {
+   "offset": 1286920,
+   "key": "lastReported",
+   "text": "最後回報時間"
+  },
+  {
+   "offset": 1286954,
+   "key": "isProxy",
+   "text": "代理"
+  },
+  {
+   "offset": 1286967,
+   "key": "isHosting",
+   "text": "主機代管"
+  },
+  {
+   "offset": 1286984,
+   "key": "isMobile",
+   "text": "行動網路"
+  },
+  {
+   "offset": 1287000,
+   "key": "isWhitelisted",
+   "text": "白名單"
+  },
+  {
+   "offset": 1287020,
+   "key": "country",
+   "text": "國家"
+  },
+  {
+   "offset": 1287033,
+   "key": "continent",
+   "text": "洲別"
+  },
+  {
+   "offset": 1287048,
+   "key": "region",
+   "text": "區域"
+  },
+  {
+   "offset": 1287060,
+   "key": "city",
+   "text": "城市"
+  },
+  {
+   "offset": 1287070,
+   "key": "district",
+   "text": "行政區"
+  },
+  {
+   "offset": 1287085,
+   "key": "zip",
+   "text": "郵遞區號"
+  },
+  {
+   "offset": 1287096,
+   "key": "timezone",
+   "text": "時區"
+  },
+  {
+   "offset": 1287120,
+   "key": "org",
+   "text": "組織"
+  },
+  {
+   "offset": 1287129,
+   "key": "domain",
+   "text": "網域"
+  },
+  {
+   "offset": 1287151,
+   "key": "asName",
+   "text": "AS 名稱"
+  },
+  {
+   "offset": 1287166,
+   "key": "hostnames",
+   "text": "主機名稱"
+  },
+  {
+   "offset": 1287183,
+   "key": "usageType",
+   "text": "用途類型"
+  },
+  {
+   "offset": 1287200,
+   "key": "ipVersion",
+   "text": "IP 版本"
+  },
+  {
+   "offset": 1287218,
+   "key": "categories",
+   "text": "分類"
+  },
+  {
+   "offset": 1287234,
+   "key": "reporter",
+   "text": "回報國家"
+  },
+  {
+   "offset": 1287250,
+   "key": "noComment",
+   "text": "無留言"
+  },
+  {
+   "offset": 1287294,
+   "key": "currentCategories",
+   "text": "目前類別"
+  },
+  {
+   "offset": 1287352,
+   "key": "scoreChange",
+   "text": "相較昨日分數"
+  },
+  {
+   "offset": 1287373,
+   "key": "scoreSource",
+   "text": "分數來源"
+  },
+  {
+   "offset": 1287392,
+   "key": "scoreSourceLocal",
+   "text": "本地情資"
+  },
+  {
+   "offset": 1287416,
+   "key": "scoreSourceSecondary",
+   "text": "第二來源"
+  },
+  {
+   "offset": 1287444,
+   "key": "firstSeen",
+   "text": "首次入庫"
+  },
+  {
+   "offset": 1287461,
+   "key": "lastSeen",
+   "text": "最近入庫"
+  },
+  {
+   "offset": 1287477,
+   "key": "observedAt",
+   "text": "情資時間"
+  },
+  {
+   "offset": 1287495,
+   "key": "localCountry",
+   "text": "情資國家"
+  },
+  {
+   "offset": 1287515,
+   "key": "localProvince",
+   "text": "情資省份"
+  },
+  {
+   "offset": 1287536,
+   "key": "localCity",
+   "text": "情資城市"
+  },
+  {
+   "offset": 1287594,
+   "key": "noHistoryScore",
+   "text": "當日無紀錄"
+  },
+  {
+   "offset": 1287617,
+   "key": "secondaryProvider",
+   "text": "第二來源供應商"
+  },
+  {
+   "offset": 1287645,
+   "key": "secondaryStatus",
+   "text": "第二來源狀態"
+  },
+  {
+   "offset": 1287670,
+   "key": "secondaryResolvedScore",
+   "text": "第二來源換算分數"
+  },
+  {
+   "offset": 1287704,
+   "key": "secondaryFetchedAt",
+   "text": "第二來源查詢時間"
+  },
+  {
+   "offset": 1287734,
+   "key": "behaviors",
+   "text": "攻擊行為"
+  },
+  {
+   "offset": 1287751,
+   "key": "statusUnknown",
+   "text": "未知"
+  },
+  {
+   "offset": 1287770,
+   "key": "statusSafe",
+   "text": "安全"
+  },
+  {
+   "offset": 1287786,
+   "key": "statusSuspicious",
+   "text": "可疑"
+  },
+  {
+   "offset": 1287808,
+   "key": "statusMalicious",
+   "text": "惡意"
+  },
+  {
+   "offset": 1287829,
+   "key": "highlightScoreUp",
+   "text": "今日分數較昨日上升 {delta}。"
+  },
+  {
+   "offset": 1287867,
+   "key": "highlightScoreDown",
+   "text": "今日分數較昨日下降 {delta}。"
+  },
+  {
+   "offset": 1287907,
+   "key": "highlightScoreSame",
+   "text": "今日分數與昨日相同。"
+  },
+  {
+   "offset": 1287939,
+   "key": "highlightReappeared",
+   "text": "此 IP 在連續 {days} 天未入庫後，今天重新入庫。"
+  },
+  {
+   "offset": 1287991,
+   "key": "highlightPresentToday",
+   "text": "此 IP 今日仍在本地情資清單中。"
+  },
+  {
+   "offset": 1288033,
+   "key": "highlightAbsentToday",
+   "text": "此 IP 今日未出現在本地情資清單中。"
+  },
+  {
+   "offset": 1288092,
+   "key": "brute_force",
+   "text": "暴力破解"
+  },
+  {
+   "offset": 1288111,
+   "key": "malware",
+   "text": "惡意程式"
+  },
+  {
+   "offset": 1288126,
+   "key": "phishing",
+   "text": "釣魚"
+  },
+  {
+   "offset": 1288140,
+   "key": "scanner",
+   "text": "掃描"
+  },
+  {
+   "offset": 1288153,
+   "key": "spam",
+   "text": "垃圾郵件"
+  },
+  {
+   "offset": 1288165,
+   "key": "web_attack",
+   "text": "網站攻擊"
+  },
+  {
+   "offset": 1288183,
+   "key": "botnet",
+   "text": "殭屍網路"
+  },
+  {
+   "offset": 1288197,
+   "key": "proxy",
+   "text": "代理"
+  },
+  {
+   "offset": 1288208,
+   "key": "crawler",
+   "text": "爬蟲"
+  },
+  {
+   "offset": 1288221,
+   "key": "c2",
+   "text": "命令控制"
+  },
+  {
+   "offset": 1288241,
+   "key": "porn",
+   "text": "色情"
+  },
+  {
+   "offset": 1288251,
+   "key": "gambling",
+   "text": "賭博"
+  },
+  {
+   "offset": 1288265,
+   "key": "ransomware",
+   "text": "勒索軟體"
+  },
+  {
+   "offset": 1288283,
+   "key": "digiccy",
+   "text": "數位貨幣濫用"
+  },
+  {
+   "offset": 1288300,
+   "key": "downloader",
+   "text": "下載器"
+  },
+  {
+   "offset": 1288317,
+   "key": "malicious_website",
+   "text": "惡意網站"
+  },
+  {
+   "offset": 1288342,
+   "key": "TI",
+   "text": "威脅情資"
+  },
+  {
+   "offset": 1288387,
+   "key": "eyebrow",
+   "text": "情資處理流程"
+  },
+  {
+   "offset": 1288404,
+   "key": "title",
+   "text": "多重技術堆疊"
+  },
+  {
+   "offset": 1288419,
+   "key": "subtitle",
+   "text": "從分散式資料收集、即時資料正規化處理，到威脅評分、情資知識化與輸出整合，形成持續更新的威脅情報平台。"
+  },
+  {
+   "offset": 1288501,
+   "key": "layer",
+   "text": "資料收集層"
+  },
+  {
+   "offset": 1288531,
+   "key": "title",
+   "text": "第三方情資"
+  },
+  {
+   "offset": 1288545,
+   "key": "desc",
+   "text": "透過第三方情資、產業情資等多元情資來源優化準確度。"
+  },
+  {
+   "offset": 1288590,
+   "key": "title",
+   "text": "蜜罐"
+  },
+  {
+   "offset": 1288601,
+   "key": "desc",
+   "text": "進階威脅模擬與誘捕系統。"
+  },
+  {
+   "offset": 1288636,
+   "key": "layer",
+   "text": "處理層"
+  },
+  {
+   "offset": 1288665,
+   "key": "title",
+   "text": "即時處理"
+  },
+  {
+   "offset": 1288678,
+   "key": "desc",
+   "text": "資料正規化處理、補強與資料標註處理。"
+  },
+  {
+   "offset": 1288709,
+   "key": "title",
+   "text": "AI分析"
+  },
+  {
+   "offset": 1288722,
+   "key": "desc",
+   "text": "透過機器學習進行評分與關聯分析。"
+  },
+  {
+   "offset": 1288763,
+   "key": "layer",
+   "text": "分析層"
+  },
+  {
+   "offset": 1288794,
+   "key": "title",
+   "text": "AI風險評估"
+  },
+  {
+   "offset": 1288809,
+   "key": "desc",
+   "text": "以多因素模型計算可信度。"
+  },
+  {
+   "offset": 1288840,
+   "key": "title",
+   "text": "威脅資料庫"
+  },
+  {
+   "offset": 1288854,
+   "key": "desc",
+   "text": "建構動態 IP 威脅情資庫。"
+  },
+  {
+   "offset": 1288889,
+   "key": "layer",
+   "text": "輸出層"
+  },
+  {
+   "offset": 1288933,
+   "key": "desc",
+   "text": "提供用戶即時存取與整合能力。"
+  },
+  {
+   "offset": 1288986,
+   "key": "desc",
+   "text": "支援Defense Trust即時更新。"
+  },
+  {
+   "offset": 1289029,
+   "key": "title",
+   "text": "有任何問題嗎？"
+  },
+  {
+   "offset": 1289045,
+   "key": "formTitle",
+   "text": "立即與我們聯繫"
+  },
+  {
+   "offset": 1289357,
+   "key": "langZh",
+   "text": "中文"
+  }
+ ]
+}

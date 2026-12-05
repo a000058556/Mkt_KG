@@ -3235,6 +3235,78 @@
       "ingested_record_sha256": {
         "zh-TW": "c4cdc4d198c2102ea703aaa347a649f94335fbc15aab68c03c105a7a5dd4c68b"
       }
+    },
+    {
+      "id": "human-2026-12-05-003",
+      "kind": "human",
+      "title": "使用者確認：TS-100A 以繁中版為準、DefenseCloud 價格與規格以服務網站為準",
+      "url": null,
+      "published_at": "2026-12-05",
+      "source_updated_at": null,
+      "completeness": "full_verbatim_statement",
+      "provenance": "user_confirmation_in_session",
+      "variants": {
+        "zh-TW": {
+          "path": "raw/human/2026-12-05/human-2026-12-05-003/r1.json",
+          "pointer": "",
+          "file_sha256": "ef99f4adea29775022a80459bf42f1514d268c77ff8bd43338fb0e7536602969",
+          "record_sha256": "884cf67bb9263a872befe4d04ca0d3ec17e7bfed0a5f90c4af077ab7dc91ca65"
+        }
+      },
+      "ingest_status": "ingested",
+      "source_page": "wiki/sources/human-2026-12-05-003.md",
+      "ingested_at": "2026-12-05",
+      "ingest_run": "approval-012",
+      "ingested_record_sha256": {
+        "zh-TW": "884cf67bb9263a872befe4d04ca0d3ec17e7bfed0a5f90c4af077ab7dc91ca65"
+      }
+    },
+    {
+      "id": "official-defensecloud-site",
+      "kind": "official",
+      "title": "DefenseCloud 服務網站（2026-12-05 快照）",
+      "url": "https://defensecloud.uguardnetworks.com/",
+      "published_at": null,
+      "source_updated_at": null,
+      "retrieved_at": "2026-12-05",
+      "completeness": "public_api_json_and_bundle_strings_pages_not_rendered",
+      "provenance": "publisher_api",
+      "variants": {
+        "plans": {
+          "path": "raw/official/2026-12-05/official-defensecloud-site/r1-api-plans.json",
+          "pointer": "",
+          "file_sha256": "95e1d03b7929c943682be533d2dab533bbc66023dd7aaf45c2086544459ea0f8",
+          "record_sha256": "a7e4633d801b48525a37e5d91f8882cc76c4ffb377e98e7c378ed9d82fe887c6"
+        },
+        "site-meta": {
+          "path": "raw/official/2026-12-05/official-defensecloud-site/r1-api-site-meta.json",
+          "pointer": "",
+          "file_sha256": "884fa6a32024ce49fb963653327e29b9899ce3923839a8af41876da6e29eb7f0",
+          "record_sha256": "d1aba6fa6dba2b2fd1e5e64fe4d9b1b89c4701492defb5cbda59884e03921d41"
+        },
+        "homepage": {
+          "path": "raw/official/2026-12-05/official-defensecloud-site/r1-api-homepage.json",
+          "pointer": "",
+          "file_sha256": "3613f40a6e9d72708f00640c1bdb9b53b8f5f53612fb4a9c76fb9daa329e8251",
+          "record_sha256": "7e374640a8312e5a9d0b2926164ced39d238d63b557c5e4488b7d834624f0746"
+        },
+        "zh-TW": {
+          "path": "raw/official/2026-12-05/official-defensecloud-site/r1-zh-strings.json",
+          "pointer": "",
+          "file_sha256": "4a77c7fc227fab58a2f06b601d11a5cd743000cc35046c0dc8e8fc668893bc8d",
+          "record_sha256": "47815684a87fd7c0984835daac2e07c623c952d0e347a3607e5b3e5e54f625b9"
+        }
+      },
+      "ingest_status": "ingested",
+      "source_page": "wiki/sources/official-defensecloud-site.md",
+      "ingested_at": "2026-12-05",
+      "ingest_run": "ingest-005",
+      "ingested_record_sha256": {
+        "plans": "a7e4633d801b48525a37e5d91f8882cc76c4ffb377e98e7c378ed9d82fe887c6",
+        "site-meta": "d1aba6fa6dba2b2fd1e5e64fe4d9b1b89c4701492defb5cbda59884e03921d41",
+        "homepage": "7e374640a8312e5a9d0b2926164ced39d238d63b557c5e4488b7d834624f0746",
+        "zh-TW": "47815684a87fd7c0984835daac2e07c623c952d0e347a3607e5b3e5e54f625b9"
+      }
     }
   ]
 }

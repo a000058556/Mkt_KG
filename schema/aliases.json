@@ -70,5 +70,8 @@
   "TS-5000A": "entity-trafficshaper",
   "IPAM": "entity-trafficshaper",
   "802.1X": "entity-trafficshaper",
-  "AL-300B_OT": "entity-agilelink"
+  "AL-300B_OT": "entity-agilelink",
+  "defensecloud.uguardnetworks.com": "entity-cloud-platforms",
+  "DefenseCloud 價格": "entity-cloud-platforms",
+  "DefenseCloud 方案": "entity-cloud-platforms"
 }

@@ -1,0 +1,22 @@
+{
+  "source_type": "human_confirmation",
+  "source_id": "human-2026-12-05-003",
+  "confirmed_at": "2026-12-05",
+  "confirmed_by": "key.tsai@uguard.com.tw",
+  "channel": "Claude Code session with the knowledge-base maintainer",
+  "context": "Open items after approval-011: TS-100A zh-TW/EN datasheet differences; whether DefenseCloud NT$ prices in the zh-TW datasheet are current.",
+  "statements_verbatim": [
+    "TS-100A以繁中版為準",
+    "DefenseCloud 的價格與詳細規格\n直接上該產品的服務網站確認\n服務網站上會是最新資訊\nhttps://defensecloud.uguardnetworks.com/\n你可以開預覽器看所有頁面"
+  ],
+  "interpretation": {
+    "ts100a": "For TS-100A the zh-TW datasheet values are authoritative (GbE RJ45 6 with 1 bypass pair, no GbE SFP).",
+    "defensecloud": "DefenseCloud pricing and detailed specs are to be checked on the service website, which carries the latest information; the datasheet is not the pricing authority."
+  },
+  "not_confirmed": [
+    "Other zh-TW/EN TrafficShaper differences (2FA row, CSV export, RBAC note)",
+    "Whether NT$ prices were ever charged or which currency applies to Taiwan customers",
+    "Enterprise plan limits on the site (login required)",
+    "Approval of datasheet spec figures"
+  ]
+}

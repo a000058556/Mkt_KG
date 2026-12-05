@@ -2,7 +2,7 @@
 
 先從產品、議題或寫作頁閱讀；需要查證時沿來源頁追溯 raw。頁面是來源化知識，不代表現行宣稱已核准。
 
-來源登錄 93 筆：全文已 Ingest 73、線索已登記 20、待處理 0。
+來源登錄 95 筆：全文已 Ingest 75、線索已登記 20、待處理 0。
 
 目前進度：[pilot 執行紀錄](schema/ingest-runs.json)；[首次整合發現](wiki/syntheses/pilot-findings.md)。
 
@@ -15,7 +15,7 @@
 - [AgileShaper](wiki/entities/agileshaper.md) — TrafficShaper 的上位版，開發中，預計 2027 年下半年發布（使用者確認）。（needs_review）
 - [Axiomtek 艾訊](wiki/entities/axiomtek.md) — 工業電腦硬體夥伴；記錄 2025 合作公告、COMPUTEX 2026 共同展出與相容性說法。（source_reported）
 - [通路與代理夥伴](wiki/entities/channel-partners.md) — 官網 2026-11-01 精選夥伴清單與歷年代理公告的對照；以官網快照為現況依據。（source_reported）
-- [DefenseCloud 與 AgileCloud](wiki/entities/cloud-platforms.md) — DefenseCloud 情資雲與訂閱方案、AgileCloud 雲端監控的來源說法，加上 2026 年型錄的方案表與 VM 配置；價格時效待確認。（source_reported）
+- [DefenseCloud 與 AgileCloud](wiki/entities/cloud-platforms.md) — DefenseCloud 情資雲與訂閱方案、AgileCloud 雲端監控的來源說法；DefenseCloud 價格與規格以服務網站為準（2026-12-05 快照為 USD 計價）。（source_reported）
 - [DefenseTrust](wiki/entities/defensetrust.md) — 整合情資比對、策略阻擋、部署與報表的來源說法，加上 2026-10 型錄的機型與規格；數字與絕對化用語另列待確認。（source_reported）
 - [Innotel](wiki/entities/innotel.md) — 2024 年宣布的越南品牌代理商；目前只有一篇官網短公告。（historical_only）
 - [MetaAge 邁達特](wiki/entities/metaage.md) — 保留 2026 合作公告中的代理與在地服務角色。（source_reported）
@@ -96,6 +96,8 @@
 - [使用者確認：朔宇除名、Jason Yen 職稱與舊文章處理](wiki/sources/human-2026-11-01-009.md) — 2026-11-01 使用者確認朔宇已除名、Jason Yen 為公司老闆不需描述職稱、官網舊文章不修改。（source_reported）
 - [使用者確認：型錄會改版、AL-300B 與 AL-300B_OT 是兩款機型](wiki/sources/human-2026-12-05-001.md) — 2026-12-05 使用者確認型錄會改版，且 AgileLink AL-300B 與 AL-300B_OT 是兩款不同機型。（source_reported）
 - [使用者確認：五份型錄都會改版](wiki/sources/human-2026-12-05-002.md) — 2026-12-05 使用者確認 AgileLink、DefenseTrust、TrafficShaper、AgileCloud、DefenseCloud 五份型錄都會改版；取代前一筆只限 DefenseTrust 的解讀。（source_reported）
+- [使用者確認：TS-100A 以繁中版為準、DefenseCloud 以服務網站為準](wiki/sources/human-2026-12-05-003.md) — 2026-12-05 使用者確認 TS-100A 規格以繁中版型錄為準，DefenseCloud 價格與詳細規格以服務網站的最新資訊為準。（source_reported）
+- [DefenseCloud 服務網站（2026-12-05 快照）](wiki/sources/official-defensecloud-site.md) — 服務網站公開 API 與介面文字的快照：四個月訂閱方案以 USD 計價、企業方案採申請與啟用序號、API 規則與首頁即時情資統計；頁面未以瀏覽器檢視。（source_reported）
 - [官網精選合作夥伴（2026-11-01 快照）](wiki/sources/official-featured-partners.md) — 官網 /partners/featured 在 2026-11-01 列出的 6 家通路夥伴與地區。（source_reported）
 - [AgileLink 作為 FortiWAN 替代方案的短文](wiki/sources/official-news-001.md) — 以 FortiWAN 為標題切入，介紹 AgileLink NGWM 的多線路整合與故障移轉說法；無規格或測試條件。（source_reported）
 - [2024 資安大會 C119 攤位公告（僅圖片）](wiki/sources/official-news-002.md) — 三語正文皆只有一張圖片，只能從標題得知參展與攤位號碼。（reference_only）
@@ -161,7 +163,7 @@
 ## 待確認與缺口
 
 - [待確認：公司資料與內文不一致](wiki/issues/content-inconsistencies.md) — 公司設立日、分公司、OpenAI 說法待確認；職稱已處理，原文瑕疵依決策不修改。（needs_review）
-- [待確認：Data Sheet 語言版本差異與不符核准口徑的說法](wiki/issues/datasheet-discrepancies.md) — 五份型錄的差異與不符核准口徑的說法；五份型錄都會改版、AL-300B 與 AL-300B_OT 為兩款機型已確認，TS-100A 規格、DefenseCloud 價格與規格核准仍待確認。（needs_review）
+- [待確認：Data Sheet 語言版本差異與不符核准口徑的說法](wiki/issues/datasheet-discrepancies.md) — 五份型錄的差異與不符核准口徑的說法；改版、AL-300B 兩款機型、TS-100A 以繁中為準、DefenseCloud 以服務網站為準已確認，其餘英文版差異與規格核准仍待確認。（needs_review）
 - [待確認：DefenseTrust CTA 指向 TrafficShaper](wiki/issues/facebook-cta.md) — 保留來源錯配，撰稿前確認應使用的產品連結。（needs_review）
 - [紀錄：news/45 中英日內容差異](wiki/issues/promotion-language.md) — 中文版多出產品說明段及主動防禦段 AgileLink 條件；依決策 Q8 以繁中為準。（historical_only）
 - [來源覆蓋與缺口](wiki/issues/source-gaps.md) — 官網、FB、外部來源已全部處理，2026-12 新增五份產品型錄；FB 歷史、外部全文、圖片與部分語言版型錄仍缺。（needs_review）

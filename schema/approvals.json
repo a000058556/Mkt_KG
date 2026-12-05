@@ -112,6 +112,22 @@
       "review_due": "2027-06-05",
       "scope": "五份產品型錄都將改版；不涵蓋改版時程、修改內容，或現行規格數值是否仍有效。",
       "evidence_path": "raw/human/2026-12-05/human-2026-12-05-002/r1.json"
+    },
+    {
+      "claim_id": "claim-trafficshaper-ts100a-spec",
+      "approved_by": "key.tsai@uguard.com.tw",
+      "approved_at": "2026-12-05",
+      "review_due": "2027-06-05",
+      "scope": "TS-100A 的繁中、英文型錄差異以繁中版為準；不涵蓋其他機型、其他英文版差異，或規格數值的實測核准。",
+      "evidence_path": "raw/human/2026-12-05/human-2026-12-05-003/r1.json"
+    },
+    {
+      "claim_id": "claim-defensecloud-site-authority",
+      "approved_by": "key.tsai@uguard.com.tw",
+      "approved_at": "2026-12-05",
+      "review_due": "2027-06-05",
+      "scope": "DefenseCloud 價格與詳細規格的查證來源是服務網站；不代表核准任何特定價格數字，引用前需重新查詢網站。",
+      "evidence_path": "raw/human/2026-12-05/human-2026-12-05-003/r1.json"
     }
   ]
 }

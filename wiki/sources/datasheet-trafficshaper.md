@@ -9,7 +9,7 @@ status: "source_reported"
 created: "2026-12-05"
 updated: "2026-12-05"
 sources: ["datasheet-trafficshaper"]
-related: ["entity-trafficshaper", "concept-traffic-management", "entity-x-view", "issue-datasheet-discrepancies", "synthesis-datasheet-spec-summary", "human-2026-12-05-002"]
+related: ["entity-trafficshaper", "concept-traffic-management", "entity-x-view", "issue-datasheet-discrepancies", "synthesis-datasheet-spec-summary", "human-2026-12-05-002", "human-2026-12-05-003"]
 ---
 
 # TrafficShaper Data Sheet（2026-09-16）
@@ -70,7 +70,7 @@ related: ["entity-trafficshaper", "concept-traffic-management", "entity-x-view",
 
 ## 英文版差異
 
-- **TS-100A**：英文版 GbE RJ45 為 6／(2)、GbE SFP 為 2；繁中為 6／(1)、SFP「–」。
+- **TS-100A**：英文版 GbE RJ45 為 6／(2)、GbE SFP 為 2；繁中為 6／(1)、SFP「–」。經 [使用者確認](human-2026-12-05-003.md)（2026-12-05）**以繁中版為準**。
 - 英文版規格表多一列「2FA：Two-factor authentication」，繁中沒有。
 - 歷史報表匯出格式英文版多列 CSV；英文版 RBAC 註記為「IP/MAC scanning over Layer3」，繁中為「三階層並支援限定管理內容」。
 - 英文版副標加註「(NGTM)」，並說明 Intelligent Bandwidth Management「powered by UGUARD NETWORKS' proprietary AI/ML technology」；繁中只寫「AI Bandwidth (智能)」。

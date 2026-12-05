@@ -9,7 +9,7 @@ status: "source_reported"
 created: "2026-12-05"
 updated: "2026-12-05"
 sources: ["datasheet-defensecloud"]
-related: ["entity-cloud-platforms", "entity-defensetrust", "issue-threat-intel-figures", "issue-datasheet-discrepancies", "synthesis-datasheet-spec-summary", "human-2026-12-05-002"]
+related: ["entity-cloud-platforms", "entity-defensetrust", "issue-threat-intel-figures", "issue-datasheet-discrepancies", "synthesis-datasheet-spec-summary", "human-2026-12-05-002", "human-2026-12-05-003", "official-defensecloud-site"]
 ---
 
 # DefenseCloud Data Sheet（繁中 2026-04-23／日文 2026-05-12）
@@ -71,7 +71,7 @@ related: ["entity-cloud-platforms", "entity-defensetrust", "issue-threat-intel-f
 ## 時效與限制
 
 - **本型錄將改版**（[使用者確認](human-2026-12-05-002.md)，2026-12-05，五份型錄都會改版）；時程與修改內容未定，以下內容是改版前的版本。
-- **價格**：NT$ 金額只見於 2026-04-23 的繁中版，較晚的日文版已不列。價格是否仍為現行、是否含稅、是否適用台灣以外地區都沒有說明，引用前需業務確認（`claim-defensecloud-datasheet-pricing`）。
+- **價格**：NT$ 金額只見於 2026-04-23 的繁中版，較晚的日文版已不列。價格是否仍為現行、是否含稅、是否適用台灣以外地區都沒有說明，經 [使用者確認](human-2026-12-05-003.md)（2026-12-05），價格與詳細規格以 [服務網站](official-defensecloud-site.md) 為準；網站當日為 USD 9／18／80／160，本型錄的 NT$ 價格不作現行依據（`claim-defensecloud-datasheet-pricing` 已改 superseded）。
 - 「每小時更新一次」「224 個國家」「百萬筆」與 [核准口徑](../issues/threat-intel-figures.md) 一致。
 - 「IP 洗白機制（1 小時）」與「每小時刷新一次 IP 白名單」沒有解釋運作方式（是誤判 IP 的解除，還是白名單同步），不宜自行詮釋。
 - 「即時」同步與查詢沒有延遲數據；與「最晚每小時更新」並用時，以核准口徑為準。

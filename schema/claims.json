@@ -756,10 +756,12 @@
     },
     {
       "id": "claim-defensecloud-datasheet-pricing",
-      "statement": "DefenseCloud 繁中 Data Sheet（頁尾 2026-04-23）列出月訂閱 Basic NT$299、Basic+ NT$599、Pro NT$2600、Pro+ NT$5200（每 30 天）及 Enterprise M／L／XL 情資資料集上限 30 萬／50 萬／100 萬筆；日文版（2026-05-12）未列價格。價格是否現行未確認，對外引用前需業務確認。",
-      "status": "needs_review",
+      "statement": "DefenseCloud 繁中 Data Sheet（頁尾 2026-04-23）列出月訂閱 Basic NT$299、Basic+ NT$599、Pro NT$2600、Pro+ NT$5200（每 30 天）及 Enterprise M／L／XL 情資資料集上限 30 萬／50 萬／100 萬筆；日文版（2026-05-12）未列價格。價格是否現行未確認，對外引用前需業務確認。 2026-12-05 使用者確認價格以服務網站為準（claim-defensecloud-site-authority）；網站當日為 USD 計價，型錄 NT$ 價格不作現行依據。",
+      "status": "superseded",
       "sources": [
-        "datasheet-defensecloud"
+        "datasheet-defensecloud",
+        "human-2026-12-05-003",
+        "official-defensecloud-site"
       ],
       "locator": "繁中 PDF 第 2 頁方案卡片；日文 PDF 第 2 頁",
       "page_id": "entity-cloud-platforms",
@@ -768,14 +770,15 @@
     },
     {
       "id": "claim-datasheet-language-differences",
-      "statement": "Data Sheet 繁中與英文版規格不一致：AgileLink 入門機型（AL-300B_OT 與 AL-300B 的介面、外型、電源、溫度及 SSL VPN 帳號數）、TrafficShaper TS-100A（Bypass 組數、SFP 埠數）、報表匯出格式與 2FA 列；另有同系列應用程式數量 9,100± 與 10,000±、情資種類 19 與 15+ 的口徑差異。以繁中為準只決定採用版本，正確數值待產品確認。 2026-12-05 使用者確認 AL-300B 與 AL-300B_OT 是兩款機型（見 claim-agilelink-al300b-models），AgileLink 入門機型一項已解決；其餘仍待確認。",
+      "statement": "Data Sheet 繁中與英文版規格不一致：AgileLink 入門機型（AL-300B_OT 與 AL-300B 的介面、外型、電源、溫度及 SSL VPN 帳號數）、TrafficShaper TS-100A（Bypass 組數、SFP 埠數）、報表匯出格式與 2FA 列；另有同系列應用程式數量 9,100± 與 10,000±、情資種類 19 與 15+ 的口徑差異。以繁中為準只決定採用版本，正確數值待產品確認。 2026-12-05 使用者確認 AL-300B 與 AL-300B_OT 是兩款機型（見 claim-agilelink-al300b-models），AgileLink 入門機型一項已解決；其餘仍待確認。 2026-12-05 使用者確認 TS-100A 以繁中版為準（claim-trafficshaper-ts100a-spec）；TrafficShaper 的 2FA 列、CSV 匯出、RBAC 註記與跨型錄口徑差異仍待確認。",
       "status": "needs_review",
       "sources": [
         "datasheet-agilelink",
         "datasheet-trafficshaper",
         "datasheet-defensetrust",
         "datasheet-defensecloud",
-        "human-2026-12-05-001"
+        "human-2026-12-05-001",
+        "human-2026-12-05-003"
       ],
       "locator": "各 PDF 第 2 頁規格表；逐項見 issue-datasheet-discrepancies",
       "page_id": "issue-datasheet-discrepancies",
@@ -823,6 +826,56 @@
       ],
       "locator": "raw/human human-2026-12-05-002 r1.json statements_verbatim[0]",
       "page_id": "issue-datasheet-discrepancies",
+      "as_of": "2026-12-05",
+      "valid_until": null
+    },
+    {
+      "id": "claim-trafficshaper-ts100a-spec",
+      "statement": "TrafficShaper TS-100A 規格以繁中版型錄為準（使用者 2026-12-05 確認）：GbE RJ45 6 埠、內建硬體 Bypass 1 組、無 GbE SFP 埠；英文版的 6／(2) 與 SFP 2 不採用。",
+      "status": "approved_current",
+      "sources": [
+        "human-2026-12-05-003",
+        "datasheet-trafficshaper"
+      ],
+      "locator": "raw/human human-2026-12-05-003 r1.json statements_verbatim[0]",
+      "page_id": "entity-trafficshaper",
+      "as_of": "2026-12-05",
+      "valid_until": null
+    },
+    {
+      "id": "claim-defensecloud-site-authority",
+      "statement": "DefenseCloud 的價格與詳細規格以服務網站 defensecloud.uguardnetworks.com 為準，網站為最新資訊（使用者 2026-12-05 確認）；型錄價格不作現行依據。引用價格需註明查詢日期。",
+      "status": "approved_current",
+      "sources": [
+        "human-2026-12-05-003",
+        "official-defensecloud-site"
+      ],
+      "locator": "raw/human human-2026-12-05-003 r1.json statements_verbatim[1]",
+      "page_id": "entity-cloud-platforms",
+      "as_of": "2026-12-05",
+      "valid_until": null
+    },
+    {
+      "id": "claim-defensecloud-site-plans",
+      "statement": "2026-12-05 服務網站公開方案 API 列出四個月訂閱方案（每 30 天、自動續訂）：Basic USD 9、Basic+ USD 18、PRO USD 80（推薦）、PRO+ USD 160；每日查詢上限 50／100／500／1,000，PRO 以上為 API 方案（清單 50,000／100,000 筆、每日 30 次）。企業方案未公開列出。價格為查詢當日快照，可能變動。",
+      "status": "source_reported",
+      "sources": [
+        "official-defensecloud-site"
+      ],
+      "locator": "r1-api-plans.json /plans",
+      "page_id": "entity-cloud-platforms",
+      "as_of": "2026-12-05",
+      "valid_until": null
+    },
+    {
+      "id": "claim-defensecloud-site-live-stats",
+      "statement": "2026-12-05 服務網站首頁 API 顯示情資 1,519,477 筆、227 個國家代碼、14 個類別；為即時變動數字，不取代核准口徑（百萬筆等級、224 國）。227 與 224 的差異待確認。",
+      "status": "needs_review",
+      "sources": [
+        "official-defensecloud-site"
+      ],
+      "locator": "r1-api-homepage.json /categories、/countries",
+      "page_id": "issue-threat-intel-figures",
       "as_of": "2026-12-05",
       "valid_until": null
     }

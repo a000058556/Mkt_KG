@@ -149,3 +149,12 @@
 - 核准：新增 claim-datasheets-revision-all（approved_current，複審 2027-06-05）；claim-datasheet-revision-planned 改 superseded（前一筆只解讀為 DefenseTrust 型錄），原核准紀錄保留為歷史。
 - 更新：Data Sheet 差異、五個型錄來源頁、前一筆確認來源頁、規格總覽、AgileLink、DefenseTrust、TrafficShaper、雲端平台、README。
 - 未解：改版時程與內容；TS-100A 規格差異、DefenseCloud 價格時效、型錄規格數字是否核准。新版型錄到手後以新快照重新 Ingest。
+
+## [2026-12-05] ingest | approval-012、ingest-005：TS-100A 以繁中為準、DefenseCloud 服務網站快照
+
+- 來源：human-2026-12-05-003，使用者原話「TS-100A以繁中版為準」與 DefenseCloud 價格規格以服務網站為準的指示，存為新 raw。
+- 核准：claim-trafficshaper-ts100a-spec、claim-defensecloud-site-authority（approved_current，複審 2027-06-05）。claim-defensecloud-datasheet-pricing 改 superseded。
+- ingest-005：依指示擷取 defensecloud.uguardnetworks.com 的公開方案、首頁統計、網站描述 API 與繁中介面文字，存為 raw/official/2026-12-05/official-defensecloud-site/（含擷取紀錄）。瀏覽器擴充功能未連線，未檢視實際頁面；需登入頁面未存取。
+- 發現：月訂閱為 USD 9／18／80／160，額度與型錄相同；企業方案採申請與啟用序號，未公開額度；首頁即時統計 1,519,477 筆、227 個國家代碼（核准口徑為 224，未更動，記為待確認）。
+- 更新：雲端平台、TrafficShaper、Data Sheet 差異、情資數字、規格總覽、來源缺口、兩個型錄來源頁、README。報告：reports/2026-12-05-ingest-005.md。
+- 未解：224 與 227 國、NT$ 與 USD 關係、企業方案額度、TrafficShaper 英文版其餘差異、型錄規格數字是否核准。

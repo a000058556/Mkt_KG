@@ -1,0 +1,62 @@
+{
+  "page": "https://defensecloud.uguardnetworks.com/",
+  "requested_by": "user instruction 「DefenseCloud 的價格與詳細規格 直接上該產品的服務網站確認」 (human-2026-12-05-003)",
+  "server_date_header": "Sat, 05 Dec 2026 06:17:33 GMT",
+  "retrieved_at": "2026-12-05T06:17Z",
+  "method": "The site is a single-page app (index.html 1620 bytes + JS bundle). The Claude in Chrome extension was not connected, so pages were NOT viewed as rendered. Public unauthenticated GET endpoints used by the home and subscribe pages were fetched directly, and zh UI strings were extracted from the bundle.",
+  "routes_in_bundle": [
+    "/",
+    "/blog",
+    "/blog-details",
+    "/contact",
+    "/cookie-policy",
+    "/privacy-policy",
+    "/intel/query",
+    "/subscribe",
+    "/login",
+    "/register",
+    "/forgot-password",
+    "/member/status",
+    "/member/profile",
+    "/member/api",
+    "/member/api/docs",
+    "/payment/return",
+    "/payment/cancel"
+  ],
+  "not_fetched": [
+    "Any endpoint requiring login (member area, enterprise plans, upgrade preview)",
+    "Blog content",
+    "Rendered layout and images",
+    "https://dcapi.uguardnetworks.com/api/v1/local-tid/latest (duplicated inside the homepage response)"
+  ],
+  "observations": [
+    "Requests with Accept-Language zh-TW or en and ?lang=zh returned the same plans in USD."
+  ],
+  "fetches": [
+    {
+      "url": "https://dcapi.uguardnetworks.com/api/v1/plans",
+      "http_status": 200,
+      "file": "r1-api-plans.json",
+      "sha256": "95e1d03b7929c943682be533d2dab533bbc66023dd7aaf45c2086544459ea0f8"
+    },
+    {
+      "url": "https://dcapi.uguardnetworks.com/api/v1/site-meta",
+      "http_status": 200,
+      "file": "r1-api-site-meta.json",
+      "sha256": "884fa6a32024ce49fb963653327e29b9899ce3923839a8af41876da6e29eb7f0"
+    },
+    {
+      "url": "https://dcapi.uguardnetworks.com/api/v1/local-tid/homepage",
+      "http_status": 200,
+      "file": "r1-api-homepage.json",
+      "sha256": "3613f40a6e9d72708f00640c1bdb9b53b8f5f53612fb4a9c76fb9daa329e8251"
+    },
+    {
+      "url": "https://defensecloud.uguardnetworks.com/assets/index-633eae7f.js",
+      "http_status": 200,
+      "file": "r1-zh-strings.json",
+      "sha256": "4a77c7fc227fab58a2f06b601d11a5cd743000cc35046c0dc8e8fc668893bc8d",
+      "note": "bundle itself not stored; extraction only"
+    }
+  ]
+}

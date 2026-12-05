@@ -267,6 +267,31 @@
       "reference_only_sources": 0,
       "pending_sources": 0,
       "authorization": "User statement 「五份型錄都會改版」 recorded verbatim as raw human evidence."
+    },
+    {
+      "id": "approval-012",
+      "date": "2026-12-05",
+      "state": "completed",
+      "sources": [
+        "human-2026-12-05-003"
+      ],
+      "full_text_sources": 1,
+      "reference_only_sources": 0,
+      "pending_sources": 0,
+      "authorization": "User statements 「TS-100A以繁中版為準」 and the DefenseCloud service-site instruction recorded verbatim as raw human evidence."
+    },
+    {
+      "id": "ingest-005",
+      "date": "2026-12-05",
+      "state": "completed",
+      "sources": [
+        "official-defensecloud-site"
+      ],
+      "full_text_sources": 1,
+      "reference_only_sources": 0,
+      "pending_sources": 0,
+      "method": "Browser extension not connected; public API responses and zh UI strings from the front-end bundle were snapshotted instead of rendered pages. Login-only pages not accessed.",
+      "authorization": "User instruction to check DefenseCloud pricing and specs on https://defensecloud.uguardnetworks.com/ (human-2026-12-05-003)."
     }
   ]
 }

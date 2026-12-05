@@ -8,8 +8,8 @@ language: "zh-TW"
 status: "source_reported"
 created: "2026-11-01"
 updated: "2026-12-05"
-sources: ["human-2026-11-01-005", "human-2026-11-01-004", "human-2026-11-01-003", "human-2026-11-01-002", "human-2026-11-01-001", "official-news-006", "official-news-012", "official-news-013", "official-news-018", "official-news-020", "official-news-024", "official-news-034", "official-news-041", "official-news-046", "official-news-047", "official-news-048", "official-news-054", "official-news-055", "official-news-058", "external-a6b65c2e9d77", "datasheet-defensetrust", "datasheet-defensecloud", "human-2026-12-05-001"]
-related: ["entity-defensetrust", "entity-cloud-platforms", "concept-threat-intelligence", "issue-datasheet-discrepancies"]
+sources: ["human-2026-11-01-005", "human-2026-11-01-004", "human-2026-11-01-003", "human-2026-11-01-002", "human-2026-11-01-001", "official-news-006", "official-news-012", "official-news-013", "official-news-018", "official-news-020", "official-news-024", "official-news-034", "official-news-041", "official-news-046", "official-news-047", "official-news-048", "official-news-054", "official-news-055", "official-news-058", "external-a6b65c2e9d77", "datasheet-defensetrust", "datasheet-defensecloud", "human-2026-12-05-001", "official-defensecloud-site"]
+related: ["entity-defensetrust", "entity-cloud-platforms", "concept-threat-intelligence", "issue-datasheet-discrepancies", "official-defensecloud-site"]
 ---
 
 # 威脅情資數字：已核准口徑與禁用說法
@@ -64,3 +64,7 @@ related: ["entity-defensetrust", "entity-cloud-platforms", "concept-threat-intel
 - [DefenseCloud 型錄](../sources/datasheet-defensecloud.md)（2026-04-23）：Pro 套餐「每小時更新一次」、「平台已涵蓋 224 個國家」「百萬筆攻擊來源」，均符合核准口徑；日文版把「百萬筆」寫成「数百万件」。截圖畫面上的筆數不是規格，不要引用。
 
 [使用者確認](../sources/human-2026-12-05-001.md)（2026-12-05）型錄會改版，時程未定，見 [Data Sheet 差異](datasheet-discrepancies.md)。
+
+## 服務網站的即時數字（2026-12-05 補記）
+
+[DefenseCloud 服務網站快照](../sources/official-defensecloud-site.md) 取得當下，首頁統計為情資 1,519,477 筆、227 個國家代碼、14 個類別。筆數仍屬核准的「百萬筆等級」。**國家數 227 與核准口徑 224 不同**：可能是即時資料增加，也可能是國家代碼與「國家」的計算方式不同，來源無法判斷。核准口徑不因即時數字自動更動，撰稿仍用「224 個國家」，是否更新待使用者確認（`claim-defensecloud-site-live-stats`）。

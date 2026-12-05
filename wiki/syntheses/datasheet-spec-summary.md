@@ -8,8 +8,8 @@ language: "zh-TW"
 status: "inferred"
 created: "2026-12-05"
 updated: "2026-12-05"
-sources: ["datasheet-agilelink", "datasheet-defensetrust", "datasheet-trafficshaper", "datasheet-agilecloud", "datasheet-defensecloud", "human-2026-12-05-001", "human-2026-12-05-002"]
-related: ["entity-agilelink", "entity-defensetrust", "entity-trafficshaper", "entity-cloud-platforms", "entity-x-view", "issue-datasheet-discrepancies", "synthesis-messaging-timeline", "human-2026-12-05-001", "human-2026-12-05-002"]
+sources: ["datasheet-agilelink", "datasheet-defensetrust", "datasheet-trafficshaper", "datasheet-agilecloud", "datasheet-defensecloud", "human-2026-12-05-001", "human-2026-12-05-002", "human-2026-12-05-003", "official-defensecloud-site"]
+related: ["entity-agilelink", "entity-defensetrust", "entity-trafficshaper", "entity-cloud-platforms", "entity-x-view", "issue-datasheet-discrepancies", "synthesis-messaging-timeline", "human-2026-12-05-001", "human-2026-12-05-002", "official-defensecloud-site"]
 ---
 
 # 產品規格總覽：2026 年 Data Sheet
@@ -44,7 +44,7 @@ related: ["entity-agilelink", "entity-defensetrust", "entity-trafficshaper", "en
 - **DefenseTrust**：全球威脅情報數量 1,000,000~1,200,000、情資類別 (15+)、情資匯入 API／CSV、XFF、AI 情資分析報表（PDF／CSV／Markdown）、蜜罐與欺敵系統。
 - **TrafficShaper**：資產特徵資料庫 (600+)、IPAM、防止私接 DHCP、AAA 認證 (802.1X) 與多種帳號來源、訪客管理、跨三層 MAC 識別、終端管理。
 - **AgileCloud**：以 VM 部署的集中監控、告警與報表；1~20 台設備建議 CPU 20 core、記憶體 64G、頻寬 100M。架構圖只畫 AgileLink。
-- **DefenseCloud**：SaaS 情資查詢，月訂閱 Basic／Basic+／Pro／Pro+ 與企業版 M／L／XL／Custom；價格只見於繁中版，時效待確認。
+- **DefenseCloud**：SaaS 情資查詢，月訂閱 Basic／Basic+／Pro／Pro+ 與企業版 M／L／XL／Custom；價格與詳細規格以 [服務網站](../sources/official-defensecloud-site.md) 為準（[使用者確認](../sources/human-2026-12-05-003.md)），2026-12-05 為 USD 9／18／80／160；型錄的 NT$ 價格不作現行依據。
 
 ## 三個硬體產品共通的功能
 
@@ -61,5 +61,5 @@ related: ["entity-agilelink", "entity-defensetrust", "entity-trafficshaper", "en
 
 - 效能數字引用時加上型錄日期與「依授權而定」，連線數若出自 AgileLink 要保留「理論值」。
 - 不要引用 DefenseTrust 型錄的「每天更新」「誤報率近乎零」「業界最快」（五份型錄已確認都會改版），改用 [核准口徑](../issues/threat-intel-figures.md)。
-- 價格、Coming Soon 功能與語言版本差異在確認前不要對外使用，清單見 [Data Sheet 差異](../issues/datasheet-discrepancies.md)。
+- TS-100A 以繁中版為準（已確認）。DefenseCloud 價格引用前重新查服務網站。Coming Soon 功能與其餘語言版本差異在確認前不要對外使用，清單見 [Data Sheet 差異](../issues/datasheet-discrepancies.md)。
 - 型錄日期落在 [訊息時間軸](messaging-timeline.md) 的 2026 年第二至第四季，可對照同期官網文章的說法。
