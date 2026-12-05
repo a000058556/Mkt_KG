@@ -3210,6 +3210,31 @@
       "ingested_record_sha256": {
         "zh-TW": "8c49a81cf2ba8ab71123dd7ad2f39a96c45e3946ed7a358fd62df3992fb096a1"
       }
+    },
+    {
+      "id": "human-2026-12-05-002",
+      "kind": "human",
+      "title": "使用者確認：五份型錄都會改版",
+      "url": null,
+      "published_at": "2026-12-05",
+      "source_updated_at": null,
+      "completeness": "full_verbatim_statement",
+      "provenance": "user_confirmation_in_session",
+      "variants": {
+        "zh-TW": {
+          "path": "raw/human/2026-12-05/human-2026-12-05-002/r1.json",
+          "pointer": "",
+          "file_sha256": "0ea0d3ddcef97d16de8419dc65cc423c77899569dda1cdf9bb4d4a1b5649913e",
+          "record_sha256": "c4cdc4d198c2102ea703aaa347a649f94335fbc15aab68c03c105a7a5dd4c68b"
+        }
+      },
+      "ingest_status": "ingested",
+      "source_page": "wiki/sources/human-2026-12-05-002.md",
+      "ingested_at": "2026-12-05",
+      "ingest_run": "approval-011",
+      "ingested_record_sha256": {
+        "zh-TW": "c4cdc4d198c2102ea703aaa347a649f94335fbc15aab68c03c105a7a5dd4c68b"
+      }
     }
   ]
 }

@@ -1,0 +1,22 @@
+{
+  "source_type": "human_confirmation",
+  "source_id": "human-2026-12-05-002",
+  "confirmed_at": "2026-12-05",
+  "confirmed_by": "key.tsai@uguard.com.tw",
+  "channel": "Claude Code session with the knowledge-base maintainer",
+  "context": "The agent had scoped the earlier statement 「型錄會改版」 (human-2026-12-05-001) to the DefenseTrust datasheet only and asked whether all five datasheets (AgileLink, DefenseTrust, TrafficShaper, AgileCloud, DefenseCloud) will be revised.",
+  "statements_verbatim": [
+    "五份型錄都會改版"
+  ],
+  "interpretation": {
+    "scope": "All five product datasheets ingested in ingest-004 will be revised, not only DefenseTrust."
+  },
+  "not_confirmed": [
+    "Revision schedule",
+    "Which content or specs will change in each datasheet",
+    "Whether current spec figures remain valid until the revision",
+    "TS-100A zh-TW/EN differences",
+    "DefenseCloud pricing validity",
+    "Approval of datasheet spec figures"
+  ]
+}

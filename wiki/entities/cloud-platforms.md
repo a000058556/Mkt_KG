@@ -8,8 +8,8 @@ language: "zh-TW"
 status: "source_reported"
 created: "2026-11-01"
 updated: "2026-12-05"
-sources: ["official-news-045", "official-news-017", "official-news-018", "official-news-020", "official-news-041", "official-news-046", "official-news-048", "official-news-054", "official-news-055", "external-37c35327340f", "external-b7bcc1e07edf", "datasheet-defensecloud", "datasheet-agilecloud", "datasheet-defensetrust"]
-related: ["entity-uguard", "concept-threat-intelligence", "entity-defensetrust", "issue-threat-intel-figures", "event-computex-2026", "issue-datasheet-discrepancies", "synthesis-datasheet-spec-summary", "entity-agilelink"]
+sources: ["official-news-045", "official-news-017", "official-news-018", "official-news-020", "official-news-041", "official-news-046", "official-news-048", "official-news-054", "official-news-055", "external-37c35327340f", "external-b7bcc1e07edf", "datasheet-defensecloud", "datasheet-agilecloud", "datasheet-defensetrust", "human-2026-12-05-002"]
+related: ["entity-uguard", "concept-threat-intelligence", "entity-defensetrust", "issue-threat-intel-figures", "event-computex-2026", "issue-datasheet-discrepancies", "synthesis-datasheet-spec-summary", "entity-agilelink", "human-2026-12-05-002"]
 ---
 
 # DefenseCloud 與 AgileCloud
@@ -32,4 +32,4 @@ related: ["entity-uguard", "concept-threat-intelligence", "entity-defensetrust",
 
 ## 證據邊界
 
-2026-12-05 起型錄補上了方案表、價格與 VM 配置（見上兩節「型錄」段），但價格只見於 2026-04 的繁中版、時效未確認；現行套餐、資料量口徑與設備相容性仍是時間點的來源說法，撰稿前需產品確認，見 [Data Sheet 差異](../issues/datasheet-discrepancies.md)。目前兩個平台仍共用本頁，資料增加後可拆頁並保留別名導向。關聯：[UGUARD](uguard.md)、[威脅情資](../concepts/threat-intelligence.md)。
+2026-12-05 起型錄補上了方案表、價格與 VM 配置（見上兩節「型錄」段），但價格只見於 2026-04 的繁中版、時效未確認；現行套餐、資料量口徑與設備相容性仍是時間點的來源說法，撰稿前需產品確認，見 [Data Sheet 差異](../issues/datasheet-discrepancies.md)。[使用者確認](../sources/human-2026-12-05-002.md)（2026-12-05）DefenseCloud 與 AgileCloud 型錄都會改版，方案表與配置以新版為準。目前兩個平台仍共用本頁，資料增加後可拆頁並保留別名導向。關聯：[UGUARD](uguard.md)、[威脅情資](../concepts/threat-intelligence.md)。

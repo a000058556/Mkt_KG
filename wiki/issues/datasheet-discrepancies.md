@@ -3,13 +3,13 @@ schema_version: "1.0.0"
 id: "issue-datasheet-discrepancies"
 type: "issue"
 title: "待確認：Data Sheet 語言版本差異與不符核准口徑的說法"
-summary: "五份型錄的差異與不符核准口徑的說法；型錄會改版、AL-300B 與 AL-300B_OT 為兩款機型已確認，TS-100A 規格、DefenseCloud 價格與規格核准仍待確認。"
+summary: "五份型錄的差異與不符核准口徑的說法；五份型錄都會改版、AL-300B 與 AL-300B_OT 為兩款機型已確認，TS-100A 規格、DefenseCloud 價格與規格核准仍待確認。"
 language: "zh-TW"
 status: "needs_review"
 created: "2026-12-05"
 updated: "2026-12-05"
-sources: ["datasheet-agilelink", "datasheet-defensetrust", "datasheet-trafficshaper", "datasheet-agilecloud", "datasheet-defensecloud", "human-2026-11-01-002", "human-2026-11-01-005", "human-2026-12-05-001"]
-related: ["issue-threat-intel-figures", "issue-translation-differences", "issue-time-sensitive-claims", "synthesis-datasheet-spec-summary", "entity-agilelink", "entity-defensetrust", "entity-trafficshaper", "entity-cloud-platforms", "human-2026-12-05-001"]
+sources: ["datasheet-agilelink", "datasheet-defensetrust", "datasheet-trafficshaper", "datasheet-agilecloud", "datasheet-defensecloud", "human-2026-11-01-002", "human-2026-11-01-005", "human-2026-12-05-001", "human-2026-12-05-002"]
+related: ["issue-threat-intel-figures", "issue-translation-differences", "issue-time-sensitive-claims", "synthesis-datasheet-spec-summary", "entity-agilelink", "entity-defensetrust", "entity-trafficshaper", "entity-cloud-platforms", "human-2026-12-05-001", "human-2026-12-05-002"]
 ---
 
 # 待確認：Data Sheet 語言版本差異與不符核准口徑的說法
@@ -28,7 +28,7 @@ related: ["issue-threat-intel-figures", "issue-translation-differences", "issue-
 | 「防禦零時差攻擊」 | 絕對化措辭，見 [時效及宣稱事項](time-sensitive-claims.md) | 保留條件或不用 |
 | 攔截超過 80% 已知惡意網站；情資 1,000,000~1,200,000 | 一致 | 可用 |
 
-型錄日期早於使用者確認，所以這不是新矛盾，而是型錄尚未跟上。[決策 Q10](../../docs/DECISIONS.md)「舊文章不修改」針對的是官網既有文章；型錄是仍在發送的銷售文件，**已確認（2026-12-05）**：[使用者確認](../sources/human-2026-12-05-001.md)「型錄會改版」，不比照不修改（`claim-datasheet-revision-planned`）。改版時程與內容未確認；改版前，本 Wiki 把這些句子視為歷史來源用語，新稿不得引用。新版型錄到手後以新 raw 快照重新 Ingest。
+型錄日期早於使用者確認，所以這不是新矛盾，而是型錄尚未跟上。[決策 Q10](../../docs/DECISIONS.md)「舊文章不修改」針對的是官網既有文章；型錄是仍在發送的銷售文件，**已確認（2026-12-05）**：[使用者確認](../sources/human-2026-12-05-001.md)「型錄會改版」，並 [進一步確認](../sources/human-2026-12-05-002.md)「五份型錄都會改版」（`claim-datasheets-revision-all`），不比照不修改。改版時程與內容未確認；改版前，本 Wiki 把這些句子視為歷史來源用語，新稿不得引用。新版型錄到手後以新 raw 快照重新 Ingest。
 
 ## 2. 繁中與英文版規格不同
 
@@ -76,9 +76,13 @@ DefenseTrust：「Porxy代理」「追朔查詢」「獵補系統」。AgileLink
 
 ## 需要使用者決定
 
-1. ~~DefenseTrust 型錄是否改版~~：已確認會改版（2026-12-05）。
+1. ~~型錄是否改版~~：已確認五份型錄都會改版（2026-12-05）；時程與內容未定。
 2. ~~AL-300B 與 AL-300B_OT~~：已確認是兩款機型（2026-12-05）。TS-100A 的正確規格以哪一版為準仍待確認。
 3. DefenseCloud 月訂閱價格是否現行、可否對外引用。
 4. 型錄規格數字（Throughput、連線數等）可否列為核准的現行宣稱；目前全部是 source_reported。
 
 規格整理見 [產品規格總覽](../syntheses/datasheet-spec-summary.md)；官網文章的翻譯差異另見 [翻譯差異](translation-differences.md)。
+
+## 改版前的使用方式
+
+[使用者確認](../sources/human-2026-12-05-002.md)（2026-12-05）五份型錄都會改版。本頁第 2 至第 6 節的差異與瑕疵可作為改版時的檢查清單；新版型錄到手後以新 raw 快照重新 Ingest，逐項對照是否已修正。改版前引用任何型錄規格都要註明型錄日期。

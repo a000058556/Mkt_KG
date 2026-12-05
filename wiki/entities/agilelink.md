@@ -8,8 +8,8 @@ language: "zh-TW"
 status: "source_reported"
 created: "2026-11-01"
 updated: "2026-12-05"
-sources: ["official-news-056", "official-news-045", "official-news-060", "official-news-001", "official-news-007", "official-news-019", "official-news-024", "official-news-031", "official-news-032", "official-news-033", "official-news-039", "official-news-044", "official-news-048", "official-news-059", "datasheet-agilelink", "datasheet-agilecloud", "human-2026-12-05-001"]
-related: ["concept-wan-resilience", "event-metaage-partnership", "issue-time-sensitive-claims", "issue-promotion-language", "entity-warptunnel", "concept-global-traffic-collaboration", "entity-x-view", "concept-legacy-replacement", "event-cve-2026-php", "concept-traffic-management", "issue-datasheet-discrepancies", "synthesis-datasheet-spec-summary", "human-2026-12-05-001"]
+sources: ["official-news-056", "official-news-045", "official-news-060", "official-news-001", "official-news-007", "official-news-019", "official-news-024", "official-news-031", "official-news-032", "official-news-033", "official-news-039", "official-news-044", "official-news-048", "official-news-059", "datasheet-agilelink", "datasheet-agilecloud", "human-2026-12-05-001", "human-2026-12-05-002"]
+related: ["concept-wan-resilience", "event-metaage-partnership", "issue-time-sensitive-claims", "issue-promotion-language", "entity-warptunnel", "concept-global-traffic-collaboration", "entity-x-view", "concept-legacy-replacement", "event-cve-2026-php", "concept-traffic-management", "issue-datasheet-discrepancies", "synthesis-datasheet-spec-summary", "human-2026-12-05-001", "human-2026-12-05-002"]
 ---
 
 # AgileLink
@@ -57,4 +57,4 @@ news/39 另有 [iThome PR 同稿](../sources/external-a101bb7881fe.md)，非獨�
 - 應用程式管理類別 (9,100±)、網頁類別 (64+)、內建 [X-View](x-view.md) 報表與 CEF（ArcSight、Splunk）。
 - [AgileCloud 型錄](../sources/datasheet-agilecloud.md) 的架構圖以 AgileLink 與「AgileLink OT」作為被監控設備。
 
-限制：型錄自註效能依購買授權而定、規格可不另行通知修改。繁中版入門機型是 AL-300B_OT（DIN-rail、寬溫、DC 供電），英文版同位置是 AL-300B（Desktop、6 個 GbE RJ45、40W 電源、SSL VPN 同時帳號 20）；經 [使用者確認](../sources/human-2026-12-05-001.md)（2026-12-05），**兩者是兩款不同機型**，因此 AgileLink 共有七款機型見於型錄，效能數字兩款相同。其他差異見 [Data Sheet 差異](../issues/datasheet-discrepancies.md)。型錄仍寫「確保語音、視訊與關鍵應用不中斷、不延遲」，同樣沒有測試條件。各產品並排見 [產品規格總覽](../syntheses/datasheet-spec-summary.md)。
+限制：型錄自註效能依購買授權而定、規格可不另行通知修改。繁中版入門機型是 AL-300B_OT（DIN-rail、寬溫、DC 供電），英文版同位置是 AL-300B（Desktop、6 個 GbE RJ45、40W 電源、SSL VPN 同時帳號 20）；經 [使用者確認](../sources/human-2026-12-05-001.md)（2026-12-05），**兩者是兩款不同機型**，因此 AgileLink 共有七款機型見於型錄，效能數字兩款相同。其他差異見 [Data Sheet 差異](../issues/datasheet-discrepancies.md)。型錄仍寫「確保語音、視訊與關鍵應用不中斷、不延遲」，同樣沒有測試條件。[使用者確認](../sources/human-2026-12-05-002.md)（2026-12-05）型錄會改版，規格以新版為準。各產品並排見 [產品規格總覽](../syntheses/datasheet-spec-summary.md)。

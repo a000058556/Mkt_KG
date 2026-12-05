@@ -717,7 +717,7 @@
     },
     {
       "id": "claim-defensetrust-datasheet-wording",
-      "statement": "DefenseTrust 2026-10-05 Data Sheet 仍寫「情資資料庫每天更新」「業界最快」「誤報率近乎零」「近乎零誤判」「防禦零時差攻擊」，與 2026-11-01 核准口徑（最晚每小時更新；零誤判不可使用）不一致；2026-12-05 使用者確認型錄會改版（見 claim-datasheet-revision-planned）；改版前這些句子只作歷史來源用語，不得引用。",
+      "statement": "DefenseTrust 2026-10-05 Data Sheet 仍寫「情資資料庫每天更新」「業界最快」「誤報率近乎零」「近乎零誤判」「防禦零時差攻擊」，與 2026-11-01 核准口徑（最晚每小時更新；零誤判不可使用）不一致；2026-12-05 使用者確認型錄會改版（見 claim-datasheets-revision-all）；改版前這些句子只作歷史來源用語，不得引用。",
       "status": "historical_only",
       "sources": [
         "datasheet-defensetrust",
@@ -797,13 +797,31 @@
     },
     {
       "id": "claim-datasheet-revision-planned",
-      "statement": "型錄會改版（使用者 2026-12-05 確認）；DefenseTrust 型錄中與核准口徑不符的說法不比照「舊文章不修改」。改版時程與內容未確認，改版前現行型錄的該等句子不得引用。",
-      "status": "approved_current",
+      "statement": "型錄會改版（使用者 2026-12-05 確認）；DefenseTrust 型錄中與核准口徑不符的說法不比照「舊文章不修改」。改版時程與內容未確認，改版前現行型錄的該等句子不得引用。 2026-12-05 使用者進一步確認五份型錄都會改版，範圍由 claim-datasheets-revision-all 取代。",
+      "status": "superseded",
       "sources": [
         "human-2026-12-05-001",
         "datasheet-defensetrust"
       ],
       "locator": "raw/human human-2026-12-05-001 r1.json statements_verbatim[0]",
+      "page_id": "issue-datasheet-discrepancies",
+      "as_of": "2026-12-05",
+      "valid_until": null
+    },
+    {
+      "id": "claim-datasheets-revision-all",
+      "statement": "AgileLink、DefenseTrust、TrafficShaper、AgileCloud、DefenseCloud 五份型錄都會改版（使用者 2026-12-05 確認）；改版時程與內容未確認。現行型錄的規格與說法是改版前的版本，引用時需註明型錄日期。",
+      "status": "approved_current",
+      "sources": [
+        "human-2026-12-05-002",
+        "human-2026-12-05-001",
+        "datasheet-agilelink",
+        "datasheet-defensetrust",
+        "datasheet-trafficshaper",
+        "datasheet-agilecloud",
+        "datasheet-defensecloud"
+      ],
+      "locator": "raw/human human-2026-12-05-002 r1.json statements_verbatim[0]",
       "page_id": "issue-datasheet-discrepancies",
       "as_of": "2026-12-05",
       "valid_until": null

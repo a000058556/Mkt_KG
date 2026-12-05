@@ -8,13 +8,13 @@ language: "zh-TW"
 status: "inferred"
 created: "2026-12-05"
 updated: "2026-12-05"
-sources: ["datasheet-agilelink", "datasheet-defensetrust", "datasheet-trafficshaper", "datasheet-agilecloud", "datasheet-defensecloud", "human-2026-12-05-001"]
-related: ["entity-agilelink", "entity-defensetrust", "entity-trafficshaper", "entity-cloud-platforms", "entity-x-view", "issue-datasheet-discrepancies", "synthesis-messaging-timeline", "human-2026-12-05-001"]
+sources: ["datasheet-agilelink", "datasheet-defensetrust", "datasheet-trafficshaper", "datasheet-agilecloud", "datasheet-defensecloud", "human-2026-12-05-001", "human-2026-12-05-002"]
+related: ["entity-agilelink", "entity-defensetrust", "entity-trafficshaper", "entity-cloud-platforms", "entity-x-view", "issue-datasheet-discrepancies", "synthesis-messaging-timeline", "human-2026-12-05-001", "human-2026-12-05-002"]
 ---
 
 # 產品規格總覽：2026 年 Data Sheet
 
-本頁是 Agent 依五份型錄整理的對照，方便撰稿時查機型與級距。各欄數值出自來源頁轉錄的繁中版規格表；完整表格、英日差異與限制請看來源頁。所有數值都是型錄說法（source_reported），型錄自註「效能依購買授權而定、規格可不另行通知修改」，尚無核准紀錄。
+本頁是 Agent 依五份型錄整理的對照，方便撰稿時查機型與級距。各欄數值出自來源頁轉錄的繁中版規格表；完整表格、英日差異與限制請看來源頁。所有數值都是型錄說法（source_reported），型錄自註「效能依購買授權而定、規格可不另行通知修改」，尚無核准紀錄。[使用者確認](../sources/human-2026-12-05-002.md)（2026-12-05）**五份型錄都會改版**，時程未定；本頁是改版前的版本，新版到手後需重新整理。
 
 ## 文件版本
 
@@ -60,6 +60,6 @@ related: ["entity-agilelink", "entity-defensetrust", "entity-trafficshaper", "en
 ## 使用提醒
 
 - 效能數字引用時加上型錄日期與「依授權而定」，連線數若出自 AgileLink 要保留「理論值」。
-- 不要引用 DefenseTrust 型錄的「每天更新」「誤報率近乎零」「業界最快」（型錄已確認會改版），改用 [核准口徑](../issues/threat-intel-figures.md)。
+- 不要引用 DefenseTrust 型錄的「每天更新」「誤報率近乎零」「業界最快」（五份型錄已確認都會改版），改用 [核准口徑](../issues/threat-intel-figures.md)。
 - 價格、Coming Soon 功能與語言版本差異在確認前不要對外使用，清單見 [Data Sheet 差異](../issues/datasheet-discrepancies.md)。
 - 型錄日期落在 [訊息時間軸](messaging-timeline.md) 的 2026 年第二至第四季，可對照同期官網文章的說法。

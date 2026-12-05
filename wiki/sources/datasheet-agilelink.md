@@ -9,7 +9,7 @@ status: "source_reported"
 created: "2026-12-05"
 updated: "2026-12-05"
 sources: ["datasheet-agilelink"]
-related: ["entity-agilelink", "entity-warptunnel", "concept-global-traffic-collaboration", "entity-x-view", "issue-datasheet-discrepancies", "synthesis-datasheet-spec-summary", "human-2026-12-05-001"]
+related: ["entity-agilelink", "entity-warptunnel", "concept-global-traffic-collaboration", "entity-x-view", "issue-datasheet-discrepancies", "synthesis-datasheet-spec-summary", "human-2026-12-05-001", "human-2026-12-05-002"]
 ---
 
 # AgileLink Data Sheet（2026-09-16）
@@ -78,6 +78,7 @@ related: ["entity-agilelink", "entity-warptunnel", "concept-global-traffic-colla
 
 ## 時效與限制
 
+- **本型錄將改版**（[使用者確認](human-2026-12-05-002.md)，2026-12-05，五份型錄都會改版）；時程與修改內容未定，以下內容是改版前的版本。
 - 規格是 2026-09-16 版型錄的說法，原文自註規格可不另行通知修改；連線數標為「理論值」。不能當作實測或現行保證。
 - 「不中斷、不延遲」「高韌性、高可用性」是宣傳措辭，沒有切換時間或 SLA。
 - GSLB 為 Coming Soon，不可寫成已提供。

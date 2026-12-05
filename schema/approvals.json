@@ -104,6 +104,14 @@
       "review_due": "2027-06-05",
       "scope": "型錄將改版；不涵蓋改版時程、修改內容或 DefenseTrust 以外的型錄。",
       "evidence_path": "raw/human/2026-12-05/human-2026-12-05-001/r1.json"
+    },
+    {
+      "claim_id": "claim-datasheets-revision-all",
+      "approved_by": "key.tsai@uguard.com.tw",
+      "approved_at": "2026-12-05",
+      "review_due": "2027-06-05",
+      "scope": "五份產品型錄都將改版；不涵蓋改版時程、修改內容，或現行規格數值是否仍有效。",
+      "evidence_path": "raw/human/2026-12-05/human-2026-12-05-002/r1.json"
     }
   ]
 }

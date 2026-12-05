@@ -9,7 +9,7 @@ status: "source_reported"
 created: "2026-12-05"
 updated: "2026-12-05"
 sources: ["datasheet-trafficshaper"]
-related: ["entity-trafficshaper", "concept-traffic-management", "entity-x-view", "issue-datasheet-discrepancies", "synthesis-datasheet-spec-summary"]
+related: ["entity-trafficshaper", "concept-traffic-management", "entity-x-view", "issue-datasheet-discrepancies", "synthesis-datasheet-spec-summary", "human-2026-12-05-002"]
 ---
 
 # TrafficShaper Data Sheet（2026-09-16）
@@ -80,6 +80,7 @@ related: ["entity-trafficshaper", "concept-traffic-management", "entity-x-view",
 
 ## 時效與限制
 
+- **本型錄將改版**（[使用者確認](human-2026-12-05-002.md)，2026-12-05，五份型錄都會改版）；時程與修改內容未定，以下內容是改版前的版本。
 - 規格是 2026-09-16 版型錄的說法，原文自註可不另行通知修改；沒有測試條件。
 - 「AI Bandwidth」「AI 分配」只有名稱，沒有機制說明；英文版的自有 AI/ML 說法未見於繁中，不宜擴寫。
 - 型錄未提 [AgileShaper](../entities/agileshaper.md)；兩者關係以使用者確認為準。

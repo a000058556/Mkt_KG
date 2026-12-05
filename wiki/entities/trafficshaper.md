@@ -8,8 +8,8 @@ language: "zh-TW"
 status: "source_reported"
 created: "2026-11-01"
 updated: "2026-12-05"
-sources: ["official-news-045", "official-news-060", "facebook-pfbid0AMmGpcRMbRVaJt5HDHR6Ap49giTEcmR8sXYGvPregZ75e8PrgB4LLGuPNoL3Ap1Vl", "official-news-008", "official-news-017", "official-news-024", "official-news-035", "official-news-044", "official-news-057", "human-2026-11-01-008", "datasheet-trafficshaper"]
-related: ["issue-facebook-cta", "issue-time-sensitive-claims", "concept-traffic-management", "entity-agileshaper", "entity-x-view", "issue-datasheet-discrepancies", "synthesis-datasheet-spec-summary"]
+sources: ["official-news-045", "official-news-060", "facebook-pfbid0AMmGpcRMbRVaJt5HDHR6Ap49giTEcmR8sXYGvPregZ75e8PrgB4LLGuPNoL3Ap1Vl", "official-news-008", "official-news-017", "official-news-024", "official-news-035", "official-news-044", "official-news-057", "human-2026-11-01-008", "datasheet-trafficshaper", "human-2026-12-05-002"]
+related: ["issue-facebook-cta", "issue-time-sensitive-claims", "concept-traffic-management", "entity-agileshaper", "entity-x-view", "issue-datasheet-discrepancies", "synthesis-datasheet-spec-summary", "human-2026-12-05-002"]
 ---
 
 # TrafficShaper
@@ -43,4 +43,4 @@ related: ["issue-facebook-cta", "issue-time-sensitive-claims", "concept-traffic-
 - 應用程式管理類別 (10,000±)、網頁類別 (64+)；工作模式寫橋接 (Inline)／旁接 (SPAN)，與既有文章的 In-line／SPAN 說法一致。
 - 「AI Bandwidth（智能）」「AI 分配」只有名稱，沒有機制說明。
 
-限制：型錄自註效能依購買授權而定。TS-100A 的 Bypass 組數與 SFP 埠數在繁中、英文版不同，見 [Data Sheet 差異](../issues/datasheet-discrepancies.md)。型錄沒有提到 AgileShaper。各產品並排見 [產品規格總覽](../syntheses/datasheet-spec-summary.md)。
+限制：型錄自註效能依購買授權而定。TS-100A 的 Bypass 組數與 SFP 埠數在繁中、英文版不同，見 [Data Sheet 差異](../issues/datasheet-discrepancies.md)。型錄沒有提到 AgileShaper。[使用者確認](../sources/human-2026-12-05-002.md)（2026-12-05）型錄會改版，規格以新版為準。各產品並排見 [產品規格總覽](../syntheses/datasheet-spec-summary.md)。

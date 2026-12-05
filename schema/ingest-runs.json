@@ -255,6 +255,18 @@
       "reference_only_sources": 0,
       "pending_sources": 0,
       "authorization": "User statement 「型錄會改版，AL-300B和AL-300B_OT是兩款機型」 recorded verbatim as raw human evidence."
+    },
+    {
+      "id": "approval-011",
+      "date": "2026-12-05",
+      "state": "completed",
+      "sources": [
+        "human-2026-12-05-002"
+      ],
+      "full_text_sources": 1,
+      "reference_only_sources": 0,
+      "pending_sources": 0,
+      "authorization": "User statement 「五份型錄都會改版」 recorded verbatim as raw human evidence."
     }
   ]
 }

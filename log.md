@@ -142,3 +142,10 @@
 - 解讀：「型錄會改版」視為回覆 DefenseTrust 型錄禁用說法的提問；改版時程、內容與其他型錄是否改版未確認。兩款機型的規格數值仍為型錄說法。
 - 更新：Data Sheet 差異、AgileLink、DefenseTrust、兩個型錄來源頁、規格總覽、情資數字、README。
 - 未解：TS-100A 繁中英文規格差異、DefenseCloud NT$ 價格時效、型錄規格數字是否核准。
+
+## [2026-12-05] correction | approval-011：五份型錄都會改版
+
+- 來源：human-2026-12-05-002，使用者原話「五份型錄都會改版」，存為新 raw 並加入雜湊基準。
+- 核准：新增 claim-datasheets-revision-all（approved_current，複審 2027-06-05）；claim-datasheet-revision-planned 改 superseded（前一筆只解讀為 DefenseTrust 型錄），原核准紀錄保留為歷史。
+- 更新：Data Sheet 差異、五個型錄來源頁、前一筆確認來源頁、規格總覽、AgileLink、DefenseTrust、TrafficShaper、雲端平台、README。
+- 未解：改版時程與內容；TS-100A 規格差異、DefenseCloud 價格時效、型錄規格數字是否核准。新版型錄到手後以新快照重新 Ingest。
