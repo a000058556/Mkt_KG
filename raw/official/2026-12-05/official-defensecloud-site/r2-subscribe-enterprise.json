@@ -1,0 +1,80 @@
+{
+  "source_type": "rendered_page_transcription",
+  "source_id": "official-defensecloud-site",
+  "revision": "r2",
+  "page": "https://defensecloud.uguardnetworks.com/subscribe",
+  "retrieved_at": "2026-12-05",
+  "requested_by": "user statements 「以登入企業帳號」 (human-2026-12-05-008) and 「已登入，再試一次」; the user signed in to an enterprise account in their own Chrome and asked the agent to view the page.",
+  "method": "Page viewed read-only as rendered through the Claude in Chrome extension (page text, accessibility tree, one screenshot of the top of the page). Text transcribed by the agent; the screenshot is not stored. No button was clicked and no form was submitted.",
+  "page_heading": {
+    "label": "訂閱摘要",
+    "title": "企業方案",
+    "subtitle": "企業用戶可提交購買申請並以啟用序號開通。"
+  },
+  "member_tabs": [
+    "會員資料",
+    "方案",
+    "訂單紀錄",
+    "API 存取",
+    "API 文件"
+  ],
+  "enterprise_plans": [
+    {
+      "name": "Enterprise-M",
+      "每日查詢上限": "無限制",
+      "API 方案": "是",
+      "API 情資清單取得筆數": "300,000",
+      "API 情資清單每日可取用次數": "30",
+      "購買年數": "1 年",
+      "button": "選擇方案"
+    },
+    {
+      "name": "Enterprise-L",
+      "每日查詢上限": "無限制",
+      "API 方案": "是",
+      "API 情資清單取得筆數": "500,000",
+      "API 情資清單每日可取用次數": "30",
+      "購買年數": "1 年",
+      "button": "選擇方案"
+    },
+    {
+      "name": "Enterprise-XL",
+      "每日查詢上限": "無限制",
+      "API 方案": "是",
+      "API 情資清單取得筆數": "1,000,000",
+      "API 情資清單每日可取用次數": "30",
+      "購買年數": "1 年",
+      "button": "選擇方案"
+    },
+    {
+      "name": "Enterprise-Cus",
+      "每日查詢上限": "無限制",
+      "API 方案": "是",
+      "API 情資清單取得筆數": "無限制",
+      "API 情資清單每日可取用次數": "30",
+      "購買年數": "1 年",
+      "button": "選擇方案"
+    }
+  ],
+  "application_panel": {
+    "title": "企業方案申請",
+    "checkbox": "提出客製方案申請",
+    "field": "購買年數 (number input, default 1)",
+    "note": "送出申請後，管理員審核通過會寄送啟用序號到企業信箱。",
+    "button": "提交企業方案申請",
+    "activation_title": "啟用企業方案",
+    "activation_note": "收到啟用序號後，輸入序號即可完成啟用。",
+    "activation_placeholder": "輸入啟用序號",
+    "activation_button": "立即啟用"
+  },
+  "observations": [
+    "No price or currency appears anywhere on the enterprise plan page.",
+    "The four monthly plans (Basic/Basic+/PRO/PRO+) are not shown to this enterprise account on /subscribe.",
+    "The page has a 「目前生效方案」 block with the fields 每日查詢上限, API 方案, API 情資清單取得筆數, API 情資清單每日可取用次數, 目前方案到期時間. Its values belong to the signed-in account (a custom plan whose limits differ from the four listed plans) and are deliberately not recorded."
+  ],
+  "not_viewed": [
+    "會員資料, 訂單紀錄, API 存取, API 文件 pages",
+    "Any step after 選擇方案 or 提交企業方案申請",
+    "English version of the page"
+  ]
+}

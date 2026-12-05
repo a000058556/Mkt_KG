@@ -198,3 +198,13 @@
 - 第二句語意未定（已登入供檢視，或企業方案需登入查看）；瀏覽器擴充功能未連線，未檢視任何頁面，未套用。
 - 更新：人工審核確認清單、DefenseTrust、Data Sheet 差異、情資數字、DefenseTrust 型錄來源頁、README。
 - 未解：DefenseCloud 企業方案額度與報價；TrafficShaper 英文版獨有項目；人工確認的負責人與頻率。
+
+## [2026-12-05] ingest | ingest-006：DefenseCloud 企業方案訂閱頁（登入後檢視）
+
+- 來源：official-defensecloud-site 新增修訂 r2-subscribe-enterprise.json（既有 r1 檔案未動），加入雜湊基準與登錄表 variant `enterprise-subscribe`。
+- 方式：使用者在自己的 Chrome 登入企業帳號並要求檢視；Agent 經瀏覽器擴充功能唯讀檢視 /subscribe 實際畫面並轉錄。沒有點選按鈕、沒有送出申請；截圖未保存。
+- 內容：Enterprise-M／L／XL／Cus，查詢無限制、API 清單 300,000／500,000／1,000,000／無限制、每日 30 次、購買年數 1 年；與型錄額度相同。頁面沒有價格。
+- 新增 claim-defensecloud-site-enterprise-plans（source_reported，未核准）。human-2026-12-05-008 第二句確定為「已登入」之意，於來源頁補記。
+- 登入帳號自己的生效方案與到期日屬帳號資料，未記錄。
+- 更新：服務網站來源頁、雲端平台、來源缺口、human-2026-12-05-008 來源頁、README。
+- 未解：企業方案報價（無公開來源）；會員區其餘四頁與公開頁面未檢視；TrafficShaper 英文版獨有項目；人工確認的負責人與頻率。

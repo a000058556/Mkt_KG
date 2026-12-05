@@ -102,7 +102,7 @@
 - [使用者確認：X-Force 可對外提及](wiki/sources/human-2026-12-05-006.md) — 2026-12-05 使用者確認 X-Force 可在對外內容中提及。（source_reported）
 - [使用者確認：型錄規格數字核准，並列入人工審核確認清單](wiki/sources/human-2026-12-05-007.md) — 2026-12-05 使用者核准型錄規格數字為現行宣稱，條件是列為人工審核確認清單，因為型錄隨時可能變動。（source_reported）
 - [使用者確認：情資類別以 15+ 為主](wiki/sources/human-2026-12-05-008.md) — 2026-12-05 使用者確認 DefenseTrust 情資類別以 15+ 為主；另一句關於企業帳號登入的話語意未定，尚未套用。（source_reported）
-- [DefenseCloud 服務網站（2026-12-05 快照）](wiki/sources/official-defensecloud-site.md) — 服務網站公開 API 與介面文字的快照：四個月訂閱方案以 USD 計價、企業方案採申請與啟用序號、API 規則與首頁即時情資統計；頁面未以瀏覽器檢視。（source_reported）
+- [DefenseCloud 服務網站（2026-12-05 快照）](wiki/sources/official-defensecloud-site.md) — 服務網站公開 API 與介面文字的快照：四個月訂閱方案以 USD 計價、四個企業方案的額度（登入後檢視，無價格）、API 規則與首頁即時情資統計；公開頁面未以瀏覽器檢視。（source_reported）
 - [官網精選合作夥伴（2026-11-01 快照）](wiki/sources/official-featured-partners.md) — 官網 /partners/featured 在 2026-11-01 列出的 6 家通路夥伴與地區。（source_reported）
 - [AgileLink 作為 FortiWAN 替代方案的短文](wiki/sources/official-news-001.md) — 以 FortiWAN 為標題切入，介紹 AgileLink NGWM 的多線路整合與故障移轉說法；無規格或測試條件。（source_reported）
 - [2024 資安大會 C119 攤位公告（僅圖片）](wiki/sources/official-news-002.md) — 三語正文皆只有一張圖片，只能從標題得知參展與攤位號碼。（reference_only）

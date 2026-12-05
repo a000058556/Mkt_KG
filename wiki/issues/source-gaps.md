@@ -31,7 +31,7 @@ related: ["synthesis-pilot-findings", "event-metaage-partnership", "synthesis-me
 - 外部全文尚缺；[CIO 來源頁](../sources/external-cio-109792.md) 只保留先前摘要。
 - 圖片／附件未下載及 OCR；正文不可臆測圖內數字。多篇條款、版本表與活動辦法只在圖片中（例如 news/31 升版公告、news/42／43 優惠、news/59 受影響版本表）。
 - 型錄語言版本不齊：DefenseCloud 沒有英文版，其餘四份沒有日文版；DefenseCloud 繁中檔名沒有日期，無法確認是否最新版。X-View、WarpTunnel、AgileShaper 沒有獨立型錄。型錄的發布管道與網址未提供。見 [Data Sheet 差異](datasheet-discrepancies.md)。
-- DefenseCloud 服務網站沒有以瀏覽器檢視實際頁面（擴充功能未連線），需登入的企業方案與會員區、部落格內容未取得。
+- DefenseCloud 服務網站沒有以瀏覽器檢視實際頁面（擴充功能未連線），公開頁面與部落格內容未取得。企業方案訂閱頁已於 2026-12-05 登入後檢視（額度已記錄、頁面無價格）；會員資料、訂單紀錄、API 存取、API 文件頁沒有檢視。企業方案報價無公開來源。
 - 2024 年以前與下架內容不在此次公開清單中，不能據此斷言公司沒有更早文章。
 
 ## 下一步

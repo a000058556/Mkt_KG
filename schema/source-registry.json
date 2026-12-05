@@ -3269,7 +3269,7 @@
       "published_at": null,
       "source_updated_at": null,
       "retrieved_at": "2026-12-05",
-      "completeness": "public_api_json_and_bundle_strings_pages_not_rendered",
+      "completeness": "public_api_json_and_bundle_strings_plus_rendered_enterprise_subscribe_page",
       "provenance": "publisher_api",
       "variants": {
         "plans": {
@@ -3295,6 +3295,12 @@
           "pointer": "",
           "file_sha256": "4a77c7fc227fab58a2f06b601d11a5cd743000cc35046c0dc8e8fc668893bc8d",
           "record_sha256": "47815684a87fd7c0984835daac2e07c623c952d0e347a3607e5b3e5e54f625b9"
+        },
+        "enterprise-subscribe": {
+          "path": "raw/official/2026-12-05/official-defensecloud-site/r2-subscribe-enterprise.json",
+          "pointer": "",
+          "file_sha256": "8634a423baf5283c770925463d806462e0ecb462ac6a7a2ca715f0e0421d827c",
+          "record_sha256": "246d47c0f553ede5dd0055aec2b95820341050426ee82aa9588a16ba181cd2d3"
         }
       },
       "ingest_status": "ingested",
@@ -3305,7 +3311,8 @@
         "plans": "a7e4633d801b48525a37e5d91f8882cc76c4ffb377e98e7c378ed9d82fe887c6",
         "site-meta": "d1aba6fa6dba2b2fd1e5e64fe4d9b1b89c4701492defb5cbda59884e03921d41",
         "homepage": "7e374640a8312e5a9d0b2926164ced39d238d63b557c5e4488b7d834624f0746",
-        "zh-TW": "47815684a87fd7c0984835daac2e07c623c952d0e347a3607e5b3e5e54f625b9"
+        "zh-TW": "47815684a87fd7c0984835daac2e07c623c952d0e347a3607e5b3e5e54f625b9",
+        "enterprise-subscribe": "246d47c0f553ede5dd0055aec2b95820341050426ee82aa9588a16ba181cd2d3"
       }
     },
     {

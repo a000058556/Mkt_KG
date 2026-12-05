@@ -862,7 +862,7 @@
     },
     {
       "id": "claim-defensecloud-site-plans",
-      "statement": "2026-12-05 服務網站公開方案 API 列出四個月訂閱方案（每 30 天、自動續訂）：Basic USD 9、Basic+ USD 18、PRO USD 80（推薦）、PRO+ USD 160；每日查詢上限 50／100／500／1,000，PRO 以上為 API 方案（清單 50,000／100,000 筆、每日 30 次）。企業方案未公開列出。價格為查詢當日快照，可能變動。",
+      "statement": "2026-12-05 服務網站公開方案 API 列出四個月訂閱方案（每 30 天、自動續訂）：Basic USD 9、Basic+ USD 18、PRO USD 80（推薦）、PRO+ USD 160；每日查詢上限 50／100／500／1,000，PRO 以上為 API 方案（清單 50,000／100,000 筆、每日 30 次）。企業方案未公開列出（登入後內容見 claim-defensecloud-site-enterprise-plans）。價格為查詢當日快照，可能變動。",
       "status": "source_reported",
       "sources": [
         "official-defensecloud-site"
@@ -948,6 +948,18 @@
       ],
       "locator": "raw/human human-2026-12-05-008 r1.json statements_verbatim[0]",
       "page_id": "entity-defensetrust",
+      "as_of": "2026-12-05",
+      "valid_until": null
+    },
+    {
+      "id": "claim-defensecloud-site-enterprise-plans",
+      "statement": "2026-12-05 以企業帳號登入檢視服務網站訂閱頁，列出四個企業方案：Enterprise-M、Enterprise-L、Enterprise-XL、Enterprise-Cus；每日查詢上限皆無限制、皆為 API 方案、API 情資清單每日可取用 30 次、購買年數 1 年；API 情資清單取得筆數為 300,000／500,000／1,000,000／無限制。頁面沒有列出價格；採申請、管理員審核、啟用序號開通。為查詢當日快照。",
+      "status": "source_reported",
+      "sources": [
+        "official-defensecloud-site"
+      ],
+      "locator": "r2-subscribe-enterprise.json /enterprise_plans",
+      "page_id": "entity-cloud-platforms",
       "as_of": "2026-12-05",
       "valid_until": null
     }
