@@ -376,6 +376,18 @@
       "reference_only_sources": 0,
       "pending_sources": 0,
       "authorization": "User statement 「企業方案報價洽業務，額度核准為現行宣稱」 recorded verbatim as raw human evidence."
+    },
+    {
+      "id": "approval-019",
+      "date": "2026-12-05",
+      "state": "completed",
+      "sources": [
+        "human-2026-12-05-010"
+      ],
+      "full_text_sources": 1,
+      "reference_only_sources": 0,
+      "pending_sources": 0,
+      "authorization": "User statement 「對外名稱用 Enterprise Custom，年期以1年為主」 recorded verbatim as raw human evidence."
     }
   ]
 }

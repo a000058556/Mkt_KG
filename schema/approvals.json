@@ -216,6 +216,22 @@
       "review_due": "2027-06-05",
       "scope": "企業方案報價寫「洽業務」。不核准任何金額。",
       "evidence_path": "raw/human/2026-12-05/human-2026-12-05-009/r1.json"
+    },
+    {
+      "claim_id": "claim-defensecloud-enterprise-custom-name",
+      "approved_by": "key.tsai@uguard.com.tw",
+      "approved_at": "2026-12-05",
+      "review_due": "2027-06-05",
+      "scope": "客製級距的對外名稱。不涵蓋 M／L／XL 寫空格或連字號。",
+      "evidence_path": "raw/human/2026-12-05/human-2026-12-05-010/r1.json"
+    },
+    {
+      "claim_id": "claim-defensecloud-enterprise-term",
+      "approved_by": "key.tsai@uguard.com.tw",
+      "approved_at": "2026-12-05",
+      "review_due": "2027-06-05",
+      "scope": "企業方案以 1 年期為主要寫法。不核准多年期的存在或條件。",
+      "evidence_path": "raw/human/2026-12-05/human-2026-12-05-010/r1.json"
     }
   ]
 }

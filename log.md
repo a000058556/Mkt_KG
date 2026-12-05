@@ -216,3 +216,11 @@
 - 範圍解讀：核准查詢上限、API 清單筆數與每日次數；購買年數、客製級距對外名稱、任何金額不在核准範圍。
 - 更新：雲端平台、服務網站來源頁、人工審核確認清單、來源缺口、README。
 - 未解：會員區其餘四頁未檢視；TrafficShaper 英文版獨有項目；人工確認的負責人與頻率。
+
+## [2026-12-05] correction | approval-019：企業客製級距對外稱 Enterprise Custom、年期以 1 年為主
+
+- 來源：human-2026-12-05-010，使用者原話「對外名稱用 Enterprise Custom，年期以1年為主」，存為新 raw 並加入雜湊基準。
+- 核准：新增 claim-defensecloud-enterprise-custom-name 與 claim-defensecloud-enterprise-term（approved_current，複審 2027-06-05）。
+- 範圍解讀：「為主」視為主要寫法而非唯一；M／L／XL 寫空格或連字號、多年期是否存在不在核准範圍。
+- 更新：雲端平台、服務網站來源頁、人工審核確認清單、human-2026-12-05-009 來源頁、README。
+- 未解：會員區其餘四頁未檢視；TrafficShaper 英文版獨有項目；人工確認的負責人與頻率。

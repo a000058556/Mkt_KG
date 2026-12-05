@@ -988,6 +988,33 @@
       "page_id": "entity-cloud-platforms",
       "as_of": "2026-12-05",
       "valid_until": null
+    },
+    {
+      "id": "claim-defensecloud-enterprise-custom-name",
+      "statement": "DefenseCloud 企業客製級距對外名稱用「Enterprise Custom」（使用者 2026-12-05 確認）；服務網站介面上的「Enterprise-Cus」不用於稿件。",
+      "status": "approved_current",
+      "sources": [
+        "human-2026-12-05-010",
+        "official-defensecloud-site",
+        "datasheet-defensecloud"
+      ],
+      "locator": "raw/human human-2026-12-05-010 r1.json statements_verbatim[0]",
+      "page_id": "entity-cloud-platforms",
+      "as_of": "2026-12-05",
+      "valid_until": null
+    },
+    {
+      "id": "claim-defensecloud-enterprise-term",
+      "statement": "DefenseCloud 企業方案年期以 1 年為主（使用者 2026-12-05 確認）；是否提供其他年期未確認，稿件不寫成只有 1 年，也不主動宣稱多年期。",
+      "status": "approved_current",
+      "sources": [
+        "human-2026-12-05-010",
+        "official-defensecloud-site"
+      ],
+      "locator": "raw/human human-2026-12-05-010 r1.json statements_verbatim[0]",
+      "page_id": "entity-cloud-platforms",
+      "as_of": "2026-12-05",
+      "valid_until": null
     }
   ]
 }

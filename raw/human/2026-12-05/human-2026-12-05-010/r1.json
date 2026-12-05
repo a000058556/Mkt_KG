@@ -1,0 +1,19 @@
+{
+  "source_type": "human_confirmation",
+  "source_id": "human-2026-12-05-010",
+  "confirmed_at": "2026-12-05",
+  "confirmed_by": "key.tsai@uguard.com.tw",
+  "channel": "Claude Code session with the knowledge-base maintainer",
+  "context": "Two items the agent listed as outside approval-018: whether the 1-year purchase term shown on the DefenseCloud enterprise subscribe page is the only term, and the external name of the custom tier (site: Enterprise-Cus; datasheet: Enterprise Custom).",
+  "statements_verbatim": [
+    "對外名稱用 Enterprise Custom，年期以1年為主"
+  ],
+  "interpretation": {
+    "naming": "In external copy the custom enterprise tier is called Enterprise Custom; the site label Enterprise-Cus is not used in copy.",
+    "term": "Enterprise plans are described with a 1-year term as the default. 「為主」 means primary, not exclusive; other terms are neither confirmed nor ruled out."
+  },
+  "not_confirmed": [
+    "Whether the other tiers are written with a space (Enterprise M/L/XL, datasheet) or a hyphen (Enterprise-M/L/XL, site)",
+    "Whether multi-year terms are offered and on what conditions"
+  ]
+}

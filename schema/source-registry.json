@@ -3464,6 +3464,31 @@
       "ingested_record_sha256": {
         "zh-TW": "72991e6dbcdcef5c538ef2d849ce94d59b1c5c76bfc870a716510e3e7e45e8a0"
       }
+    },
+    {
+      "id": "human-2026-12-05-010",
+      "kind": "human",
+      "title": "使用者確認：企業客製級距對外稱 Enterprise Custom、年期以 1 年為主",
+      "url": null,
+      "published_at": "2026-12-05",
+      "source_updated_at": null,
+      "completeness": "full_verbatim_statement",
+      "provenance": "user_confirmation_in_session",
+      "variants": {
+        "zh-TW": {
+          "path": "raw/human/2026-12-05/human-2026-12-05-010/r1.json",
+          "pointer": "",
+          "file_sha256": "a60ac12688e813ec50876cefd0da7ed3c627e8d52ed0446c0e0d3a98ebc7bc7e",
+          "record_sha256": "7e84366638a1408e9aa55c2f40b18601b1d284b81eae8d088a20b4a4ef82f23a"
+        }
+      },
+      "ingest_status": "ingested",
+      "source_page": "wiki/sources/human-2026-12-05-010.md",
+      "ingested_at": "2026-12-05",
+      "ingest_run": "approval-019",
+      "ingested_record_sha256": {
+        "zh-TW": "7e84366638a1408e9aa55c2f40b18601b1d284b81eae8d088a20b4a4ef82f23a"
+      }
     }
   ]
 }
