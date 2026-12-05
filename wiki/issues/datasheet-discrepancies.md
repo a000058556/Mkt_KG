@@ -8,8 +8,8 @@ language: "zh-TW"
 status: "needs_review"
 created: "2026-12-05"
 updated: "2026-12-05"
-sources: ["datasheet-agilelink", "datasheet-defensetrust", "datasheet-trafficshaper", "datasheet-agilecloud", "datasheet-defensecloud", "human-2026-11-01-002", "human-2026-11-01-005", "human-2026-12-05-001", "human-2026-12-05-002", "human-2026-12-05-003", "official-defensecloud-site", "human-2026-12-05-004"]
-related: ["issue-threat-intel-figures", "issue-translation-differences", "issue-time-sensitive-claims", "synthesis-datasheet-spec-summary", "entity-agilelink", "entity-defensetrust", "entity-trafficshaper", "entity-cloud-platforms", "human-2026-12-05-001", "human-2026-12-05-002", "human-2026-12-05-003", "official-defensecloud-site", "human-2026-12-05-004"]
+sources: ["datasheet-agilelink", "datasheet-defensetrust", "datasheet-trafficshaper", "datasheet-agilecloud", "datasheet-defensecloud", "human-2026-11-01-002", "human-2026-11-01-005", "human-2026-12-05-001", "human-2026-12-05-002", "human-2026-12-05-003", "official-defensecloud-site", "human-2026-12-05-004", "human-2026-12-05-007"]
+related: ["issue-threat-intel-figures", "issue-translation-differences", "issue-time-sensitive-claims", "synthesis-datasheet-spec-summary", "entity-agilelink", "entity-defensetrust", "entity-trafficshaper", "entity-cloud-platforms", "human-2026-12-05-001", "human-2026-12-05-002", "human-2026-12-05-003", "official-defensecloud-site", "human-2026-12-05-004", "issue-datasheet-review-checklist"]
 ---
 
 # 待確認：Data Sheet 語言版本差異與不符核准口徑的說法
@@ -79,7 +79,7 @@ DefenseTrust：「Porxy代理」「追朔查詢」「獵補系統」。AgileLink
 1. ~~型錄是否改版~~：已確認五份型錄都會改版（2026-12-05）；時程與內容未定。
 2. ~~AL-300B 與 AL-300B_OT~~：已確認是兩款機型（2026-12-05）。TS-100A 已確認以繁中版為準（2026-12-05）。
 3. ~~DefenseCloud 月訂閱價格~~：已確認以服務網站為準（2026-12-05）；引用前重新查網站。
-4. 型錄規格數字（Throughput、連線數等）可否列為核准的現行宣稱；目前全部是 source_reported。
+4. ~~型錄規格數字是否核准~~：已核准為現行宣稱（2026-12-05），並列入 [人工審核確認清單](datasheet-review-checklist.md)，發布前須人工確認。
 
 規格整理見 [產品規格總覽](../syntheses/datasheet-spec-summary.md)；官網文章的翻譯差異另見 [翻譯差異](translation-differences.md)。
 

@@ -20,4 +20,6 @@ sources: []
 
 ## 引用與待確認
 
+- 型錄規格數字：逐項列出數字與型錄日期，標示「發布前人工確認」（清單：wiki/issues/datasheet-review-checklist.md）。
+
 列 Wiki 頁、raw 來源與段落；對數字、版本、保證、優惠、CTA 明確標示核准狀態。正文未確認欄位保留方括號，不自填。

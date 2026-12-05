@@ -328,6 +328,18 @@
       "reference_only_sources": 0,
       "pending_sources": 0,
       "authorization": "User statement 「X-Force 可對外提及」 recorded verbatim as raw human evidence."
+    },
+    {
+      "id": "approval-016",
+      "date": "2026-12-05",
+      "state": "completed",
+      "sources": [
+        "human-2026-12-05-007"
+      ],
+      "full_text_sources": 1,
+      "reference_only_sources": 0,
+      "pending_sources": 0,
+      "authorization": "User statement 「型錄規格數字核准為現行宣稱，但要列為人為審核確認清單 因為datasheet隨時都可能變動」 recorded verbatim as raw human evidence."
     }
   ]
 }

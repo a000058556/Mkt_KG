@@ -181,3 +181,12 @@
 - 核准：新增 claim-xforce-external-mention（approved_current，複審 2027-06-05）；claim-defensecloud-xforce-category 補記。
 - 撰稿規則：X-Force 名稱可出現在對外內容；描述 DefenseCloud 分類時依核准含義，不自行寫成合作、授權或獨家關係。
 - 更新：服務網站來源頁、雲端平台、DefenseTrust、human-2026-12-05-005 來源頁、README。
+
+## [2026-12-05] correction | approval-016：型錄規格數字核准，列入人工審核確認清單
+
+- 來源：human-2026-12-05-007，使用者原話「型錄規格數字核准為現行宣稱，但要列為人為審核確認清單 因為datasheet隨時都可能變動」，存為新 raw 並加入雜湊基準。
+- 核准：claim-agilelink-datasheet-specs、claim-defensetrust-datasheet-specs、claim-trafficshaper-datasheet-specs、claim-agilecloud-datasheet 由 source_reported 改 approved_current（複審 2027-06-05），附帶條件為發布前人工對照最新型錄。
+- 新增 issue-datasheet-review-checklist（人工審核確認清單，狀態固定 needs_review）與使用者確認來源頁。
+- 範圍解讀：硬體規格表與 AgileCloud VM 配置；DefenseCloud 仍以服務網站為準；型錄宣傳措辭不在核准範圍。
+- 更新：AgileLink、DefenseTrust、TrafficShaper、雲端平台、規格總覽、Data Sheet 差異、四個型錄來源頁、產品文章寫法、兩個範本（multichannel-campaign-prompt、product-article）、README。
+- 未解：人工確認的負責人與頻率；TrafficShaper 英文版獨有項目。

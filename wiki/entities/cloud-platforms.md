@@ -8,8 +8,8 @@ language: "zh-TW"
 status: "source_reported"
 created: "2026-11-01"
 updated: "2026-12-05"
-sources: ["official-news-045", "official-news-017", "official-news-018", "official-news-020", "official-news-041", "official-news-046", "official-news-048", "official-news-054", "official-news-055", "external-37c35327340f", "external-b7bcc1e07edf", "datasheet-defensecloud", "datasheet-agilecloud", "datasheet-defensetrust", "human-2026-12-05-002", "human-2026-12-05-003", "official-defensecloud-site", "human-2026-12-05-004", "human-2026-12-05-005", "human-2026-12-05-006"]
-related: ["entity-uguard", "concept-threat-intelligence", "entity-defensetrust", "issue-threat-intel-figures", "event-computex-2026", "issue-datasheet-discrepancies", "synthesis-datasheet-spec-summary", "entity-agilelink", "human-2026-12-05-002", "human-2026-12-05-003", "official-defensecloud-site", "human-2026-12-05-004", "human-2026-12-05-005", "human-2026-12-05-006"]
+sources: ["official-news-045", "official-news-017", "official-news-018", "official-news-020", "official-news-041", "official-news-046", "official-news-048", "official-news-054", "official-news-055", "external-37c35327340f", "external-b7bcc1e07edf", "datasheet-defensecloud", "datasheet-agilecloud", "datasheet-defensetrust", "human-2026-12-05-002", "human-2026-12-05-003", "official-defensecloud-site", "human-2026-12-05-004", "human-2026-12-05-005", "human-2026-12-05-006", "human-2026-12-05-007"]
+related: ["entity-uguard", "concept-threat-intelligence", "entity-defensetrust", "issue-threat-intel-figures", "event-computex-2026", "issue-datasheet-discrepancies", "synthesis-datasheet-spec-summary", "entity-agilelink", "human-2026-12-05-002", "human-2026-12-05-003", "official-defensecloud-site", "human-2026-12-05-004", "human-2026-12-05-005", "human-2026-12-05-006", "issue-datasheet-review-checklist"]
 ---
 
 # DefenseCloud 與 AgileCloud
@@ -30,7 +30,7 @@ related: ["entity-uguard", "concept-threat-intelligence", "entity-defensetrust",
 
 [合作公告](../sources/official-news-045.md) 的 Jason Yen 引言把 AgileCloud 描述為雲端管理平台；[news/48](../sources/official-news-048.md)（COMPUTEX 2026）稱其為 AI 驅動的雲端監控平台，提供跨據點雲端報表與硬體異常智慧告警。見 [COMPUTEX 2026](../events/computex-2026.md)。
 
-型錄（[AgileCloud 型錄](../sources/datasheet-agilecloud.md)，檔名日期 2026-08-27）稱其為「企業級 AI 雲端監控與告警服務」，三項功能是集中化監控與告警管理（含 CPU、風扇、電源供應器的硬體健康）、雲端報表與資安治理、AI 智慧流量分析與預測，另有異常流量偵測。規格表是 VM 配置參考：1~20 台設備建議 CPU 20 core、記憶體 64G、最低頻寬 100M，硬碟以每用戶 (IP) 每天 5M 加預留 4T 估算，支援 VMware 與 Proxmox VE。架構圖中被監控的設備是 [AgileLink](agilelink.md) 與 AgileLink OT。型錄沒有說明是否支援其他產品、是否有代管服務或價格；「合規管理體系」「趨勢預測」沒有驗證條件。
+型錄（[AgileCloud 型錄](../sources/datasheet-agilecloud.md)，檔名日期 2026-08-27）稱其為「企業級 AI 雲端監控與告警服務」，三項功能是集中化監控與告警管理（含 CPU、風扇、電源供應器的硬體健康）、雲端報表與資安治理、AI 智慧流量分析與預測，另有異常流量偵測。規格表是 VM 配置參考：1~20 台設備建議 CPU 20 core、記憶體 64G、最低頻寬 100M，硬碟以每用戶 (IP) 每天 5M 加預留 4T 估算，支援 VMware 與 Proxmox VE。架構圖中被監控的設備是 [AgileLink](agilelink.md) 與 AgileLink OT。VM 配置數字經 [使用者確認](../sources/human-2026-12-05-007.md) 核准為現行宣稱，並列入 [人工審核確認清單](../issues/datasheet-review-checklist.md)。型錄沒有說明是否支援其他產品、是否有代管服務或價格；「合規管理體系」「趨勢預測」沒有驗證條件。
 
 ## 證據邊界
 

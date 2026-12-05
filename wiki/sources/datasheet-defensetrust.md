@@ -9,7 +9,7 @@ status: "source_reported"
 created: "2026-12-05"
 updated: "2026-12-05"
 sources: ["datasheet-defensetrust"]
-related: ["entity-defensetrust", "entity-cloud-platforms", "issue-threat-intel-figures", "issue-datasheet-discrepancies", "concept-ngfw-complement", "synthesis-datasheet-spec-summary", "human-2026-12-05-001", "human-2026-12-05-002"]
+related: ["entity-defensetrust", "entity-cloud-platforms", "issue-threat-intel-figures", "issue-datasheet-discrepancies", "concept-ngfw-complement", "synthesis-datasheet-spec-summary", "human-2026-12-05-001", "human-2026-12-05-002", "human-2026-12-05-007", "issue-datasheet-review-checklist"]
 ---
 
 # DefenseTrust Data Sheet（2026-10-05）
@@ -77,6 +77,7 @@ related: ["entity-defensetrust", "entity-cloud-platforms", "issue-threat-intel-f
 
 ## 時效與限制
 
+- **規格數字已核准為現行宣稱**（[使用者確認](human-2026-12-05-007.md)，2026-12-05），並列入 [人工審核確認清單](../issues/datasheet-review-checklist.md)；發布前須由人員對照最新型錄確認。宣傳措辭不在核准範圍。
 - **本型錄將改版**（[使用者確認](human-2026-12-05-002.md)，2026-12-05，五份型錄都會改版）；時程與修改內容未定，以下內容是改版前的版本。
 - 「每天更新」「業界最快」「誤報率近乎零」「近乎零誤判」與 [核准口徑](../issues/threat-intel-figures.md) 不一致：經使用者確認的說法是「情資最晚每小時更新、DefenseTrust 每 3 分鐘請求」，且「零誤判／誤報率近乎零」不可使用。本文件這些句子只保留為來源紀錄，新稿不要引用；經 [使用者確認](human-2026-12-05-001.md)（2026-12-05）型錄會改版，時程未定；見 [Data Sheet 差異](../issues/datasheet-discrepancies.md)。
 - 「攔截超過 80% 已知惡意網站」與核准口徑一致；「1,000,000~1,200,000」與核准的「百萬筆等級」一致。

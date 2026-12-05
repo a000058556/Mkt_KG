@@ -8,8 +8,8 @@ language: "zh-TW"
 status: "source_reported"
 created: "2026-11-01"
 updated: "2026-12-05"
-sources: ["facebook-pfbid0AMmGpcRMbRVaJt5HDHR6Ap49giTEcmR8sXYGvPregZ75e8PrgB4LLGuPNoL3Ap1Vl", "official-news-045", "official-news-060", "official-news-005", "official-news-006", "official-news-012", "official-news-013", "official-news-017", "official-news-018", "official-news-020", "official-news-024", "official-news-034", "official-news-041", "official-news-054", "official-news-055", "official-news-058", "datasheet-defensetrust", "datasheet-defensecloud", "human-2026-12-05-001", "human-2026-12-05-002", "human-2026-12-05-004", "human-2026-12-05-005", "human-2026-12-05-006"]
-related: ["human-2026-11-01-005", "human-2026-11-01-003", "human-2026-11-01-004", "human-2026-11-01-002", "concept-threat-intelligence", "issue-facebook-cta", "issue-time-sensitive-claims", "issue-promotion-language", "issue-threat-intel-figures", "concept-ngfw-complement", "concept-iso-27001", "entity-x-view", "entity-aaeon", "issue-datasheet-discrepancies", "synthesis-datasheet-spec-summary", "human-2026-12-05-001", "human-2026-12-05-002", "human-2026-12-05-004", "human-2026-12-05-005", "human-2026-12-05-006"]
+sources: ["facebook-pfbid0AMmGpcRMbRVaJt5HDHR6Ap49giTEcmR8sXYGvPregZ75e8PrgB4LLGuPNoL3Ap1Vl", "official-news-045", "official-news-060", "official-news-005", "official-news-006", "official-news-012", "official-news-013", "official-news-017", "official-news-018", "official-news-020", "official-news-024", "official-news-034", "official-news-041", "official-news-054", "official-news-055", "official-news-058", "datasheet-defensetrust", "datasheet-defensecloud", "human-2026-12-05-001", "human-2026-12-05-002", "human-2026-12-05-004", "human-2026-12-05-005", "human-2026-12-05-006", "human-2026-12-05-007"]
+related: ["human-2026-11-01-005", "human-2026-11-01-003", "human-2026-11-01-004", "human-2026-11-01-002", "concept-threat-intelligence", "issue-facebook-cta", "issue-time-sensitive-claims", "issue-promotion-language", "issue-threat-intel-figures", "concept-ngfw-complement", "concept-iso-27001", "entity-x-view", "entity-aaeon", "issue-datasheet-discrepancies", "synthesis-datasheet-spec-summary", "human-2026-12-05-001", "human-2026-12-05-002", "human-2026-12-05-004", "human-2026-12-05-005", "human-2026-12-05-006", "issue-datasheet-review-checklist"]
 ---
 
 # DefenseTrust
@@ -48,7 +48,7 @@ related: ["human-2026-11-01-005", "human-2026-11-01-003", "human-2026-11-01-004"
 
 ## 型錄規格（2026-10-05 Data Sheet）
 
-[DefenseTrust 型錄](../sources/datasheet-defensetrust.md) 列出機型與數值，以下皆為型錄說法：
+[DefenseTrust 型錄](../sources/datasheet-defensetrust.md) 列出機型與數值。**核准狀態**：規格數字經 [使用者確認](../sources/human-2026-12-05-007.md)（2026-12-05）核准為現行宣稱，但列入 [人工審核確認清單](../issues/datasheet-review-checklist.md)；型錄隨時可能變動，發布前須由人員對照最新型錄確認。宣傳措辭不在核准範圍。
 
 - **機型**：DT-1050、DT-2120、DT-3150；Threat Protection Throughput 36／72／122 Gbps，同時連線數 8,000K／10,000K／16,000K，皆為 1U，RJ45 與 10G SFP+ 內建硬體 Bypass。依據：繁中 PDF 第 2 頁「硬體規格表」。
 - **情資相關規格**：全球威脅情報數量 (IP, Domain) 1,000,000~1,200,000，與核准的「百萬筆等級」一致；情資匯入 API／CSV 清單；情資類別 (15+)；AI 情資分析報表匯出 PDF／CSV／Markdown；工作模式 Inline／Mirror。

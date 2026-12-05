@@ -1,0 +1,21 @@
+{
+  "source_type": "human_confirmation",
+  "source_id": "human-2026-12-05-007",
+  "confirmed_at": "2026-12-05",
+  "confirmed_by": "key.tsai@uguard.com.tw",
+  "channel": "Claude Code session with the knowledge-base maintainer",
+  "context": "The agent had repeatedly listed as open whether datasheet spec figures (throughput, sessions, ports, etc. from the five datasheets ingested in ingest-004) should be approved as current claims; until now they were source_reported.",
+  "statements_verbatim": [
+    "型錄規格數字核准為現行宣稱，但要列為人為審核確認清單\n因為datasheet隨時都可能變動"
+  ],
+  "interpretation": {
+    "approval": "Datasheet spec figures are approved as current claims.",
+    "condition": "They must be kept on a human-review confirmation checklist, because datasheets can change at any time: a person confirms the figures against the latest datasheet before they are published.",
+    "scope_reading": "Applied to the hardware spec tables of AgileLink, DefenseTrust and TrafficShaper and the AgileCloud VM sizing table. DefenseCloud plan limits and prices stay governed by the service website (human-2026-12-05-003)."
+  },
+  "not_confirmed": [
+    "Who performs the human review and how often",
+    "TrafficShaper EN-only items (2FA row, CSV export, RBAC note)",
+    "Marketing wording in the datasheets (不中斷、不延遲, 每天更新, 誤報率近乎零 etc.), which is not a spec figure"
+  ]
+}

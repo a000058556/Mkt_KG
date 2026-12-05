@@ -160,6 +160,38 @@
       "review_due": "2027-06-05",
       "scope": "X-Force 名稱可出現在對外內容；不涵蓋合作關係、授權或資料量的任何宣稱。",
       "evidence_path": "raw/human/2026-12-05/human-2026-12-05-006/r1.json"
+    },
+    {
+      "claim_id": "claim-agilelink-datasheet-specs",
+      "approved_by": "key.tsai@uguard.com.tw",
+      "approved_at": "2026-12-05",
+      "review_due": "2027-06-05",
+      "scope": "AgileLink 2026-09-16 型錄規格表的數值（繁中版六款機型，另含英文版所列 AL-300B）；僅限規格數字，不含型錄中的宣傳措辭。附帶條件：每次發布前由人員對照最新型錄確認；型錄改版即須重新審核。",
+      "evidence_path": "raw/human/2026-12-05/human-2026-12-05-007/r1.json"
+    },
+    {
+      "claim_id": "claim-defensetrust-datasheet-specs",
+      "approved_by": "key.tsai@uguard.com.tw",
+      "approved_at": "2026-12-05",
+      "review_due": "2027-06-05",
+      "scope": "DefenseTrust 2026-10-05 型錄規格表的數值；僅限規格數字，不含型錄中的宣傳措辭。附帶條件：每次發布前由人員對照最新型錄確認；型錄改版即須重新審核。",
+      "evidence_path": "raw/human/2026-12-05/human-2026-12-05-007/r1.json"
+    },
+    {
+      "claim_id": "claim-trafficshaper-datasheet-specs",
+      "approved_by": "key.tsai@uguard.com.tw",
+      "approved_at": "2026-12-05",
+      "review_due": "2027-06-05",
+      "scope": "TrafficShaper 2026-09-16 繁中版型錄規格表的數值；僅限規格數字，不含型錄中的宣傳措辭。附帶條件：每次發布前由人員對照最新型錄確認；型錄改版即須重新審核。",
+      "evidence_path": "raw/human/2026-12-05/human-2026-12-05-007/r1.json"
+    },
+    {
+      "claim_id": "claim-agilecloud-datasheet",
+      "approved_by": "key.tsai@uguard.com.tw",
+      "approved_at": "2026-12-05",
+      "review_due": "2027-06-05",
+      "scope": "AgileCloud 型錄（檔名日期 2026-08-27）的 VM 配置參考數值；僅限規格數字，不含型錄中的宣傳措辭。附帶條件：每次發布前由人員對照最新型錄確認；型錄改版即須重新審核。",
+      "evidence_path": "raw/human/2026-12-05/human-2026-12-05-007/r1.json"
     }
   ]
 }

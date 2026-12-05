@@ -7,9 +7,9 @@ summary: "把受眾、痛點、證據與 CTA 分開填寫，保留發布前核�
 language: "zh-TW"
 status: "inferred"
 created: "2026-11-01"
-updated: "2026-11-01"
-sources: ["official-news-056", "facebook-pfbid0AMmGpcRMbRVaJt5HDHR6Ap49giTEcmR8sXYGvPregZ75e8PrgB4LLGuPNoL3Ap1Vl", "official-news-035", "official-news-044", "official-news-055", "official-news-057", "official-news-058"]
-related: ["writing-brand-observations", "concept-wan-resilience", "concept-threat-intelligence", "concept-traffic-management"]
+updated: "2026-12-05"
+sources: ["official-news-056", "facebook-pfbid0AMmGpcRMbRVaJt5HDHR6Ap49giTEcmR8sXYGvPregZ75e8PrgB4LLGuPNoL3Ap1Vl", "official-news-035", "official-news-044", "official-news-055", "official-news-057", "official-news-058", "human-2026-12-05-007"]
+related: ["writing-brand-observations", "concept-wan-resilience", "concept-threat-intelligence", "concept-traffic-management", "issue-datasheet-review-checklist"]
 ---
 
 # 產品文章：從痛點到機制與行動
@@ -33,3 +33,7 @@ related: ["writing-brand-observations", "concept-wan-resilience", "concept-threa
 - [news/55](../sources/official-news-055.md)：趨勢痛點→關鍵論點小標→功能條列→從被動到主動→「為什麼選擇」勾選總結→CTA。
 - [news/35](../sources/official-news-035.md)：先翻轉問題（不只是上網快不快），再落到可視化與管理效率。
 - [news/58](../sources/official-news-058.md)：只講流程與日誌、不用數字，適合未確認數字時使用。
+
+## 引用型錄規格數字
+
+型錄規格數字（Throughput、連線數、介面數等）已核准為現行宣稱，但型錄隨時可能變動。稿件用到時：在「引用與待確認」或查核表逐項列出數字、型錄日期，標示「發布前人工確認」，由人員對照最新型錄後才發布。可用數字與規則見 [人工審核確認清單](../issues/datasheet-review-checklist.md)（[使用者確認](../sources/human-2026-12-05-007.md)，2026-12-05）。

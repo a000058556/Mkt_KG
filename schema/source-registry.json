@@ -3382,6 +3382,31 @@
       "ingested_record_sha256": {
         "zh-TW": "d9d130e830b5bbc56d19ca5e4b622059d1d782a921d8d3b0729b1c7b8a707d42"
       }
+    },
+    {
+      "id": "human-2026-12-05-007",
+      "kind": "human",
+      "title": "使用者確認：型錄規格數字核准為現行宣稱，列入人工審核確認清單",
+      "url": null,
+      "published_at": "2026-12-05",
+      "source_updated_at": null,
+      "completeness": "full_verbatim_statement",
+      "provenance": "user_confirmation_in_session",
+      "variants": {
+        "zh-TW": {
+          "path": "raw/human/2026-12-05/human-2026-12-05-007/r1.json",
+          "pointer": "",
+          "file_sha256": "8d3992a6cb2451cad13b006735bee20ba08322c67b5fbd1f2d98d76a7810ddb6",
+          "record_sha256": "7e87e75eb7ea89838010362e331ed8978f1eee4d8a9b99ac3beace6a5f9c0643"
+        }
+      },
+      "ingest_status": "ingested",
+      "source_page": "wiki/sources/human-2026-12-05-007.md",
+      "ingested_at": "2026-12-05",
+      "ingest_run": "approval-016",
+      "ingested_record_sha256": {
+        "zh-TW": "7e87e75eb7ea89838010362e331ed8978f1eee4d8a9b99ac3beace6a5f9c0643"
+      }
     }
   ]
 }

@@ -2,7 +2,7 @@
 
 先從產品、議題或寫作頁閱讀；需要查證時沿來源頁追溯 raw。頁面是來源化知識，不代表現行宣稱已核准。
 
-來源登錄 98 筆：全文已 Ingest 78、線索已登記 20、待處理 0。
+來源登錄 99 筆：全文已 Ingest 79、線索已登記 20、待處理 0。
 
 目前進度：[pilot 執行紀錄](schema/ingest-runs.json)；[首次整合發現](wiki/syntheses/pilot-findings.md)。
 
@@ -100,6 +100,7 @@
 - [使用者確認：國家數更新為 227、台灣客戶付 USD](wiki/sources/human-2026-12-05-004.md) — 2026-12-05 使用者確認威脅情資涵蓋國家數由 224 更新為 227，且 DefenseCloud 訂閱台灣客戶付 USD。（source_reported）
 - [使用者說明：DefenseCloud 的 X-Force 分類含義](wiki/sources/human-2026-12-05-005.md) — 2026-12-05 使用者說明 DefenseCloud 的 X-Force 分類是尚未歸類的情資加上台灣本地情資來源。（source_reported）
 - [使用者確認：X-Force 可對外提及](wiki/sources/human-2026-12-05-006.md) — 2026-12-05 使用者確認 X-Force 可在對外內容中提及。（source_reported）
+- [使用者確認：型錄規格數字核准，並列入人工審核確認清單](wiki/sources/human-2026-12-05-007.md) — 2026-12-05 使用者核准型錄規格數字為現行宣稱，條件是列為人工審核確認清單，因為型錄隨時可能變動。（source_reported）
 - [DefenseCloud 服務網站（2026-12-05 快照）](wiki/sources/official-defensecloud-site.md) — 服務網站公開 API 與介面文字的快照：四個月訂閱方案以 USD 計價、企業方案採申請與啟用序號、API 規則與首頁即時情資統計；頁面未以瀏覽器檢視。（source_reported）
 - [官網精選合作夥伴（2026-11-01 快照）](wiki/sources/official-featured-partners.md) — 官網 /partners/featured 在 2026-11-01 列出的 6 家通路夥伴與地區。（source_reported）
 - [AgileLink 作為 FortiWAN 替代方案的短文](wiki/sources/official-news-001.md) — 以 FortiWAN 為標題切入，介紹 AgileLink NGWM 的多線路整合與故障移轉說法；無規格或測試條件。（source_reported）
@@ -167,6 +168,7 @@
 
 - [待確認：公司資料與內文不一致](wiki/issues/content-inconsistencies.md) — 公司設立日、分公司、OpenAI 說法待確認；職稱已處理，原文瑕疵依決策不修改。（needs_review）
 - [待確認：Data Sheet 語言版本差異與不符核准口徑的說法](wiki/issues/datasheet-discrepancies.md) — 五份型錄的差異與不符核准口徑的說法；改版、AL-300B 兩款機型、TS-100A 以繁中為準、DefenseCloud 以服務網站為準已確認，其餘英文版差異與規格核准仍待確認。（needs_review）
+- [人工審核確認清單：型錄規格數字](wiki/issues/datasheet-review-checklist.md) — 已核准但發布前必須由人員對照最新型錄確認的規格數字；型錄隨時可能變動，本清單長期保持待審。（needs_review）
 - [待確認：DefenseTrust CTA 指向 TrafficShaper](wiki/issues/facebook-cta.md) — 保留來源錯配，撰稿前確認應使用的產品連結。（needs_review）
 - [紀錄：news/45 中英日內容差異](wiki/issues/promotion-language.md) — 中文版多出產品說明段及主動防禦段 AgileLink 條件；依決策 Q8 以繁中為準。（historical_only）
 - [來源覆蓋與缺口](wiki/issues/source-gaps.md) — 官網、FB、外部來源已全部處理，2026-12 新增五份產品型錄；FB 歷史、外部全文、圖片與部分語言版型錄仍缺。（needs_review）

@@ -681,14 +681,15 @@
     },
     {
       "id": "claim-agilelink-datasheet-specs",
-      "statement": "AgileLink 2026-09-16 Data Sheet 列出 AL-300B_OT／600B／1000B／3000B／5000B／6000B 的 WAN Throughput 4～80 Gbps、同時連線數 1,000K～12,000K（標示為最大理論值）等規格；註明效能依購買授權而定、規格可不另行通知修改。現行銷售型號與數值未核准。",
-      "status": "source_reported",
+      "statement": "AgileLink 2026-09-16 Data Sheet 列出 AL-300B_OT／600B／1000B／3000B／5000B／6000B 的 WAN Throughput 4～80 Gbps、同時連線數 1,000K～12,000K（標示為最大理論值）等規格；註明效能依購買授權而定、規格可不另行通知修改。 使用者 2026-12-05 核准規格數字為現行宣稱，條件是列入人工審核確認清單（issue-datasheet-review-checklist）：型錄隨時可能變動，發布前須由人員對照最新型錄確認。",
+      "status": "approved_current",
       "sources": [
+        "human-2026-12-05-007",
         "datasheet-agilelink"
       ],
       "locator": "繁中 PDF 第 2 頁「硬體規格表」",
       "page_id": "entity-agilelink",
-      "as_of": "2026-09-16",
+      "as_of": "2026-12-05",
       "valid_until": null
     },
     {
@@ -705,14 +706,15 @@
     },
     {
       "id": "claim-defensetrust-datasheet-specs",
-      "statement": "DefenseTrust 2026-10-05 Data Sheet 列出 DT-1050／2120／3150 的 Threat Protection Throughput 36／72／122 Gbps、全球威脅情報數量 1,000,000~1,200,000、工作模式 Inline／Mirror 等規格；註明效能依購買授權而定。現行銷售型號與數值未核准。",
-      "status": "source_reported",
+      "statement": "DefenseTrust 2026-10-05 Data Sheet 列出 DT-1050／2120／3150 的 Threat Protection Throughput 36／72／122 Gbps、全球威脅情報數量 1,000,000~1,200,000、工作模式 Inline／Mirror 等規格；註明效能依購買授權而定。 使用者 2026-12-05 核准規格數字為現行宣稱，條件是列入人工審核確認清單（issue-datasheet-review-checklist）：型錄隨時可能變動，發布前須由人員對照最新型錄確認。",
+      "status": "approved_current",
       "sources": [
+        "human-2026-12-05-007",
         "datasheet-defensetrust"
       ],
       "locator": "繁中 PDF 第 2 頁「硬體規格表」",
       "page_id": "entity-defensetrust",
-      "as_of": "2026-10-05",
+      "as_of": "2026-12-05",
       "valid_until": null
     },
     {
@@ -732,26 +734,28 @@
     },
     {
       "id": "claim-trafficshaper-datasheet-specs",
-      "statement": "TrafficShaper 2026-09-16 Data Sheet 列出 TS-100A／1000A／3000A／5000A 的 Link Speed with Shaping 5／10／20／40 Gbps、同時連線數 2,000K～10,000K、工作模式橋接 (Inline)／旁接 (SPAN) 等規格；註明效能依購買授權而定。現行銷售型號與數值未核准。",
-      "status": "source_reported",
+      "statement": "TrafficShaper 2026-09-16 Data Sheet 列出 TS-100A／1000A／3000A／5000A 的 Link Speed with Shaping 5／10／20／40 Gbps、同時連線數 2,000K～10,000K、工作模式橋接 (Inline)／旁接 (SPAN) 等規格；註明效能依購買授權而定。 使用者 2026-12-05 核准規格數字為現行宣稱，條件是列入人工審核確認清單（issue-datasheet-review-checklist）：型錄隨時可能變動，發布前須由人員對照最新型錄確認。",
+      "status": "approved_current",
       "sources": [
+        "human-2026-12-05-007",
         "datasheet-trafficshaper"
       ],
       "locator": "繁中 PDF 第 2 頁「硬體規格表」",
       "page_id": "entity-trafficshaper",
-      "as_of": "2026-09-16",
+      "as_of": "2026-12-05",
       "valid_until": null
     },
     {
       "id": "claim-agilecloud-datasheet",
-      "statement": "AgileCloud Data Sheet（檔名日期 2026-08-27）描述集中化監控告警、雲端報表與 AI 流量分析，並列出 1~20 台設備的 VM 配置參考（CPU 20 core、記憶體 64G、最低頻寬 100M、VMware ESXi 6.5／Proxmox VE 9.2）。「AI 預測」「合規管理」等效益未附驗證條件。",
-      "status": "source_reported",
+      "statement": "AgileCloud Data Sheet（檔名日期 2026-08-27）描述集中化監控告警、雲端報表與 AI 流量分析，並列出 1~20 台設備的 VM 配置參考（CPU 20 core、記憶體 64G、最低頻寬 100M、VMware ESXi 6.5／Proxmox VE 9.2）。「AI 預測」「合規管理」等效益說法不在核准範圍。 使用者 2026-12-05 核准規格數字為現行宣稱，條件是列入人工審核確認清單（issue-datasheet-review-checklist）：型錄隨時可能變動，發布前須由人員對照最新型錄確認。",
+      "status": "approved_current",
       "sources": [
+        "human-2026-12-05-007",
         "datasheet-agilecloud"
       ],
       "locator": "繁中 PDF 第 1 頁三項功能說明與「規格表」",
       "page_id": "entity-cloud-platforms",
-      "as_of": "2026-08-27",
+      "as_of": "2026-12-05",
       "valid_until": null
     },
     {

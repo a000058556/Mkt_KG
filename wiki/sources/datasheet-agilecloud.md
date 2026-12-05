@@ -9,7 +9,7 @@ status: "source_reported"
 created: "2026-12-05"
 updated: "2026-12-05"
 sources: ["datasheet-agilecloud"]
-related: ["entity-cloud-platforms", "entity-agilelink", "issue-datasheet-discrepancies", "synthesis-datasheet-spec-summary", "human-2026-12-05-002"]
+related: ["entity-cloud-platforms", "entity-agilelink", "issue-datasheet-discrepancies", "synthesis-datasheet-spec-summary", "human-2026-12-05-002", "human-2026-12-05-007", "issue-datasheet-review-checklist"]
 ---
 
 # AgileCloud Data Sheet（檔名日期 2026-08-27）
@@ -45,6 +45,7 @@ related: ["entity-cloud-platforms", "entity-agilelink", "issue-datasheet-discrep
 
 ## 時效與限制
 
+- **規格數字已核准為現行宣稱**（[使用者確認](human-2026-12-05-007.md)，2026-12-05），並列入 [人工審核確認清單](../issues/datasheet-review-checklist.md)；發布前須由人員對照最新型錄確認。宣傳措辭不在核准範圍。
 - **本型錄將改版**（[使用者確認](human-2026-12-05-002.md)，2026-12-05，五份型錄都會改版）；時程與修改內容未定，以下內容是改版前的版本。
 - 規格表是「VM 配置參考」，代表 AgileCloud 以 VM 形式部署在客戶環境；型錄沒有說明是否另有 UGUARD 代管的雲端服務、授權方式或價格。
 - 架構圖只畫 AgileLink／AgileLink OT，型錄沒有說明是否支援其他產品線。

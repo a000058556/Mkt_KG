@@ -8,8 +8,8 @@ language: "zh-TW"
 status: "source_reported"
 created: "2026-11-01"
 updated: "2026-12-05"
-sources: ["official-news-056", "official-news-045", "official-news-060", "official-news-001", "official-news-007", "official-news-019", "official-news-024", "official-news-031", "official-news-032", "official-news-033", "official-news-039", "official-news-044", "official-news-048", "official-news-059", "datasheet-agilelink", "datasheet-agilecloud", "human-2026-12-05-001", "human-2026-12-05-002"]
-related: ["concept-wan-resilience", "event-metaage-partnership", "issue-time-sensitive-claims", "issue-promotion-language", "entity-warptunnel", "concept-global-traffic-collaboration", "entity-x-view", "concept-legacy-replacement", "event-cve-2026-php", "concept-traffic-management", "issue-datasheet-discrepancies", "synthesis-datasheet-spec-summary", "human-2026-12-05-001", "human-2026-12-05-002"]
+sources: ["official-news-056", "official-news-045", "official-news-060", "official-news-001", "official-news-007", "official-news-019", "official-news-024", "official-news-031", "official-news-032", "official-news-033", "official-news-039", "official-news-044", "official-news-048", "official-news-059", "datasheet-agilelink", "datasheet-agilecloud", "human-2026-12-05-001", "human-2026-12-05-002", "human-2026-12-05-007"]
+related: ["concept-wan-resilience", "event-metaage-partnership", "issue-time-sensitive-claims", "issue-promotion-language", "entity-warptunnel", "concept-global-traffic-collaboration", "entity-x-view", "concept-legacy-replacement", "event-cve-2026-php", "concept-traffic-management", "issue-datasheet-discrepancies", "synthesis-datasheet-spec-summary", "human-2026-12-05-001", "human-2026-12-05-002", "issue-datasheet-review-checklist"]
 ---
 
 # AgileLink
@@ -49,7 +49,7 @@ news/39 另有 [iThome PR 同稿](../sources/external-a101bb7881fe.md)，非獨�
 
 ## 型錄規格（2026-09-16 Data Sheet）
 
-[AgileLink 型錄](../sources/datasheet-agilelink.md) 是目前唯一列出機型與數值的來源，以下皆為型錄說法：
+[AgileLink 型錄](../sources/datasheet-agilelink.md) 是目前唯一列出機型與數值的來源。**核准狀態**：規格數字經 [使用者確認](../sources/human-2026-12-05-007.md)（2026-12-05）核准為現行宣稱，但列入 [人工審核確認清單](../issues/datasheet-review-checklist.md)；型錄隨時可能變動，發布前須由人員對照最新型錄確認。
 
 - **機型**：AL-300B_OT、AL-600B、AL-1000B、AL-3000B、AL-5000B、AL-6000B；WAN Throughput 4～80 Gbps，同時連線數 1,000K～12,000K（型錄標為最大理論值），WarpTunnel VPN 隧道 60～660 條，SSL VPN 同時帳號 50～1,000（AL-300B_OT 無）。依據：繁中 PDF 第 2 頁「硬體規格表」。
 - **型錄新增、既有文章未見的功能**：SLB 伺服器負載平衡（權重、健康檢測、故障轉移）、網管設定與 SSL VPN 的 2FA、STARLINK Dashboard（遮蔽圖、丟包率、延遲線圖）、RADIUS／TACACS+、BGP／OSPF、DDNS、HA Active-Standby、路由／橋接模式。依據：第 1 頁各段與第 2 頁「網路功能」。

@@ -74,5 +74,8 @@
   "defensecloud.uguardnetworks.com": "entity-cloud-platforms",
   "DefenseCloud 價格": "entity-cloud-platforms",
   "DefenseCloud 方案": "entity-cloud-platforms",
-  "X-Force": "entity-cloud-platforms"
+  "X-Force": "entity-cloud-platforms",
+  "人工審核": "issue-datasheet-review-checklist",
+  "審核清單": "issue-datasheet-review-checklist",
+  "確認清單": "issue-datasheet-review-checklist"
 }
