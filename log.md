@@ -174,3 +174,10 @@
 - 撰稿規則：X-Force 類別筆數不可寫成來自同名第三方廠商的情資。
 - 更新：服務網站來源頁、雲端平台、DefenseTrust、README；新增別名 X-Force。
 - 未解：標籤可否對外提及、與舊文章所稱第三方 X-Force 情資的關係。
+
+## [2026-12-05] correction | approval-015：X-Force 可對外提及
+
+- 來源：human-2026-12-05-006，使用者原話「X-Force 可對外提及」，存為新 raw 並加入雜湊基準。
+- 核准：新增 claim-xforce-external-mention（approved_current，複審 2027-06-05）；claim-defensecloud-xforce-category 補記。
+- 撰稿規則：X-Force 名稱可出現在對外內容；描述 DefenseCloud 分類時依核准含義，不自行寫成合作、授權或獨家關係。
+- 更新：服務網站來源頁、雲端平台、DefenseTrust、human-2026-12-05-005 來源頁、README。

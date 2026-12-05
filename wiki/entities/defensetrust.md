@@ -8,8 +8,8 @@ language: "zh-TW"
 status: "source_reported"
 created: "2026-11-01"
 updated: "2026-12-05"
-sources: ["facebook-pfbid0AMmGpcRMbRVaJt5HDHR6Ap49giTEcmR8sXYGvPregZ75e8PrgB4LLGuPNoL3Ap1Vl", "official-news-045", "official-news-060", "official-news-005", "official-news-006", "official-news-012", "official-news-013", "official-news-017", "official-news-018", "official-news-020", "official-news-024", "official-news-034", "official-news-041", "official-news-054", "official-news-055", "official-news-058", "datasheet-defensetrust", "datasheet-defensecloud", "human-2026-12-05-001", "human-2026-12-05-002", "human-2026-12-05-004", "human-2026-12-05-005"]
-related: ["human-2026-11-01-005", "human-2026-11-01-003", "human-2026-11-01-004", "human-2026-11-01-002", "concept-threat-intelligence", "issue-facebook-cta", "issue-time-sensitive-claims", "issue-promotion-language", "issue-threat-intel-figures", "concept-ngfw-complement", "concept-iso-27001", "entity-x-view", "entity-aaeon", "issue-datasheet-discrepancies", "synthesis-datasheet-spec-summary", "human-2026-12-05-001", "human-2026-12-05-002", "human-2026-12-05-004", "human-2026-12-05-005"]
+sources: ["facebook-pfbid0AMmGpcRMbRVaJt5HDHR6Ap49giTEcmR8sXYGvPregZ75e8PrgB4LLGuPNoL3Ap1Vl", "official-news-045", "official-news-060", "official-news-005", "official-news-006", "official-news-012", "official-news-013", "official-news-017", "official-news-018", "official-news-020", "official-news-024", "official-news-034", "official-news-041", "official-news-054", "official-news-055", "official-news-058", "datasheet-defensetrust", "datasheet-defensecloud", "human-2026-12-05-001", "human-2026-12-05-002", "human-2026-12-05-004", "human-2026-12-05-005", "human-2026-12-05-006"]
+related: ["human-2026-11-01-005", "human-2026-11-01-003", "human-2026-11-01-004", "human-2026-11-01-002", "concept-threat-intelligence", "issue-facebook-cta", "issue-time-sensitive-claims", "issue-promotion-language", "issue-threat-intel-figures", "concept-ngfw-complement", "concept-iso-27001", "entity-x-view", "entity-aaeon", "issue-datasheet-discrepancies", "synthesis-datasheet-spec-summary", "human-2026-12-05-001", "human-2026-12-05-002", "human-2026-12-05-004", "human-2026-12-05-005", "human-2026-12-05-006"]
 ---
 
 # DefenseTrust
@@ -26,7 +26,7 @@ related: ["human-2026-11-01-005", "human-2026-11-01-003", "human-2026-11-01-004"
 | 面向 | 來源說法 | 來源 |
 |---|---|---|
 | 定位 | 2024「新世代威脅管理」；2024-11「企業的威脅情資中心」；2025-11「次世代防火牆的好幫手」 | [news/6](../sources/official-news-006.md)、[news/13](../sources/official-news-013.md)、[news/34](../sources/official-news-034.md) |
-| 情資 | 在 Defense Cloud 之上整合 OSINT 與第三方情資（如 X-Force）；蜜罐與欺敵技術獵捕。註：DefenseCloud 網站的「X-Force」分類經 [使用者說明](../sources/human-2026-12-05-005.md) 是尚未歸類的情資加台灣本地情資來源，與此處舊文章的說法分開看 | [news/18](../sources/official-news-018.md)、[news/24](../sources/official-news-024.md)、[news/34](../sources/official-news-034.md)、[news/55](../sources/official-news-055.md) |
+| 情資 | 在 Defense Cloud 之上整合 OSINT 與第三方情資（如 X-Force）；蜜罐與欺敵技術獵捕。註：DefenseCloud 網站的「X-Force」分類經 [使用者說明](../sources/human-2026-12-05-005.md) 是尚未歸類的情資加台灣本地情資來源，與此處舊文章的說法分開看；X-Force 名稱 [可對外提及](../sources/human-2026-12-05-006.md) | [news/18](../sources/official-news-018.md)、[news/24](../sources/official-news-024.md)、[news/34](../sources/official-news-034.md)、[news/55](../sources/official-news-055.md) |
 | 阻擋範圍 | 惡意網站、惡意下載、釣魚、殭屍網路、C&C；稱可判斷加密 SSL 連線 | [news/12](../sources/official-news-012.md)、[news/41](../sources/official-news-041.md)、[news/54](../sources/official-news-054.md) |
 | 功能條列 | 19 種惡意檢測引擎、IP 洗白名單（1 小時）、Geo-IP 國別阻擋、DNS 攔截、XFF 代理 IP 解析、DGA 偵測、Domain Reputation | [news/41](../sources/official-news-041.md)、[news/55](../sources/official-news-055.md) |
 | 部署 | Inline 模式、DPDK 封包轉發、Non-SQL 資料庫、硬體與軟體旁路 | [news/18](../sources/official-news-018.md)（[iThome PR 同稿](../sources/external-c8131160ce99.md)）、[news/41](../sources/official-news-041.md) |

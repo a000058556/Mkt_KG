@@ -1,0 +1,19 @@
+{
+  "source_type": "human_confirmation",
+  "source_id": "human-2026-12-05-006",
+  "confirmed_at": "2026-12-05",
+  "confirmed_by": "key.tsai@uguard.com.tw",
+  "channel": "Claude Code session with the knowledge-base maintainer",
+  "context": "After the user explained the meaning of the DefenseCloud 'X-Force' category (human-2026-12-05-005), the agent listed as still open whether the name X-Force may appear in external copy.",
+  "statements_verbatim": [
+    "X-Force 可對外提及"
+  ],
+  "interpretation": {
+    "x_force_external": "The name X-Force may be mentioned in external-facing copy."
+  },
+  "not_confirmed": [
+    "Required wording or disclaimers when mentioning it",
+    "Whether it may be described as a third-party intelligence partner or vendor feed",
+    "Why the category is named X-Force"
+  ]
+}

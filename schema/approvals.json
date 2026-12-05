@@ -152,6 +152,14 @@
       "review_due": "2027-06-05",
       "scope": "DefenseCloud 網站 X-Force 分類標籤的含義；不涵蓋可否對外使用該名稱，也不涵蓋舊文章所稱第三方情資來源的現況。",
       "evidence_path": "raw/human/2026-12-05/human-2026-12-05-005/r1.json"
+    },
+    {
+      "claim_id": "claim-xforce-external-mention",
+      "approved_by": "key.tsai@uguard.com.tw",
+      "approved_at": "2026-12-05",
+      "review_due": "2027-06-05",
+      "scope": "X-Force 名稱可出現在對外內容；不涵蓋合作關係、授權或資料量的任何宣稱。",
+      "evidence_path": "raw/human/2026-12-05/human-2026-12-05-006/r1.json"
     }
   ]
 }

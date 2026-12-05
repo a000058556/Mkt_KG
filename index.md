@@ -2,7 +2,7 @@
 
 先從產品、議題或寫作頁閱讀；需要查證時沿來源頁追溯 raw。頁面是來源化知識，不代表現行宣稱已核准。
 
-來源登錄 97 筆：全文已 Ingest 77、線索已登記 20、待處理 0。
+來源登錄 98 筆：全文已 Ingest 78、線索已登記 20、待處理 0。
 
 目前進度：[pilot 執行紀錄](schema/ingest-runs.json)；[首次整合發現](wiki/syntheses/pilot-findings.md)。
 
@@ -99,6 +99,7 @@
 - [使用者確認：TS-100A 以繁中版為準、DefenseCloud 以服務網站為準](wiki/sources/human-2026-12-05-003.md) — 2026-12-05 使用者確認 TS-100A 規格以繁中版型錄為準，DefenseCloud 價格與詳細規格以服務網站的最新資訊為準。（source_reported）
 - [使用者確認：國家數更新為 227、台灣客戶付 USD](wiki/sources/human-2026-12-05-004.md) — 2026-12-05 使用者確認威脅情資涵蓋國家數由 224 更新為 227，且 DefenseCloud 訂閱台灣客戶付 USD。（source_reported）
 - [使用者說明：DefenseCloud 的 X-Force 分類含義](wiki/sources/human-2026-12-05-005.md) — 2026-12-05 使用者說明 DefenseCloud 的 X-Force 分類是尚未歸類的情資加上台灣本地情資來源。（source_reported）
+- [使用者確認：X-Force 可對外提及](wiki/sources/human-2026-12-05-006.md) — 2026-12-05 使用者確認 X-Force 可在對外內容中提及。（source_reported）
 - [DefenseCloud 服務網站（2026-12-05 快照）](wiki/sources/official-defensecloud-site.md) — 服務網站公開 API 與介面文字的快照：四個月訂閱方案以 USD 計價、企業方案採申請與啟用序號、API 規則與首頁即時情資統計；頁面未以瀏覽器檢視。（source_reported）
 - [官網精選合作夥伴（2026-11-01 快照）](wiki/sources/official-featured-partners.md) — 官網 /partners/featured 在 2026-11-01 列出的 6 家通路夥伴與地區。（source_reported）
 - [AgileLink 作為 FortiWAN 替代方案的短文](wiki/sources/official-news-001.md) — 以 FortiWAN 為標題切入，介紹 AgileLink NGWM 的多線路整合與故障移轉說法；無規格或測試條件。（source_reported）

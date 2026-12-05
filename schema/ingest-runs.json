@@ -316,6 +316,18 @@
       "reference_only_sources": 0,
       "pending_sources": 0,
       "authorization": "User statement 「X-Force 分類是: 尚未歸類的情資+台灣本地清資來源」 recorded verbatim as raw human evidence."
+    },
+    {
+      "id": "approval-015",
+      "date": "2026-12-05",
+      "state": "completed",
+      "sources": [
+        "human-2026-12-05-006"
+      ],
+      "full_text_sources": 1,
+      "reference_only_sources": 0,
+      "pending_sources": 0,
+      "authorization": "User statement 「X-Force 可對外提及」 recorded verbatim as raw human evidence."
     }
   ]
 }

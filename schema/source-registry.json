@@ -3357,6 +3357,31 @@
       "ingested_record_sha256": {
         "zh-TW": "d030fe47c972e8a8fe41b23c635781f328f75744d0e68f9089a988615ab3d245"
       }
+    },
+    {
+      "id": "human-2026-12-05-006",
+      "kind": "human",
+      "title": "使用者確認：X-Force 可對外提及",
+      "url": null,
+      "published_at": "2026-12-05",
+      "source_updated_at": null,
+      "completeness": "full_verbatim_statement",
+      "provenance": "user_confirmation_in_session",
+      "variants": {
+        "zh-TW": {
+          "path": "raw/human/2026-12-05/human-2026-12-05-006/r1.json",
+          "pointer": "",
+          "file_sha256": "09f44807653a796a6812681871bc6e7752150c83828ee85bcdce5b0f263338c1",
+          "record_sha256": "d9d130e830b5bbc56d19ca5e4b622059d1d782a921d8d3b0729b1c7b8a707d42"
+        }
+      },
+      "ingest_status": "ingested",
+      "source_page": "wiki/sources/human-2026-12-05-006.md",
+      "ingested_at": "2026-12-05",
+      "ingest_run": "approval-015",
+      "ingested_record_sha256": {
+        "zh-TW": "d9d130e830b5bbc56d19ca5e4b622059d1d782a921d8d3b0729b1c7b8a707d42"
+      }
     }
   ]
 }
