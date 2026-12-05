@@ -26,7 +26,7 @@ UGUARD DefenseTrust 以持續更新的 IP / Domain 威脅情資比對每一條�
 
 ✓ 情資最晚每小時更新，每 3 分鐘請求最新情資
 ✓ 有效攔截超過 80% 已知惡意網站
-✓ 涵蓋 224 個國家的威脅情資
+✓ 涵蓋 227 個國家的威脅情資
 ✓ 命中紀錄與處理結果，日誌一目了然
 
 讓威脅情資不只是「查得到」，更能真正落實到企業網路防護。
@@ -41,7 +41,7 @@ UGUARD DefenseTrust 以持續更新的 IP / Domain 威脅情資比對每一條�
 | 內容 | 依據 | 狀態 |
 |---|---|---|
 | Talos 揭露 UAT-11985 冒用研究機構寄送活動邀請、竄改 QR Code、仿冒 Google 登入頁（AiTM） | iThome〈資安週報 1019～1022〉2026-10-23（https://www.ithome.com.tw/news/179896） | 二手報導；Talos 原文未直接核對。正文刻意不點名被冒用機構 |
-| 情資頻率、80%、224 國 | `claim-threat-intel-cadence`、`claim-defensetrust-block-rate`、`claim-threat-intel-coverage` | approved_current |
+| 情資頻率、80%、227 國 | `claim-threat-intel-cadence`、`claim-defensetrust-block-rate`、`claim-threat-intel-coverage-227` | approved_current |
 | 比對→策略阻擋→日誌 | [news/58](../wiki/sources/official-news-058.md)、[FB 貼文](../wiki/sources/facebook-threat-intelligence-update.md) 結構 | source_reported |
 | CTA 連結 | 舊 FB 貼文曾誤連 TrafficShaper，見 [CTA issue](../wiki/issues/facebook-cta.md)；本稿用 DefenseTrust 產品頁 | 發布前點擊確認 |
 

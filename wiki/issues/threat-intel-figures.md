@@ -3,13 +3,13 @@ schema_version: "1.0.0"
 id: "issue-threat-intel-figures"
 type: "issue"
 title: "威脅情資數字：已核准口徑與禁用說法"
-summary: "情資頻率、量級、224 國與攔截超過 80% 已核准；零誤判不可使用。"
+summary: "情資頻率、量級、227 國（2026-12-05 由 224 更新）與攔截超過 80% 已核准；零誤判不可使用。"
 language: "zh-TW"
 status: "source_reported"
 created: "2026-11-01"
 updated: "2026-12-05"
-sources: ["human-2026-11-01-005", "human-2026-11-01-004", "human-2026-11-01-003", "human-2026-11-01-002", "human-2026-11-01-001", "official-news-006", "official-news-012", "official-news-013", "official-news-018", "official-news-020", "official-news-024", "official-news-034", "official-news-041", "official-news-046", "official-news-047", "official-news-048", "official-news-054", "official-news-055", "official-news-058", "external-a6b65c2e9d77", "datasheet-defensetrust", "datasheet-defensecloud", "human-2026-12-05-001", "official-defensecloud-site"]
-related: ["entity-defensetrust", "entity-cloud-platforms", "concept-threat-intelligence", "issue-datasheet-discrepancies", "official-defensecloud-site"]
+sources: ["human-2026-11-01-005", "human-2026-11-01-004", "human-2026-11-01-003", "human-2026-11-01-002", "human-2026-11-01-001", "official-news-006", "official-news-012", "official-news-013", "official-news-018", "official-news-020", "official-news-024", "official-news-034", "official-news-041", "official-news-046", "official-news-047", "official-news-048", "official-news-054", "official-news-055", "official-news-058", "external-a6b65c2e9d77", "datasheet-defensetrust", "datasheet-defensecloud", "human-2026-12-05-001", "official-defensecloud-site", "human-2026-12-05-004"]
+related: ["entity-defensetrust", "entity-cloud-platforms", "concept-threat-intelligence", "issue-datasheet-discrepancies", "official-defensecloud-site", "human-2026-12-05-004"]
 ---
 
 # 威脅情資數字：已核准口徑與禁用說法
@@ -37,7 +37,7 @@ related: ["entity-defensetrust", "entity-cloud-platforms", "concept-threat-intel
 - [使用者確認](../sources/human-2026-11-01-003.md)：**最新情資保持在百萬筆等級**（`claim-threat-intel-volume-current`）。下表「約百萬」「超過 120 萬」量級一致；「上千萬」「破億」「約 600 萬」不作現行依據。
 - [使用者確認](../sources/human-2026-11-01-004.md)：**「攔截超過 80%」是正確描述**（`claim-defensetrust-block-rate`），可寫「有效攔截超過 80% 已知惡意網站」。
 
-- [使用者確認](../sources/human-2026-11-01-005.md)：**威脅情資涵蓋 224 個國家**（`claim-threat-intel-coverage`）。
+- [使用者確認](../sources/human-2026-12-05-004.md)（2026-12-05，複審 2027-06-05）：**威脅情資涵蓋 227 個國家**（`claim-threat-intel-coverage-227`）。先前 [2026-11-01 確認](../sources/human-2026-11-01-005.md) 的 224 國已被取代，新稿不要再用 224。
 
 **禁用**：「零誤判」「誤報率近乎零」，使用者判定可能被過度解釋；「業界最快」也未經確認，不建議使用。
 
@@ -67,4 +67,4 @@ related: ["entity-defensetrust", "entity-cloud-platforms", "concept-threat-intel
 
 ## 服務網站的即時數字（2026-12-05 補記）
 
-[DefenseCloud 服務網站快照](../sources/official-defensecloud-site.md) 取得當下，首頁統計為情資 1,519,477 筆、227 個國家代碼、14 個類別。筆數仍屬核准的「百萬筆等級」。**國家數 227 與核准口徑 224 不同**：可能是即時資料增加，也可能是國家代碼與「國家」的計算方式不同，來源無法判斷。核准口徑不因即時數字自動更動，撰稿仍用「224 個國家」，是否更新待使用者確認（`claim-defensecloud-site-live-stats`）。
+[DefenseCloud 服務網站快照](../sources/official-defensecloud-site.md) 取得當下，首頁統計為情資 1,519,477 筆、227 個國家代碼、14 個類別。筆數仍屬核准的「百萬筆等級」。國家數 227 與當時的核准口徑 224 不同；同日 [使用者確認](../sources/human-2026-12-05-004.md) **國家數更新為 227**，見上方「數量與成效」。日後網站數字再變動時，核准口徑不會自動跟著改，需再次確認。

@@ -128,6 +128,22 @@
       "review_due": "2027-06-05",
       "scope": "DefenseCloud 價格與詳細規格的查證來源是服務網站；不代表核准任何特定價格數字，引用前需重新查詢網站。",
       "evidence_path": "raw/human/2026-12-05/human-2026-12-05-003/r1.json"
+    },
+    {
+      "claim_id": "claim-threat-intel-coverage-227",
+      "approved_by": "key.tsai@uguard.com.tw",
+      "approved_at": "2026-12-05",
+      "review_due": "2027-06-05",
+      "scope": "威脅情資涵蓋 227 個國家；不涵蓋日後網站數字變動時的自動更新。",
+      "evidence_path": "raw/human/2026-12-05/human-2026-12-05-004/r1.json"
+    },
+    {
+      "claim_id": "claim-defensecloud-currency-usd",
+      "approved_by": "key.tsai@uguard.com.tw",
+      "approved_at": "2026-12-05",
+      "review_due": "2027-06-05",
+      "scope": "DefenseCloud 訂閱台灣客戶付 USD；不核准特定金額，也不涵蓋企業方案報價。",
+      "evidence_path": "raw/human/2026-12-05/human-2026-12-05-004/r1.json"
     }
   ]
 }

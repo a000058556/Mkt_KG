@@ -158,3 +158,11 @@
 - 發現：月訂閱為 USD 9／18／80／160，額度與型錄相同；企業方案採申請與啟用序號，未公開額度；首頁即時統計 1,519,477 筆、227 個國家代碼（核准口徑為 224，未更動，記為待確認）。
 - 更新：雲端平台、TrafficShaper、Data Sheet 差異、情資數字、規格總覽、來源缺口、兩個型錄來源頁、README。報告：reports/2026-12-05-ingest-005.md。
 - 未解：224 與 227 國、NT$ 與 USD 關係、企業方案額度、TrafficShaper 英文版其餘差異、型錄規格數字是否核准。
+
+## [2026-12-05] correction | approval-013：國家數更新為 227、台灣客戶付 USD
+
+- 來源：human-2026-12-05-004，使用者原話「國家數更新為227，台灣客戶付USD」，存為新 raw 並加入雜湊基準。
+- 核准：新增 claim-threat-intel-coverage-227、claim-defensecloud-currency-usd（approved_current，複審 2027-06-05）。claim-threat-intel-coverage（224 國）改 superseded，原核准紀錄保留為歷史；claim-defensecloud-site-live-stats 由 needs_review 改 source_reported。
+- 撰稿規則：寫「威脅情資涵蓋 227 個國家」，不再用 224；DefenseCloud 價格以 USD 表示並以服務網站查詢當日為準。
+- 更新：情資數字、DefenseTrust、雲端平台、Data Sheet 差異、服務網站與型錄來源頁、human-2026-11-01-005 來源頁、README；三篇待審草稿（drafts/2026-11-01-defensetrust-october-001～003）的 224 改為 227 並改引新 claim，狀態仍為 draft。
+- 未解：日後網站數字變動是否跟進、企業方案報價、X-Force 可否對外提及、TrafficShaper 英文版其餘差異、型錄規格數字是否核准。

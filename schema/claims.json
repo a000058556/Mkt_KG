@@ -609,8 +609,8 @@
     },
     {
       "id": "claim-threat-intel-coverage",
-      "statement": "威脅情資涵蓋 224 個國家（使用者 2026-11-01 確認）。",
-      "status": "approved_current",
+      "statement": "威脅情資涵蓋 224 個國家（使用者 2026-11-01 確認）。 2026-12-05 使用者確認國家數更新為 227，由 claim-threat-intel-coverage-227 取代；224 只作歷史說法。",
+      "status": "superseded",
       "sources": [
         "human-2026-11-01-005",
         "official-news-046",
@@ -869,13 +869,40 @@
     },
     {
       "id": "claim-defensecloud-site-live-stats",
-      "statement": "2026-12-05 服務網站首頁 API 顯示情資 1,519,477 筆、227 個國家代碼、14 個類別；為即時變動數字，不取代核准口徑（百萬筆等級、224 國）。227 與 224 的差異待確認。",
-      "status": "needs_review",
+      "statement": "2026-12-05 服務網站首頁 API 顯示情資 1,519,477 筆、227 個國家代碼、14 個類別；為即時變動數字。同日使用者確認國家數更新為 227（claim-threat-intel-coverage-227）；筆數仍以核准的「百萬筆等級」表述。",
+      "status": "source_reported",
       "sources": [
-        "official-defensecloud-site"
+        "official-defensecloud-site",
+        "human-2026-12-05-004"
       ],
       "locator": "r1-api-homepage.json /categories、/countries",
       "page_id": "issue-threat-intel-figures",
+      "as_of": "2026-12-05",
+      "valid_until": null
+    },
+    {
+      "id": "claim-threat-intel-coverage-227",
+      "statement": "威脅情資涵蓋 227 個國家（使用者 2026-12-05 確認，由 224 更新）；與 DefenseCloud 服務網站 2026-12-05 首頁統計一致。",
+      "status": "approved_current",
+      "sources": [
+        "human-2026-12-05-004",
+        "official-defensecloud-site"
+      ],
+      "locator": "raw/human human-2026-12-05-004 r1.json statements_verbatim[0]",
+      "page_id": "issue-threat-intel-figures",
+      "as_of": "2026-12-05",
+      "valid_until": null
+    },
+    {
+      "id": "claim-defensecloud-currency-usd",
+      "statement": "DefenseCloud 訂閱台灣客戶同樣以 USD 付款（使用者 2026-12-05 確認）；型錄的 NT$ 價格不適用。具體金額以服務網站查詢當日為準。",
+      "status": "approved_current",
+      "sources": [
+        "human-2026-12-05-004",
+        "official-defensecloud-site"
+      ],
+      "locator": "raw/human human-2026-12-05-004 r1.json statements_verbatim[0]",
+      "page_id": "entity-cloud-platforms",
       "as_of": "2026-12-05",
       "valid_until": null
     }

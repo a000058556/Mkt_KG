@@ -29,7 +29,7 @@ sources: ["entity-defensetrust", "issue-threat-intel-figures", "event-health-che
 UGUARD DefenseTrust 透過持續更新的 IP／Domain 威脅情資進行分類與比對，連線命中情資時，依企業設定的安全策略進行阻擋，並可從日誌掌握命中紀錄與處理結果。
 
 - **情資最晚每小時更新**，DefenseTrust 每 3 分鐘請求一次最新情資
-- **最新情資保持在百萬筆等級**，涵蓋 **224 個國家**
+- **最新情資保持在百萬筆等級**，涵蓋 **227 個國家**
 - **有效攔截超過 80% 已知惡意網站**，包括網路釣魚、惡意軟體下載、殭屍網路與 C&C 連線
 - 依企業策略阻擋，並從日誌追查命中的 IP／Domain 與處理結果
 
@@ -48,7 +48,7 @@ UGUARD DefenseTrust 透過持續更新的 IP／Domain 威脅情資進行分類�
 |---|---|---|
 | 微軟行動、10 億則訊息、150 國、7.5 萬組織、10 萬網域 | iThome〈資安週報 1019～1022〉2026-10-23（https://www.ithome.com.tw/news/179896），2026-11-01 讀取 | 二手報導；微軟原始公告未直接核對 |
 | 情資最晚每小時更新、每 3 分鐘請求 | `claim-threat-intel-cadence`，[情資數字](../wiki/issues/threat-intel-figures.md) | approved_current |
-| 百萬筆等級、224 個國家 | `claim-threat-intel-volume-current`、`claim-threat-intel-coverage` | approved_current |
+| 百萬筆等級、227 個國家 | `claim-threat-intel-volume-current`、`claim-threat-intel-coverage-227` | approved_current |
 | 攔截超過 80% 已知惡意網站 | `claim-defensetrust-block-rate` | approved_current |
 | 分類比對→依策略阻擋→日誌 | [news/58](../wiki/sources/official-news-058.md) | source_reported |
 | 攔截範圍（釣魚、惡意下載、殭屍網路、C&C） | [DefenseTrust](../wiki/entities/defensetrust.md) 功能表 | source_reported；產品確認 |

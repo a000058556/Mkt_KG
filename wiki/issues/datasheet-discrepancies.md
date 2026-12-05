@@ -8,8 +8,8 @@ language: "zh-TW"
 status: "needs_review"
 created: "2026-12-05"
 updated: "2026-12-05"
-sources: ["datasheet-agilelink", "datasheet-defensetrust", "datasheet-trafficshaper", "datasheet-agilecloud", "datasheet-defensecloud", "human-2026-11-01-002", "human-2026-11-01-005", "human-2026-12-05-001", "human-2026-12-05-002", "human-2026-12-05-003", "official-defensecloud-site"]
-related: ["issue-threat-intel-figures", "issue-translation-differences", "issue-time-sensitive-claims", "synthesis-datasheet-spec-summary", "entity-agilelink", "entity-defensetrust", "entity-trafficshaper", "entity-cloud-platforms", "human-2026-12-05-001", "human-2026-12-05-002", "human-2026-12-05-003", "official-defensecloud-site"]
+sources: ["datasheet-agilelink", "datasheet-defensetrust", "datasheet-trafficshaper", "datasheet-agilecloud", "datasheet-defensecloud", "human-2026-11-01-002", "human-2026-11-01-005", "human-2026-12-05-001", "human-2026-12-05-002", "human-2026-12-05-003", "official-defensecloud-site", "human-2026-12-05-004"]
+related: ["issue-threat-intel-figures", "issue-translation-differences", "issue-time-sensitive-claims", "synthesis-datasheet-spec-summary", "entity-agilelink", "entity-defensetrust", "entity-trafficshaper", "entity-cloud-platforms", "human-2026-12-05-001", "human-2026-12-05-002", "human-2026-12-05-003", "official-defensecloud-site", "human-2026-12-05-004"]
 ---
 
 # 待確認：Data Sheet 語言版本差異與不符核准口徑的說法
@@ -59,7 +59,7 @@ AgileLink 兩版的效能數字相同（4 Gbps、300 Mbps、1,000K、50K、60 �
 
 ## 4. 價格與版本時效（DefenseCloud、AgileCloud）
 
-- [DefenseCloud 型錄](../sources/datasheet-defensecloud.md) 繁中版（2026-04-23）列 NT$299／599／2600／5200 月訂閱價；較晚的日文版（2026-05-12）不列價格。繁中檔名沒有日期，無法確認是否為最新版。**已確認（2026-12-05）**：[使用者確認](../sources/human-2026-12-05-003.md) 價格與詳細規格以服務網站為準（`claim-defensecloud-site-authority`）。[服務網站快照](../sources/official-defensecloud-site.md) 當日為 USD 9／18／80／160，額度與型錄相同；型錄 NT$ 價格不作現行依據。NT$ 與 USD 的關係、台灣客戶適用幣別未確認。
+- [DefenseCloud 型錄](../sources/datasheet-defensecloud.md) 繁中版（2026-04-23）列 NT$299／599／2600／5200 月訂閱價；較晚的日文版（2026-05-12）不列價格。繁中檔名沒有日期，無法確認是否為最新版。**已確認（2026-12-05）**：[使用者確認](../sources/human-2026-12-05-003.md) 價格與詳細規格以服務網站為準（`claim-defensecloud-site-authority`）。[服務網站快照](../sources/official-defensecloud-site.md) 當日為 USD 9／18／80／160，額度與型錄相同；型錄 NT$ 價格不作現行依據。[使用者確認](../sources/human-2026-12-05-004.md) 台灣客戶同樣付 USD。
 - DefenseCloud 型錄是五份中最舊的；之後 DefenseTrust 型錄（2026-10）的情資數量寫 100～120 萬，DefenseCloud 截圖畫面約 160～170 萬，兩者是不同時間、不同口徑的數字，不要互相換算。
 - [AgileCloud 型錄](../sources/datasheet-agilecloud.md) 頁面沒有日期，繁中檔名 260827、英文檔名 260907。規格表建議 VMware ESXi 6.5，版本偏舊；型錄未說明是最低版本還是建議版本以外也支援。**待確認：部署形態（客戶自建 VM 或代管）、支援的產品線、超過 20 台設備的配置。**
 
@@ -82,6 +82,10 @@ DefenseTrust：「Porxy代理」「追朔查詢」「獵補系統」。AgileLink
 4. 型錄規格數字（Throughput、連線數等）可否列為核准的現行宣稱；目前全部是 source_reported。
 
 規格整理見 [產品規格總覽](../syntheses/datasheet-spec-summary.md)；官網文章的翻譯差異另見 [翻譯差異](translation-differences.md)。
+
+## 型錄的國家數
+
+[DefenseCloud 型錄](../sources/datasheet-defensecloud.md) 寫「平台已涵蓋 224 個國家」；[使用者確認](../sources/human-2026-12-05-004.md)（2026-12-05）核准口徑已更新為 227，型錄改版時應一併更新。
 
 ## 改版前的使用方式
 

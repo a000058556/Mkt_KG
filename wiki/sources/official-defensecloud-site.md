@@ -9,7 +9,7 @@ status: "source_reported"
 created: "2026-12-05"
 updated: "2026-12-05"
 sources: ["official-defensecloud-site"]
-related: ["entity-cloud-platforms", "human-2026-12-05-003", "datasheet-defensecloud", "issue-threat-intel-figures", "issue-datasheet-discrepancies", "entity-defensetrust"]
+related: ["entity-cloud-platforms", "human-2026-12-05-003", "datasheet-defensecloud", "issue-threat-intel-figures", "issue-datasheet-discrepancies", "entity-defensetrust", "human-2026-12-05-004"]
 ---
 
 # DefenseCloud 服務網站（2026-12-05 快照）
@@ -61,7 +61,7 @@ related: ["entity-cloud-platforms", "human-2026-12-05-003", "datasheet-defensecl
 
 - 價格是 2026-12-05 的快照。使用者確認網站才是最新資訊，所以**每次引用價格前要重新查網站**，並註明查詢日期。
 - 型錄的「每小時更新一次」「IP 洗白機制（1 小時）」「224 個國家」在擷取到的介面文字中沒有出現；沒有檢視實際頁面，不能斷言網站上沒有。
-- 首頁統計的 227 個國家代碼與核准口徑「224 國」不同，筆數約 152 萬仍屬「百萬筆等級」。核准口徑不因即時數字自動更動，見 [情資數字](../issues/threat-intel-figures.md)。
+- 首頁統計的 227 個國家代碼與核准口徑「224 國」不同，筆數約 152 萬仍屬「百萬筆等級」。同日經 [使用者確認](human-2026-12-05-004.md) 國家數更新為 227，並確認台灣客戶付 USD；見 [情資數字](../issues/threat-intel-figures.md)。
 - 「X-Force」出現在公開的類別標籤中；是否可對外提及第三方情資來源名稱未確認。
 - 「AI 風險評估」「AI 分析」只有名稱與一句說明，沒有機制或準確度資料。
 

@@ -27,7 +27,7 @@ sources: ["entity-defensetrust", "concept-ngfw-complement", "concept-legacy-repl
 UGUARD DefenseTrust 可作為次世代防火牆的好幫手：在連線前段以全球威脅情資比對 IP 與 Domain，命中已知惡意來源時依策略阻擋，減輕防火牆的工作負擔，讓防火牆專注於更複雜的威脅分析。
 
 - **偵測異常外部（C&C）連線**：比對連線目的地是否為已知惡意 IP／Domain
-- **情資持續更新**：情資最晚每小時更新，DefenseTrust 每 3 分鐘請求最新情資；最新情資保持在百萬筆等級，涵蓋 224 個國家
+- **情資持續更新**：情資最晚每小時更新，DefenseTrust 每 3 分鐘請求最新情資；最新情資保持在百萬筆等級，涵蓋 227 個國家
 - **日誌可追查**：命中的 IP／Domain、連線狀況與處理結果，都能從日誌查看，協助事後調查
 
 ### 舊設備也該一起升級
@@ -44,7 +44,7 @@ UGUARD DefenseTrust 可作為次世代防火牆的好幫手：在連線前段以
 | APT28、HookEdge、Word 惡意巨集、主動外連、SSH 反向通道 | iThome〈資安週報 1019～1022〉2026-10-23（https://www.ithome.com.tw/news/179896），引述 Symantec | 二手報導；Symantec 原文未直接核對。受害者為北約成員國企業，正文未暗示台灣受害 |
 | 偵測異常外部（C&C）連線 | [news/54](../wiki/sources/official-news-054.md) 應用情境 | source_reported；產品確認 |
 | 防火牆好幫手、減輕負擔 | `claim-ngfw-offload`，[補強 NGFW](../wiki/concepts/ngfw-complement.md) | source_reported |
-| 情資頻率、百萬筆、224 國 | `claim-threat-intel-cadence`、`claim-threat-intel-volume-current`、`claim-threat-intel-coverage` | approved_current |
+| 情資頻率、百萬筆、227 國 | `claim-threat-intel-cadence`、`claim-threat-intel-volume-current`、`claim-threat-intel-coverage-227` | approved_current |
 | 日誌內容 | [news/58](../wiki/sources/official-news-058.md) | source_reported |
 | 汰舊換新仍在辦、期限 2027-12-25 | `claim-tradein-promotion` | approved_current |
 | 禮遇內容（2+1 年保固、兩次健檢限保固第一年）與適用舊機型 | [news/45](../wiki/sources/official-news-045.md) 汰舊換新段 | 條件細節未另確認，發布前請業務核對 |

@@ -1,0 +1,21 @@
+{
+  "source_type": "human_confirmation",
+  "source_id": "human-2026-12-05-004",
+  "confirmed_at": "2026-12-05",
+  "confirmed_by": "key.tsai@uguard.com.tw",
+  "channel": "Claude Code session with the knowledge-base maintainer",
+  "context": "After ingest-005 the agent asked: (1) keep the approved 224 countries or update to the 227 country codes shown by the DefenseCloud site homepage API on 2026-12-05; (2) whether Taiwan customers pay USD or a separate NT$ price.",
+  "statements_verbatim": [
+    "國家數更新為227，台灣客戶付USD"
+  ],
+  "interpretation": {
+    "coverage": "The approved country coverage figure changes from 224 to 227.",
+    "currency": "Taiwan customers pay DefenseCloud subscriptions in USD; the NT$ prices in the zh-TW datasheet are not the current basis."
+  },
+  "not_confirmed": [
+    "Whether 227 will be kept in step with the live site figure in future",
+    "Whether to say 國家 or 國家與地區",
+    "Enterprise plan pricing and currency",
+    "Whether X-Force may be named externally"
+  ]
+}

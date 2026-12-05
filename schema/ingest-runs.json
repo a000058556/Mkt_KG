@@ -292,6 +292,18 @@
       "pending_sources": 0,
       "method": "Browser extension not connected; public API responses and zh UI strings from the front-end bundle were snapshotted instead of rendered pages. Login-only pages not accessed.",
       "authorization": "User instruction to check DefenseCloud pricing and specs on https://defensecloud.uguardnetworks.com/ (human-2026-12-05-003)."
+    },
+    {
+      "id": "approval-013",
+      "date": "2026-12-05",
+      "state": "completed",
+      "sources": [
+        "human-2026-12-05-004"
+      ],
+      "full_text_sources": 1,
+      "reference_only_sources": 0,
+      "pending_sources": 0,
+      "authorization": "User statement 「國家數更新為227，台灣客戶付USD」 recorded verbatim as raw human evidence."
     }
   ]
 }
