@@ -3332,6 +3332,31 @@
       "ingested_record_sha256": {
         "zh-TW": "209340a918494550c5d591d205f618cc105308ceb9d5c5fcba65d62b23fcab0b"
       }
+    },
+    {
+      "id": "human-2026-12-05-005",
+      "kind": "human",
+      "title": "使用者說明：DefenseCloud 的 X-Force 分類含義",
+      "url": null,
+      "published_at": "2026-12-05",
+      "source_updated_at": null,
+      "completeness": "full_verbatim_statement",
+      "provenance": "user_confirmation_in_session",
+      "variants": {
+        "zh-TW": {
+          "path": "raw/human/2026-12-05/human-2026-12-05-005/r1.json",
+          "pointer": "",
+          "file_sha256": "8b128c6f9832ac0637403b1b1589c88546560bef83339c91c05ba984c3d232a0",
+          "record_sha256": "d030fe47c972e8a8fe41b23c635781f328f75744d0e68f9089a988615ab3d245"
+        }
+      },
+      "ingest_status": "ingested",
+      "source_page": "wiki/sources/human-2026-12-05-005.md",
+      "ingested_at": "2026-12-05",
+      "ingest_run": "approval-014",
+      "ingested_record_sha256": {
+        "zh-TW": "d030fe47c972e8a8fe41b23c635781f328f75744d0e68f9089a988615ab3d245"
+      }
     }
   ]
 }

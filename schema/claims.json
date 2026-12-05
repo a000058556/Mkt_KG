@@ -905,6 +905,19 @@
       "page_id": "entity-cloud-platforms",
       "as_of": "2026-12-05",
       "valid_until": null
+    },
+    {
+      "id": "claim-defensecloud-xforce-category",
+      "statement": "DefenseCloud 的「X-Force」分類是尚未歸類的情資加上台灣本地情資來源（使用者 2026-12-05 說明）；不可依標籤名稱寫成來自同名第三方廠商的情資。此標籤可否對外提及未確認。",
+      "status": "approved_current",
+      "sources": [
+        "human-2026-12-05-005",
+        "official-defensecloud-site"
+      ],
+      "locator": "raw/human human-2026-12-05-005 r1.json statements_verbatim[0]",
+      "page_id": "entity-cloud-platforms",
+      "as_of": "2026-12-05",
+      "valid_until": null
     }
   ]
 }

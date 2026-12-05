@@ -166,3 +166,11 @@
 - 撰稿規則：寫「威脅情資涵蓋 227 個國家」，不再用 224；DefenseCloud 價格以 USD 表示並以服務網站查詢當日為準。
 - 更新：情資數字、DefenseTrust、雲端平台、Data Sheet 差異、服務網站與型錄來源頁、human-2026-11-01-005 來源頁、README；三篇待審草稿（drafts/2026-11-01-defensetrust-october-001～003）的 224 改為 227 並改引新 claim，狀態仍為 draft。
 - 未解：日後網站數字變動是否跟進、企業方案報價、X-Force 可否對外提及、TrafficShaper 英文版其餘差異、型錄規格數字是否核准。
+
+## [2026-12-05] correction | approval-014：DefenseCloud X-Force 分類含義
+
+- 來源：human-2026-12-05-005，使用者原話「X-Force 分類是: 尚未歸類的情資+台灣本地清資來源」（「清資」讀為情資），存為新 raw 並加入雜湊基準。
+- 核准：新增 claim-defensecloud-xforce-category（approved_current，複審 2027-06-05）。
+- 撰稿規則：X-Force 類別筆數不可寫成來自同名第三方廠商的情資。
+- 更新：服務網站來源頁、雲端平台、DefenseTrust、README；新增別名 X-Force。
+- 未解：標籤可否對外提及、與舊文章所稱第三方 X-Force 情資的關係。

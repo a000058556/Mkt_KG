@@ -73,5 +73,6 @@
   "AL-300B_OT": "entity-agilelink",
   "defensecloud.uguardnetworks.com": "entity-cloud-platforms",
   "DefenseCloud 價格": "entity-cloud-platforms",
-  "DefenseCloud 方案": "entity-cloud-platforms"
+  "DefenseCloud 方案": "entity-cloud-platforms",
+  "X-Force": "entity-cloud-platforms"
 }

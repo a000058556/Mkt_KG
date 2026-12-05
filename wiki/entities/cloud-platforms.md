@@ -8,8 +8,8 @@ language: "zh-TW"
 status: "source_reported"
 created: "2026-11-01"
 updated: "2026-12-05"
-sources: ["official-news-045", "official-news-017", "official-news-018", "official-news-020", "official-news-041", "official-news-046", "official-news-048", "official-news-054", "official-news-055", "external-37c35327340f", "external-b7bcc1e07edf", "datasheet-defensecloud", "datasheet-agilecloud", "datasheet-defensetrust", "human-2026-12-05-002", "human-2026-12-05-003", "official-defensecloud-site", "human-2026-12-05-004"]
-related: ["entity-uguard", "concept-threat-intelligence", "entity-defensetrust", "issue-threat-intel-figures", "event-computex-2026", "issue-datasheet-discrepancies", "synthesis-datasheet-spec-summary", "entity-agilelink", "human-2026-12-05-002", "human-2026-12-05-003", "official-defensecloud-site", "human-2026-12-05-004"]
+sources: ["official-news-045", "official-news-017", "official-news-018", "official-news-020", "official-news-041", "official-news-046", "official-news-048", "official-news-054", "official-news-055", "external-37c35327340f", "external-b7bcc1e07edf", "datasheet-defensecloud", "datasheet-agilecloud", "datasheet-defensetrust", "human-2026-12-05-002", "human-2026-12-05-003", "official-defensecloud-site", "human-2026-12-05-004", "human-2026-12-05-005"]
+related: ["entity-uguard", "concept-threat-intelligence", "entity-defensetrust", "issue-threat-intel-figures", "event-computex-2026", "issue-datasheet-discrepancies", "synthesis-datasheet-spec-summary", "entity-agilelink", "human-2026-12-05-002", "human-2026-12-05-003", "official-defensecloud-site", "human-2026-12-05-004", "human-2026-12-05-005"]
 ---
 
 # DefenseCloud 與 AgileCloud
@@ -24,6 +24,7 @@ related: ["entity-uguard", "concept-threat-intelligence", "entity-defensetrust",
 - 型錄（[DefenseCloud 型錄](../sources/datasheet-defensecloud.md)，繁中 2026-04-23、日文 2026-05-12）：月訂閱分 Basic、Basic+、Pro、Pro+ 四級，每日查詢上限 50／100／500／1,000，Pro 以上才有 API（情資清單 50,000／100,000 筆、每日可取得 30 次）；企業版分 Enterprise M／L／XL／Custom，情資資料集上限 30 萬／50 萬／100 萬／無限制（客製化），API 30 次／天。繁中版列有 NT$299／599／2600／5200（每 30 天）的價格，日文版沒有價格；**價格是否現行未確認**。依據：繁中 PDF 第 2 頁方案卡片。
 - 型錄另列「買斷式情資查詢透過 API 以 JSON 格式整合」「可整合至 SIEM 平台」「IP 洗白機制（1 小時）」；後者運作方式未說明。[DefenseTrust 型錄](../sources/datasheet-defensetrust.md) 把獵捕系統標為「DefenseCloud (Asia-Japan) Hunting System（亞洲獵捕系統）」。
 - **現行價格與規格以服務網站為準**（[使用者確認](../sources/human-2026-12-05-003.md)，2026-12-05）。[服務網站快照](../sources/official-defensecloud-site.md)（2026-12-05）的月訂閱為 Basic USD 9、Basic+ USD 18、PRO USD 80、PRO+ USD 160（每 30 天、自動續訂），額度與型錄相同；型錄的 NT$ 價格不作現行依據；[使用者確認](../sources/human-2026-12-05-004.md) **台灣客戶同樣付 USD**。企業方案在網站上採企業帳號審核、申請與啟用序號，額度未公開。網站另載明訂閱後不退款、每日額度於台北時間 00:00 重置。引用價格前請重新查網站並註明日期。
+- 網站類別標籤中的「X-Force」經 [使用者說明](../sources/human-2026-12-05-005.md)（2026-12-05）是**尚未歸類的情資加上台灣本地情資來源**；引用類別統計時不要寫成第三方廠商的情資。
 
 ## AgileCloud
 
