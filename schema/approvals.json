@@ -192,6 +192,14 @@
       "review_due": "2027-06-05",
       "scope": "AgileCloud 型錄（檔名日期 2026-08-27）的 VM 配置參考數值；僅限規格數字，不含型錄中的宣傳措辭。附帶條件：每次發布前由人員對照最新型錄確認；型錄改版即須重新審核。",
       "evidence_path": "raw/human/2026-12-05/human-2026-12-05-007/r1.json"
+    },
+    {
+      "claim_id": "claim-defensetrust-intel-categories",
+      "approved_by": "key.tsai@uguard.com.tw",
+      "approved_at": "2026-12-05",
+      "review_due": "2027-06-05",
+      "scope": "DefenseTrust 情資類別數寫 15+；不涵蓋 DefenseCloud 網站的類別數（14 或 17）。發布前人工對照最新型錄。",
+      "evidence_path": "raw/human/2026-12-05/human-2026-12-05-008/r1.json"
     }
   ]
 }

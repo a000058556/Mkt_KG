@@ -8,7 +8,7 @@ language: "zh-TW"
 status: "needs_review"
 created: "2026-12-05"
 updated: "2026-12-05"
-sources: ["human-2026-12-05-007", "datasheet-agilelink", "datasheet-defensetrust", "datasheet-trafficshaper", "datasheet-agilecloud", "human-2026-12-05-001", "human-2026-12-05-002", "human-2026-12-05-003"]
+sources: ["human-2026-12-05-007", "datasheet-agilelink", "datasheet-defensetrust", "datasheet-trafficshaper", "datasheet-agilecloud", "human-2026-12-05-001", "human-2026-12-05-002", "human-2026-12-05-003", "human-2026-12-05-008"]
 related: ["synthesis-datasheet-spec-summary", "issue-datasheet-discrepancies", "entity-agilelink", "entity-defensetrust", "entity-trafficshaper", "entity-cloud-platforms", "writing-product-article"]
 ---
 
@@ -57,7 +57,7 @@ related: ["synthesis-datasheet-spec-summary", "issue-datasheet-discrepancies", "
 | ☐ | 介面與 Bypass 組數、儲存、電源 | 見來源頁完整表格 | 同左 | 同左 |
 
 - ☐ 全球威脅情報數量 (IP, Domain) 1,000,000~1,200,000（對外仍可用核准口徑「百萬筆等級」）。
-- ☐ 情資類別 (15+)；側欄另寫「19 種類威脅情資」，兩者不一，引用種類數前請確認用哪一個。
+- ☐ 情資類別 (15+)。型錄側欄另寫「19 種類威脅情資」；[使用者確認](../sources/human-2026-12-05-008.md)（2026-12-05）**以 15+ 為主**。
 - ☐ 應用程式管理類別 (10,000±)、網頁管理類別 (64+)。
 
 ## TrafficShaper（型錄 2026-09-16，繁中版）

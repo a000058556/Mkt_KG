@@ -190,3 +190,11 @@
 - 範圍解讀：硬體規格表與 AgileCloud VM 配置；DefenseCloud 仍以服務網站為準；型錄宣傳措辭不在核准範圍。
 - 更新：AgileLink、DefenseTrust、TrafficShaper、雲端平台、規格總覽、Data Sheet 差異、四個型錄來源頁、產品文章寫法、兩個範本（multichannel-campaign-prompt、product-article）、README。
 - 未解：人工確認的負責人與頻率；TrafficShaper 英文版獨有項目。
+
+## [2026-12-05] correction | approval-017：DefenseTrust 情資類別以 15+ 為主
+
+- 來源：human-2026-12-05-008，使用者原話「15+為主」「以登入企業帳號」，存為新 raw 並加入雜湊基準。
+- 核准：新增 claim-defensetrust-intel-categories（approved_current，複審 2027-06-05），並列入人工審核確認清單。
+- 第二句語意未定（已登入供檢視，或企業方案需登入查看）；瀏覽器擴充功能未連線，未檢視任何頁面，未套用。
+- 更新：人工審核確認清單、DefenseTrust、Data Sheet 差異、情資數字、DefenseTrust 型錄來源頁、README。
+- 未解：DefenseCloud 企業方案額度與報價；TrafficShaper 英文版獨有項目；人工確認的負責人與頻率。

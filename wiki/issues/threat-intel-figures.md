@@ -8,8 +8,8 @@ language: "zh-TW"
 status: "source_reported"
 created: "2026-11-01"
 updated: "2026-12-05"
-sources: ["human-2026-11-01-005", "human-2026-11-01-004", "human-2026-11-01-003", "human-2026-11-01-002", "human-2026-11-01-001", "official-news-006", "official-news-012", "official-news-013", "official-news-018", "official-news-020", "official-news-024", "official-news-034", "official-news-041", "official-news-046", "official-news-047", "official-news-048", "official-news-054", "official-news-055", "official-news-058", "external-a6b65c2e9d77", "datasheet-defensetrust", "datasheet-defensecloud", "human-2026-12-05-001", "official-defensecloud-site", "human-2026-12-05-004"]
-related: ["entity-defensetrust", "entity-cloud-platforms", "concept-threat-intelligence", "issue-datasheet-discrepancies", "official-defensecloud-site", "human-2026-12-05-004"]
+sources: ["human-2026-11-01-005", "human-2026-11-01-004", "human-2026-11-01-003", "human-2026-11-01-002", "human-2026-11-01-001", "official-news-006", "official-news-012", "official-news-013", "official-news-018", "official-news-020", "official-news-024", "official-news-034", "official-news-041", "official-news-046", "official-news-047", "official-news-048", "official-news-054", "official-news-055", "official-news-058", "external-a6b65c2e9d77", "datasheet-defensetrust", "datasheet-defensecloud", "human-2026-12-05-001", "official-defensecloud-site", "human-2026-12-05-004", "human-2026-12-05-008"]
+related: ["entity-defensetrust", "entity-cloud-platforms", "concept-threat-intelligence", "issue-datasheet-discrepancies", "official-defensecloud-site", "human-2026-12-05-004", "human-2026-12-05-008"]
 ---
 
 # 威脅情資數字：已核准口徑與禁用說法
@@ -60,7 +60,7 @@ related: ["entity-defensetrust", "entity-cloud-platforms", "concept-threat-intel
 
 ## 2026 年型錄的數字（2026-12-05 補記）
 
-- [DefenseTrust 型錄](../sources/datasheet-defensetrust.md)（2026-10-05）：規格表「全球威脅情報數量 (IP, Domain) 即時更新 1,000,000~1,200,000」與「攔截超過 80% 的已知惡意網站」符合核准口徑。但同份文件仍寫「每天更新」「業界最快」「誤報率近乎零」「近乎零誤判」，屬上方已處理的歷史說法與禁用說法，新稿不要沿用。另有「19 種類威脅情資」（側欄）與「情資類別 (15+)」（規格表）兩個不一致的種類數。
+- [DefenseTrust 型錄](../sources/datasheet-defensetrust.md)（2026-10-05）：規格表「全球威脅情報數量 (IP, Domain) 即時更新 1,000,000~1,200,000」與「攔截超過 80% 的已知惡意網站」符合核准口徑。但同份文件仍寫「每天更新」「業界最快」「誤報率近乎零」「近乎零誤判」，屬上方已處理的歷史說法與禁用說法，新稿不要沿用。另有「19 種類威脅情資」（側欄）與「情資類別 (15+)」（規格表）兩個不一致的種類數；[使用者確認](../sources/human-2026-12-05-008.md)（2026-12-05）以 **15+** 為主。
 - [DefenseCloud 型錄](../sources/datasheet-defensecloud.md)（2026-04-23）：Pro 套餐「每小時更新一次」、「平台已涵蓋 224 個國家」「百萬筆攻擊來源」，均符合核准口徑；日文版把「百萬筆」寫成「数百万件」。截圖畫面上的筆數不是規格，不要引用。
 
 [使用者確認](../sources/human-2026-12-05-001.md)（2026-12-05）型錄會改版，時程未定，見 [Data Sheet 差異](datasheet-discrepancies.md)。

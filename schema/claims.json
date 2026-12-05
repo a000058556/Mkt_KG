@@ -774,7 +774,7 @@
     },
     {
       "id": "claim-datasheet-language-differences",
-      "statement": "Data Sheet 繁中與英文版規格不一致：AgileLink 入門機型（AL-300B_OT 與 AL-300B 的介面、外型、電源、溫度及 SSL VPN 帳號數）、TrafficShaper TS-100A（Bypass 組數、SFP 埠數）、報表匯出格式與 2FA 列；另有同系列應用程式數量 9,100± 與 10,000±、情資種類 19 與 15+ 的口徑差異。以繁中為準只決定採用版本，正確數值待產品確認。 2026-12-05 使用者確認 AL-300B 與 AL-300B_OT 是兩款機型（見 claim-agilelink-al300b-models），AgileLink 入門機型一項已解決；其餘仍待確認。 2026-12-05 使用者確認 TS-100A 以繁中版為準（claim-trafficshaper-ts100a-spec）；TrafficShaper 的 2FA 列、CSV 匯出、RBAC 註記與跨型錄口徑差異仍待確認。",
+      "statement": "Data Sheet 繁中與英文版規格不一致：AgileLink 入門機型（AL-300B_OT 與 AL-300B 的介面、外型、電源、溫度及 SSL VPN 帳號數）、TrafficShaper TS-100A（Bypass 組數、SFP 埠數）、報表匯出格式與 2FA 列；另有同系列應用程式數量 9,100± 與 10,000±、情資種類 19 與 15+ 的口徑差異。以繁中為準只決定採用版本，正確數值待產品確認。 2026-12-05 使用者確認 AL-300B 與 AL-300B_OT 是兩款機型（見 claim-agilelink-al300b-models），AgileLink 入門機型一項已解決；其餘仍待確認。 2026-12-05 使用者確認 TS-100A 以繁中版為準（claim-trafficshaper-ts100a-spec）；TrafficShaper 的 2FA 列、CSV 匯出、RBAC 註記與跨型錄口徑差異仍待確認。 2026-12-05 使用者確認情資種類以 15+ 為主（claim-defensetrust-intel-categories）。",
       "status": "needs_review",
       "sources": [
         "datasheet-agilelink",
@@ -782,7 +782,8 @@
         "datasheet-defensetrust",
         "datasheet-defensecloud",
         "human-2026-12-05-001",
-        "human-2026-12-05-003"
+        "human-2026-12-05-003",
+        "human-2026-12-05-008"
       ],
       "locator": "各 PDF 第 2 頁規格表；逐項見 issue-datasheet-discrepancies",
       "page_id": "issue-datasheet-discrepancies",
@@ -934,6 +935,19 @@
       ],
       "locator": "raw/human human-2026-12-05-006 r1.json statements_verbatim[0]",
       "page_id": "entity-cloud-platforms",
+      "as_of": "2026-12-05",
+      "valid_until": null
+    },
+    {
+      "id": "claim-defensetrust-intel-categories",
+      "statement": "DefenseTrust 情資類別以「15+」為主（使用者 2026-12-05 確認）；型錄側欄的「19 種類威脅情資」與舊文章的「19 種惡意檢測引擎」「13 類」不作現行寫法。列入人工審核確認清單，發布前對照最新型錄。",
+      "status": "approved_current",
+      "sources": [
+        "human-2026-12-05-008",
+        "datasheet-defensetrust"
+      ],
+      "locator": "raw/human human-2026-12-05-008 r1.json statements_verbatim[0]",
+      "page_id": "entity-defensetrust",
       "as_of": "2026-12-05",
       "valid_until": null
     }

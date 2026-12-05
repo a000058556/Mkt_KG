@@ -8,8 +8,8 @@ language: "zh-TW"
 status: "needs_review"
 created: "2026-12-05"
 updated: "2026-12-05"
-sources: ["datasheet-agilelink", "datasheet-defensetrust", "datasheet-trafficshaper", "datasheet-agilecloud", "datasheet-defensecloud", "human-2026-11-01-002", "human-2026-11-01-005", "human-2026-12-05-001", "human-2026-12-05-002", "human-2026-12-05-003", "official-defensecloud-site", "human-2026-12-05-004", "human-2026-12-05-007"]
-related: ["issue-threat-intel-figures", "issue-translation-differences", "issue-time-sensitive-claims", "synthesis-datasheet-spec-summary", "entity-agilelink", "entity-defensetrust", "entity-trafficshaper", "entity-cloud-platforms", "human-2026-12-05-001", "human-2026-12-05-002", "human-2026-12-05-003", "official-defensecloud-site", "human-2026-12-05-004", "issue-datasheet-review-checklist"]
+sources: ["datasheet-agilelink", "datasheet-defensetrust", "datasheet-trafficshaper", "datasheet-agilecloud", "datasheet-defensecloud", "human-2026-11-01-002", "human-2026-11-01-005", "human-2026-12-05-001", "human-2026-12-05-002", "human-2026-12-05-003", "official-defensecloud-site", "human-2026-12-05-004", "human-2026-12-05-007", "human-2026-12-05-008"]
+related: ["issue-threat-intel-figures", "issue-translation-differences", "issue-time-sensitive-claims", "synthesis-datasheet-spec-summary", "entity-agilelink", "entity-defensetrust", "entity-trafficshaper", "entity-cloud-platforms", "human-2026-12-05-001", "human-2026-12-05-002", "human-2026-12-05-003", "official-defensecloud-site", "human-2026-12-05-004", "issue-datasheet-review-checklist", "human-2026-12-05-008"]
 ---
 
 # 待確認：Data Sheet 語言版本差異與不符核准口徑的說法
@@ -52,7 +52,7 @@ AgileLink 兩版的效能數字相同（4 Gbps、300 Mbps、1,000K、50K、60 �
 ## 3. 型錄之間與型錄內部的口徑差異
 
 - **應用程式管理類別**：AgileLink 寫 (9,100±)，TrafficShaper 與 DefenseTrust 寫 (10,000±)。是否共用同一特徵庫未說明。
-- **情資種類**：DefenseTrust 型錄側欄「19 種類威脅情資」，同份規格表「情資類別 (15+)」。既有文章有「19 種惡意檢測引擎」「13 類」等說法，見 [情資數字](threat-intel-figures.md)。
+- **情資種類**：DefenseTrust 型錄側欄「19 種類威脅情資」，同份規格表「情資類別 (15+)」。既有文章有「19 種惡意檢測引擎」「13 類」等說法，見 [情資數字](threat-intel-figures.md)。**已確認（2026-12-05）**：[使用者確認](../sources/human-2026-12-05-008.md) 以 15+ 為主。
 - **流量管控規則**：AgileLink 與 TrafficShaper 列有「自訂降速、多階段加倍懲罰、國別阻斷與限流」與「AI 分配」，DefenseTrust 沒有。可能是產品差異，未確認。
 - **DefenseTrust 工作模式** 寫 Inline／Mirror；TrafficShaper 寫橋接 (Inline)／旁接 (SPAN)。用詞不同，是否同義未說明。
 - **GTC 支援記錄類型**：型錄列 PTR、不列 AAAA；[news/7](../sources/official-news-007.md) 有 AAAA，[news/39](../sources/official-news-039.md) 無 PTR。見 [GTC](../concepts/global-traffic-collaboration.md)。

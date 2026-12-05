@@ -3407,6 +3407,31 @@
       "ingested_record_sha256": {
         "zh-TW": "7e87e75eb7ea89838010362e331ed8978f1eee4d8a9b99ac3beace6a5f9c0643"
       }
+    },
+    {
+      "id": "human-2026-12-05-008",
+      "kind": "human",
+      "title": "使用者確認：情資類別以 15+ 為主",
+      "url": null,
+      "published_at": "2026-12-05",
+      "source_updated_at": null,
+      "completeness": "full_verbatim_statement",
+      "provenance": "user_confirmation_in_session",
+      "variants": {
+        "zh-TW": {
+          "path": "raw/human/2026-12-05/human-2026-12-05-008/r1.json",
+          "pointer": "",
+          "file_sha256": "d43fbf7e69c7a55f68d79b59551c3fd386181f88d5da6c78d084a13ec6b12a56",
+          "record_sha256": "de93c5f3631220ef32da948dd0caedae44374b92cbc5da4ea227fc0d68c0d3fc"
+        }
+      },
+      "ingest_status": "ingested",
+      "source_page": "wiki/sources/human-2026-12-05-008.md",
+      "ingested_at": "2026-12-05",
+      "ingest_run": "approval-017",
+      "ingested_record_sha256": {
+        "zh-TW": "de93c5f3631220ef32da948dd0caedae44374b92cbc5da4ea227fc0d68c0d3fc"
+      }
     }
   ]
 }

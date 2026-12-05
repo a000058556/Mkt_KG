@@ -1,0 +1,20 @@
+{
+  "source_type": "human_confirmation",
+  "source_id": "human-2026-12-05-008",
+  "confirmed_at": "2026-12-05",
+  "confirmed_by": "key.tsai@uguard.com.tw",
+  "channel": "Claude Code session with the knowledge-base maintainer",
+  "context": "Open items listed by the agent: the DefenseTrust datasheet shows both 「19 種類威脅情資」 (sidebar) and 「情資類別 (15+)」 (spec table); DefenseCloud enterprise plan limits and pricing are only visible on the service site after login.",
+  "statements_verbatim": [
+    "15+為主",
+    "以登入企業帳號"
+  ],
+  "interpretation": {
+    "intel_categories": "For the number of DefenseTrust threat-intelligence categories, use 15+ (the spec-table figure); the sidebar 19 is not the wording to use.",
+    "enterprise_login": "Ambiguous. Most likely 「已登入企業帳號」: the user has signed in to an enterprise account in their browser so the agent can view the enterprise plan pages. Alternatively: enterprise plan details are to be checked by logging in with an enterprise account. The browser extension was not connected at the time, so nothing was viewed."
+  },
+  "not_confirmed": [
+    "Meaning of the second statement",
+    "Enterprise plan limits and pricing"
+  ]
+}
